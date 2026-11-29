@@ -28,7 +28,7 @@ return [
     // FACOLTATIVO ma consigliato: invio degli avvisi via SMTP con una casella vera del dominio.
     // Senza queste righe si usa mail() del server, che su molti hosting non consegna nulla.
     // I dati sono quelli che metteresti in un programma di posta (pannello VHosting > Email).
-    // 'smtp_host'      => 'mail.lamusicadelsanto.it',
+    // 'smtp_host'      => 'mailserver13.vhosting-it.com',   // NON mail.lamusicadelsanto.it: il certificato è intestato a questo nome
     // 'smtp_porta'     => 465,
     // 'smtp_sicurezza' => 'ssl',            // ssl (porta 465) oppure tls (porta 587)
     // 'smtp_utente'    => 'noreply@lamusicadelsanto.it',
