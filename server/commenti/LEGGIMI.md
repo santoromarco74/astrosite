@@ -46,6 +46,10 @@ L'interfaccia sul sito è `src/components/Commenti.astro`, in fondo a ogni artic
   `smtp_*` di `config.example.php`, usando gli stessi dati di un programma di posta. Senza SMTP si
   usa `mail()` del server, che su molti hosting non consegna o finisce in spam. Se l'email non
   parte il commento viene comunque salvato e si vede nella pagina di moderazione.
+- *«connessione a mail.lamusicadelsanto.it:465 non riuscita ()»*: `mail.lamusicadelsanto.it` è solo
+  un alias di **`mailserver13.vhosting-it.com`**, e il certificato SSL del server di posta è intestato a
+  quel nome. Il PHP rifiuta il nome sbagliato, quindi in `smtp_host` va scritto
+  `mailserver13.vhosting-it.com` (porta 465, `ssl`). Configurazione verificata e funzionante il 24/11/2026.
 - In sviluppo (`npm run dev`) non c'è PHP: la sezione mostra solo il messaggio di non disponibilità.
 
 ## Privacy policy
