@@ -2,7 +2,7 @@
 title: 'Jaco Pastorius, 75 anni dalla nascita: l’uomo che insegnò al basso a cantare (e lo portò in prima fila)'
 headline: 'Jaco Pastorius, il basso che canta'
 description: 'Jaco Pastorius è nato il 1° dicembre 1951: un Fender senza tasti, i Weather Report, Joni Mitchell e una sera a Reggio Emilia. Perché il basso, dopo di lui, non è più tornato in fondo al palco.'
-date: '2026-12-02'
+date: '2026-12-01'
 categories:
 - storie
 tags:
