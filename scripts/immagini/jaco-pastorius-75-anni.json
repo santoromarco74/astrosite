@@ -1,0 +1,22 @@
+{
+  "slug": "jaco-pastorius-75-anni",
+  "immagini": [
+    {
+      "file": "public/images/articoli/jaco-pastorius-75-anni/jaco-pastorius-amsterdam-1980-copertina.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jaco_Pastorius_with_bass_1980.jpg"
+    },
+    {
+      "file": "public/images/articoli/jaco-pastorius-75-anni/weather-report-concerto-1980.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Weather_Report2_1980.jpg"
+    },
+    {
+      "file": "public/images/articoli/jaco-pastorius-75-anni/bass-of-doom-replica-fender-jazz-bass.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bass%20of%20Doom%20replica.jpg?width=1200"
+    },
+    {
+      "file": "public/images/articoli/jaco-pastorius-75-anni/weather-report-shinjuku-tokyo-1981-pastorius.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weather%20Report%2019810611%20shinjuku%20fn23.jpg?width=1600"
+    }
+  ],
+  "grafiche": "scripts/social/dati/jaco-pastorius-75-anni.json"
+}
