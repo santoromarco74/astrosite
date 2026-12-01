@@ -80,7 +80,7 @@ La frase con cui si presentò a Zawinul, ci sembra, lo racconta nel bene e nel m
 
 Ogni volta che in un disco sentite un basso che non si limita a tenere il tempo, ma scivola, risponde, si prende la melodia per qualche battuta, state ascoltando una strada che lui ha aperto (non da solo, come Wyman insegna, ma più di chiunque altro).
 
-![Il palco dei Weather Report in penombra: tastiere, sassofono, due batterie e il bassista sul lato destro](/images/articoli/jaco-pastorius-75-anni/weather-report-shinjuku-tokyo-1981.jpg "I Weather Report dal vivo alla Shinjuku Kosei Nenkin Hall di Tokyo, l’11 giugno 1981. Foto di Jun Tendo via Wikimedia Commons (pubblico dominio)")
+![I Weather Report sul palco sotto un ventaglio di luci: le tastiere a sinistra, al centro un sassofonista e due batterie, a destra il bassista con la fascia in testa](/images/articoli/jaco-pastorius-75-anni/weather-report-concerto-1980.jpg "I Weather Report in concerto nel 1980. Foto di Chris Hakkens via Wikimedia Commons (CC BY 2.0)")
 ![Jaco Pastorius, con un maglione a righe colorate, si gira verso la band con il basso in mano; a sinistra un sassofonista](/images/articoli/jaco-pastorius-75-anni/weather-report-shinjuku-tokyo-1981-pastorius.jpg "Jaco Pastorius (a destra, col maglione a righe) con i Weather Report a Tokyo, l’11 giugno 1981. Foto di Jun Tendo via Wikimedia Commons (pubblico dominio)")
 ![Un basso elettrico senza tasti, color sunburst, appoggiato a un supporto sotto un cielo azzurro](/images/articoli/jaco-pastorius-75-anni/bass-of-doom-replica-fender-jazz-bass.jpg "Una replica del «Bass of Doom», il Fender Jazz Bass senza tasti di Jaco Pastorius. Foto di Ethan Prater via Wikimedia Commons (CC BY 2.0)")
 
