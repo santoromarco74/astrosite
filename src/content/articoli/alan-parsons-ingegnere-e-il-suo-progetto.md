@@ -127,7 +127,7 @@ Alan ed Eric, felici per il successo ottenuto, non si fermano e continuano a pub
 
 L’anno dopo arriva “[*Stereotomy*](https://it.wikipedia.org/wiki/Stereotomy)*“* (1985) che parla di introspezione personale e contiene la bellissima “[*Limelight*](https://it.wikipedia.org/wiki/Limelight_(The_Alan_Parsons_Project))” (la prima canzone che ho ascoltato in vita mia degli APP, grazie ad una nota pubblicità televisiva) cantata da [Gary Brooker](https://it.wikipedia.org/wiki/Gary_Brooker) dei [Procol Harum](https://it.wikipedia.org/wiki/Procol_Harum).
 
-Altri due anni e arriva un nuovo album,”[*Gaudì*](https://it.wikipedia.org/wiki/Gaudi_(The_Alan_Parsons_Project))” (1987), ispirato alle opere dell’architetto spagnolo [Antoni Gaudì](https://it.wikipedia.org/wiki/Antoni_Gaud%C3%AD), che però è ben lontano dai fasti di [*“Eye in the Sky”*](https://docs.google.com/document/d/1ljM3oi9xlj5n9dMJM6rbmkGCwFj2pAUX4F-i8R7K3mo/edit#heading=h.3l2rlyublbpy).
+Altri due anni e arriva un nuovo album,”[*Gaudì*](https://it.wikipedia.org/wiki/Gaudi_(The_Alan_Parsons_Project))” (1987), ispirato alle opere dell’architetto spagnolo [Antoni Gaudì](https://it.wikipedia.org/wiki/Antoni_Gaud%C3%AD), che però è ben lontano dai fasti di [*“Eye in the Sky”*](https://it.wikipedia.org/wiki/Eye_in_the_Sky_(album)).
 
 Nel 1990 Alan ed Eric producono l’opera teatrale “[*Freudiana*](https://it.wikipedia.org/wiki/Freudiana)”, ispirata al padre della psicologia [Sigmund Freud](https://it.wikipedia.org/wiki/Sigmund_Freud), che però non avrà un gran riscontro, deludendo lo stesso Parsons, il quale ritiene che nel panorama dell’epoca non ci fosse abbastanza spazio per opere del genere.
 
