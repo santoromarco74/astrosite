@@ -320,7 +320,11 @@ Solo **controllare e riferire**: nessuna modifica, niente repository, niente Mak
 1. **Link**: dalla sitemap `https://lamusicadelsanto.it/sitemap-0.xml` apri ogni pagina e
    controlla link e immagini. Interni: segnala ogni risposta diversa da 200 (dopo i redirect).
    Esterni: segnala 404, 410 e mancate risposte; ignora 403 e 429 (blocchi anti-bot), salvo una
-   riga a parte se sono tanti.
+   riga a parte se sono tanti. Segnala anche, a prescindere dalla risposta, i link che non
+   portano a una pagina pubblica: `docs.google.com` (bozze private dell'epoca WordPress),
+   `translate.goog` / `translate.googleusercontent.com` (pagine passate da Google Traduttore) e
+   indirizzi senza dominio vero (es. `http://grunge`). Google risponde comunque 200, quindi il
+   solo codice non basta.
 2. **Sicurezza**:
    - `/wp-login.php`, `/xmlrpc.php` e `/wp-admin/` rispondono 410;
    - `http://lamusicadelsanto.it` e `https://www.lamusicadelsanto.it` reindirizzano (301) a
@@ -402,6 +406,7 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 | 17/11/2026 | Fonti: Wikipedia solo per orientarsi; per ogni scheda almeno tre fonti non Wikipedia, di cui una primaria e una italiana (elenco nel file del Ricercatore) |
 | 17/11/2026 | Voce unica: una tesi per pezzo, mai l'ordine delle fonti, tre domande a Marco prima di scrivere, al massimo una formula fissa, controllo anti-copia con `redazione/strumenti/anticopia.py`. Dopo aver trovato un sito con un pezzo sui Beastie Boys quasi uguale al nostro. Solo per i nuovi articoli |
 | 24/11/2026 | Per abbassare i costi (la consegna di *Freddie Mercury* è costata circa 785.000 token di agenti): modello `sonnet` anche per Ricercatore e Revisore; `giorni.py` scarica in parallelo e si ferma entro 100 secondi, così il Calendario lo lancia una volta sola |
+| 02/12/2026 | Manutenzione mensile: si segnalano anche i link a Google Doc privati e a Google Traduttore, dopo averne trovati 41 in 7 articoli (pull request #40) |
 | 18/11/2026 | Redazione più snella: tetto di chiamate per agente, scheda al massimo ~10 KB, revisore che riapre le fonti solo per i 6 fatti chiave, modello `sonnet` per Calendario, Fotografo e Grafico, script `giorni.py` per gli elenchi del Calendario, una sola scrittura sul ramo a lavoro finito |
 | 16/11/2026 | Calendario: ricerca obbligatoria giorno per giorno (nati, morti, eventi) e segnalazione dei classici non tondi, dopo che erano sfuggiti i 60 anni di Jeff Buckley (17/11) e il «White Album» (22/11) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |
