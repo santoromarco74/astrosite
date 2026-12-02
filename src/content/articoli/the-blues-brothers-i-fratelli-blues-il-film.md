@@ -29,9 +29,9 @@ Infatti nel 1971 entra nella compagnia teatrale “[Second City](https://www.sec
 
 Di lui infatti si ricorda particolarmente il periodo in cui si esibiva nello show della [NBC](https://www.nbc.com/), il *“*[*Saturday Night Live*](https://it.wikipedia.org/wiki/Saturday_Night_Live)*”*, dal 1975 al 1979, dove arrivò ad interpretare circa 60 personaggi diversi, per lo più imitazioni di artisti famosi come quella di [Joe Cocker](https://it.wikipedia.org/wiki/Joe_Cocker).
 
-Nel 1978 viene scritturato dal regista [John Landis](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.3qfmyjqs9jwt) per il film “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))“, dove interpreta uno scapestrato studente universitario, Bluto Blutarsky, che si dedica a tutto, tranne che allo studio, e che ricalca abbastanza anche la vita reale di Belushi.
+Nel 1978 viene scritturato dal regista [John Landis](https://it.wikipedia.org/wiki/John_Landis) per il film “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))“, dove interpreta uno scapestrato studente universitario, Bluto Blutarsky, che si dedica a tutto, tranne che allo studio, e che ricalca abbastanza anche la vita reale di Belushi.
 
-Nel 1980 interpreta il film “*Blues Brothers*“, di e con [Dan Aykroyd](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.4cm2ti95ur62), dove raggiunge la definitiva consacrazione, tanto che John avrebbe dovuto recitare in “[*Ghostbusters – Acchiappafantasmi*](https://it.wikipedia.org/wiki/Ghostbusters_-_Acchiappafantasmi)*“,* sempre con Aykroyd, se non fosse che, a causa della sua prematura scomparsa, la parte venne data a [Bill Murray](https://it.wikipedia.org/wiki/Bill_Murray).
+Nel 1980 interpreta il film “*Blues Brothers*“, di e con [Dan Aykroyd](https://it.wikipedia.org/wiki/Dan_Aykroyd), dove raggiunge la definitiva consacrazione, tanto che John avrebbe dovuto recitare in “[*Ghostbusters – Acchiappafantasmi*](https://it.wikipedia.org/wiki/Ghostbusters_-_Acchiappafantasmi)*“,* sempre con Aykroyd, se non fosse che, a causa della sua prematura scomparsa, la parte venne data a [Bill Murray](https://it.wikipedia.org/wiki/Bill_Murray).
 
 John era noto anche per i suoi eccessi e per essere assiduo consumatore di droga; proprio uno di questi eccessi gli fu fatale il 5 marzo 1982, quando a causa di un mix letale tra cocaina ed eroina fu trovato senza vita nel suo appartamento di Hollywood all’età di soli 33 anni.
 
@@ -51,7 +51,7 @@ Ed è sempre sul set di un suo film, “*Doctor Detroit**“* (1983), che conosc
 
 ### L’incontro a Saturday Night Live
 
-I Blues Brothers (lett. “Fratelli Blues”) nascono come gruppo musicale composto dai due musicisti e attori [John Belushi](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.ucpv7qbfjlib) e [Dan Aykroyd](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.4cm2ti95ur62), insieme ad altri musicisti che si sono aggiunti successivamente.
+I Blues Brothers (lett. “Fratelli Blues”) nascono come gruppo musicale composto dai due musicisti e attori [John Belushi](https://it.wikipedia.org/wiki/John_Belushi) e [Dan Aykroyd](https://it.wikipedia.org/wiki/Dan_Aykroyd), insieme ad altri musicisti che si sono aggiunti successivamente.
 
 I due hanno un primo contatto fugace tramite la compagnia teatrale “Second City” che entrambi frequentavano ma il momento in cui si conoscono è il 1973  quando John irrompe dalla porta del retro del locale di proprietà di Dan a Toronto, lo [speakeasy](https://it.wikipedia.org/wiki/Speakeasy_(proibizionismo)) “[505 Club](https://www.facebook.com/pages/category/Local-business/505-Club-173071486676/)“, dove irrompe John in cerca di attori per il suo show di New York, “[*The National Lampoon Radio Hour*](https://en.wikipedia.org/wiki/The_National_Lampoon_Radio_Hour)*“.*
 
@@ -73,13 +73,13 @@ Sempre nel 1978 esce il loro album d’esordio, “[*Briefcase Full Of Blues*](h
 
 I nostri due amici sono sulla cresta dell’onda e si ritrovano a lavorare insieme sul set di “[*1941 – Allarme a Hollywood*](https://it.wikipedia.org/wiki/1941_-_Allarme_a_Hollywood)” di [Steven Spielberg](https://it.wikipedia.org/wiki/Steven_Spielberg) che però si rivela un fiasco clamoroso.
 
-Nel frattempo Aykroyd aveva scritto una sceneggiatura per un film con sé stessi come personaggi principali e la propone al regista [John Landis](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.3qfmyjqs9jwt), che conosceva già Belushi per averci lavorato in “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))*“.*
+Nel frattempo Aykroyd aveva scritto una sceneggiatura per un film con sé stessi come personaggi principali e la propone al regista [John Landis](https://it.wikipedia.org/wiki/John_Landis), che conosceva già Belushi per averci lavorato in “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))*“.*
 
 ## **Il regista John Landis**
 
 [John David Landis](https://it.wikipedia.org/wiki/John_Landis) nasce a Chicago il 3 novembre 1950 da famiglia ebraica; comincia da giovane  a lavorare come portalettere alla [20th Century Fox](https://it.wikipedia.org/wiki/20th_Century_Studios), dove fa una lunga gavetta che lo porterà a fare conoscenze importanti come [Alfred Hitchcock](https://it.wikipedia.org/wiki/Alfred_Hitchcock), con cui stringerà una profonda amicizia.
 
-Nel 1978 esordisce con successo con il film “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))*“* con [John Belushi](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.ucpv7qbfjlib) che ritroverà più avanti, quando [Dan Aykroyd](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.4cm2ti95ur62) gli proporrà il copione del film “*The Blues Brothers*“
+Nel 1978 esordisce con successo con il film “[*Animal House*](https://it.wikipedia.org/wiki/Animal_House_(film))*“* con [John Belushi](https://it.wikipedia.org/wiki/John_Belushi) che ritroverà più avanti, quando [Dan Aykroyd](https://it.wikipedia.org/wiki/Dan_Aykroyd) gli proporrà il copione del film “*The Blues Brothers*“
 
 La sceneggiatura del film inizialmente era frutto del meticoloso lavoro di Dan, al punto che era composta di 329 pagine con la storia di tutti i personaggi, lunga 3 volte quella di una standard e per questo fu accorciata e riadattata da Landis.
 
@@ -97,7 +97,7 @@ Sul set del film Landis le ha fatto una piccola dedica, con un albero con intagl
 
 Il film inizia a Chicago nel 1980 con Elwood Blues (Dan Aykroyd) che aspetta l’uscita dal carcere di [Joliet](https://it.wikipedia.org/wiki/Joliet_(Illinois)), Illinois, di suo fratello Jake (John Belushi) dopo aver scontato 3 anni per rapina.
 
-I due sono a bordo di una vecchia macchina della Polizia (una vecchia [Dodge](https://www.dodge.com/) ribattezzata “[Bluesmobile](https://docs.google.com/document/d/1f5bPfne3VNDGdpckCp0JBeBCB8ImMuwkXCK0M5uTbdg/edit#heading=h.z3l605w99jer)“) acquistata all’asta in cambio di un microfono, che a sua volta era stato scambiato con la vecchia [Cadillac](https://www.cadillac.com/).
+I due sono a bordo di una vecchia macchina della Polizia (una vecchia [Dodge](https://www.dodge.com/) ribattezzata “[Bluesmobile](https://it.wikipedia.org/wiki/Bluesmobile)“) acquistata all’asta in cambio di un microfono, che a sua volta era stato scambiato con la vecchia [Cadillac](https://www.cadillac.com/).
 
 I due decidono di far visita all’orfanotrofio cattolico dove sono cresciuti ma lì vengono a sapere dall’infermiera che li aveva cresciuti, suor Mary Stigmata detta “*la Pinguina*” ([Kathleen Freeman](https://it.wikipedia.org/wiki/Kathleen_Freeman)), che la struttura sta per chiudere perché devono versare 5.000 dollari di tasse al Fisco americano ed ovviamente ne sono sprovvisti.
 
@@ -129,7 +129,7 @@ Peccato che nel frattempo ne avevano consumati 200 in birra  e quindi adesso gli
 
 La nostra band ovviamente non può fare altro che darsela a gambe levate e, nonostante l’inseguimento che ne scaturisce, riesce a fuggire e a raggiungere il loro vecchio amico e manager Maury Sline ([Steve Lawrence](https://it.wikipedia.org/wiki/Steve_Lawrence)) con il quale raggiungono l’accordo di esibirsi nel lussuoso “*Palace Hotel Ballroom*‘” a nord sul lago [Wazzapamani](https://www.movie-locations.com/movies/b/Blues-Brothers.php), a scopo benefico, l’unico in grado di contenere 5.000 persone a cui far pagare 1 dollaro di biglietto a testa.
 
-Nella realtà il palazzo non è a nord di 106 miglia di Chicago, come detto da Elwood nel film,  ma in realtà è il [South Shore Cultural Center](http://www.hydepark.org/parks/southshore/sscc1.php), accanto alla South Shore Station di Chicago.
+Nella realtà il palazzo non è a nord di 106 miglia di Chicago, come detto da Elwood nel film,  ma in realtà è il South Shore Cultural Center, accanto alla South Shore Station di Chicago.
 
 Arriva il giorno del concerto e la band è già schierata sul palco con la sala che comincia a riempirsi; mancano solo Jake ed Elwood che, dopo aver pubblicizzato per tutto il giorno lo spettacolo, rischiano di arrivare tardi perché hanno terminato la benzina e devono spingere per ore.
 
