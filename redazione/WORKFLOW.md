@@ -10,6 +10,7 @@ Project di Claude: sono solo rimandi a questo file.
 | Come si lavora (questo file) | `redazione/WORKFLOW.md` |
 | Come si scrive | `redazione/guida-stile.md` |
 | Istruzioni di ogni agente | `.claude/agents/<nome>.md` |
+| Archivio di tutte le proposte trovate (anche non usate) | `redazione/calendario/archivio-proposte.md` |
 | Come si generano le grafiche | `scripts/social/LEGGIMI.md` |
 | Note tecniche del sito | `README.md` |
 | Dati riservati (accessi FTP, ID di Make, scadenze delle connessioni) | doc `claude/workflow-pubblicazione.md` nel Project di Claude — **mai** nel repository |
@@ -95,7 +96,11 @@ SAB 8:47   Newsletter: bozza per Substack (la invia Marco per la domenica)
 
 Agente: **Calendario** (`.claude/agents/calendario.md`).
 
-1. Elenca cosa è già uscito (`src/content/articoli/`) per non riproporlo.
+1. Elenca cosa è già uscito (`src/content/articoli/`) per non riproporlo, e legge
+   `redazione/calendario/archivio-proposte.md`: per i giorni della settimana e delle tre successive
+   riusa le voci già trovate (fatti, curiosità, fonti) invece di rifare la ricerca. Le voci ✅ si
+   ricontrollano solo nel conteggio degli anni; quelle ⓦ (solo Wikipedia) vanno verificate prima di
+   proporle. La ricerca giorno per giorno del punto 2 si fa comunque, per trovare ciò che manca.
 2. Cerca candidati per la **settimana in corso** (da lunedì a domenica): anniversari tondi e
    attualità (uscite degli ultimi 7-10 giorni o della settimana, ristampe, tour in Italia,
    film e documentari musicali, premi, morti recenti). La ricerca è **giorno per giorno**: per
@@ -113,7 +118,14 @@ Agente: **Calendario** (`.claude/agents/calendario.md`).
    settimana» (classici non tondi o scartati, una riga l'uno). Chiusura:
    «Dimmi quale pubblicare e quando (e se vuoi scriverlo tu). Se non rispondi entro mercoledì
    alle 9, scelgo io la proposta migliore e ti mando le domande.»
-5. Subito dopo programma **nella stessa sessione** (`send_later`) un promemoria per mercoledì
+5. **Archivio**: tutto quello che il Calendario ha consegnato (le tre proposte, la riserva, «In arrivo»,
+   «Anche questa settimana», i nomi rilevanti emersi dallo script e lasciati fuori) si aggiunge o si
+   aggiorna in `redazione/calendario/archivio-proposte.md`, con anno dell'evento, stato, verifica e
+   fonti (formato spiegato in testa al file). Lo scrive il caporedattore nella pull request della
+   settimana; se in settimana non c'è un articolo, in una pull request a parte
+   `claude/archivio-proposte-<AAAA-MM-GG>`. Quando una voce viene scelta o pubblicata se ne aggiorna
+   lo stato (con lo slug).
+6. Subito dopo programma **nella stessa sessione** (`send_later`) un promemoria per mercoledì
    alle 9:00 (Europe/Rome): «Controllo di mercoledì: se Marco non ha scelto, scegli la proposta
    migliore, mandagli le tre domande e prepara scheda e foto seguendo la Fase 2 di
    redazione/WORKFLOW.md; l'articolo si scrive solo dopo le sue risposte». Se Marco
@@ -403,5 +415,6 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 | 17/11/2026 | Voce unica: una tesi per pezzo, mai l'ordine delle fonti, tre domande a Marco prima di scrivere, al massimo una formula fissa, controllo anti-copia con `redazione/strumenti/anticopia.py`. Dopo aver trovato un sito con un pezzo sui Beastie Boys quasi uguale al nostro. Solo per i nuovi articoli |
 | 24/11/2026 | Per abbassare i costi (la consegna di *Freddie Mercury* è costata circa 785.000 token di agenti): modello `sonnet` anche per Ricercatore e Revisore; `giorni.py` scarica in parallelo e si ferma entro 100 secondi, così il Calendario lo lancia una volta sola |
 | 18/11/2026 | Redazione più snella: tetto di chiamate per agente, scheda al massimo ~10 KB, revisore che riapre le fonti solo per i 6 fatti chiave, modello `sonnet` per Calendario, Fotografo e Grafico, script `giorni.py` per gli elenchi del Calendario, una sola scrittura sul ramo a lavoro finito |
+| 05/12/2026 | Archivio delle proposte in `redazione/calendario/archivio-proposte.md`: tutte le proposte trovate, anche non usate, si salvano lì e il Calendario le riusa invece di rifare la ricerca (richiesta di Marco) |
 | 16/11/2026 | Calendario: ricerca obbligatoria giorno per giorno (nati, morti, eventi) e segnalazione dei classici non tondi, dopo che erano sfuggiti i 60 anni di Jeff Buckley (17/11) e il «White Album» (22/11) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |

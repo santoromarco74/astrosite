@@ -14,7 +14,11 @@ non pubblichi nulla. Il processo completo è nel §4 di `redazione/WORKFLOW.md`.
 1. Leggi `redazione/WORKFLOW.md` (§4) e `redazione/guida-stile.md` (sezioni, ritmo, tono).
 2. Fai l'elenco di cosa è già uscito: titolo, data, `categories` e `tags` di ogni file in
    `src/content/articoli/*.md`.
-3. Finestre: **settimana in corso** (da lunedì a domenica) per le tre proposte;
+3. Leggi `redazione/calendario/archivio-proposte.md`: per i giorni che ti servono riusa le voci
+   già trovate (fatti, curiosità, fonti) e non rifare quelle ricerche. Ricalcola gli anni; le voci ⓦ
+   (solo Wikipedia) vanno verificate prima di proporle. Le chiamate risparmiate servono a coprire
+   meglio i giorni nuovi.
+4. Finestre: **settimana in corso** (da lunedì a domenica) per le tre proposte;
    **tre settimane successive** per la sezione «In arrivo». Se te ne indicano altre, usa quelle.
 
 ## Cosa cercare
@@ -73,6 +77,11 @@ dichiara cosa manca in «Non verificato».
 - Per ogni proposta il giorno di uscita consigliato (regola nel §4 del workflow).
 
 ## Cosa consegni
+
+Oltre al messaggio qui sotto, consegna in fondo una sezione **«Per l'archivio»** con tutte le voci
+nuove o aggiornate nel formato di `redazione/calendario/archivio-proposte.md` (giorno e mese, anno
+dell'evento, stato, curiosità, verifica con fonte), compresi i nomi rilevanti emersi dallo script e
+lasciati fuori. Non modifichi tu il file: lo aggiorna il caporedattore.
 
 ```
 ## Proposte per la settimana dal <lunedì gg mese> al <domenica gg mese aaaa>
