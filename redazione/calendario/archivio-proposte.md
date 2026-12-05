@@ -10,21 +10,140 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   dell'anniversario si ricalcola per qualsiasi anno (anno di uscita − anno dell'evento).
 - **Stato**: `usata` (articolo pubblicato, con slug) · `proposta` (nelle tre proposte, non scelta) ·
   `scelta poi scartata` · `riserva` · `in arrivo` · `segnalata` (tra «Anche questa settimana»).
+  Tra parentesi la settimana in cui è stata trovata.
 - **Verifica**: ✅ data confermata su almeno una fonte aperta non Wikipedia (fonte indicata) ·
-  ⓦ solo Wikipedia (elenco dello script `giorni.py`): va verificata prima di proporla.
-- Le **curiosità** sono riassunti con parole nostre di ciò che è stato letto nelle fonti indicate.
-  Prima di usarle in un articolo il Ricercatore le riapre comunque (§5).
-- Per l'**attualità** (uscite, tour, notizie) conta solo la settimana in cui è stata trovata:
+  ⓦ solo Wikipedia o suoi mirror (o elenco dello script `giorni.py`): va verificata prima di proporla ·
+  ❔ fonte non riportata nel messaggio originale.
+- Le **curiosità** sono riassunti di ciò che è stato letto nelle fonti indicate. Prima di usarle
+  in un articolo il Ricercatore le riapre comunque (§5).
+- Per l'**attualità** (uscite, tour, film in sala) conta solo la settimana in cui è stata trovata:
   è registrata per memoria, non per essere riproposta.
+- Provenienza: settimane dal 26/10 al 23/11/2026 ricopiate dai messaggi delle sessioni del lunedì
+  (PDF «Programmazione articoli» mandato da Marco il 5/12/2026); settimana del 30/11/2026 dalla
+  consegna del Calendario. Le fonti sono quelle citate nei messaggi: dove il messaggio dava solo il
+  nome del sito, il link va ritrovato.
 
 ---
 
+## Ottobre
+
+### 27 ottobre
+
+- ***Skylarking*, XTC**, uscito il 27 ottobre **1986** — album
+  - Stato: proposta (settimana del 26/10/2026, 40 anni), non scelta. Quel giorno è uscito invece `back-to-black-amy-winehouse-20-anni`.
+  - Curiosità: sessioni tese con il produttore Todd Rundgren (Partridge parlò di «un bunker con due Hitler»); «Dear God» non era nelle prime stampe, uscì come lato B di «Grass» ed entrò nell'edizione USA grazie ai DJ; sul retro di copertina la band è in uniformi scolastiche per un malinteso (Partridge voleva abiti da quaccheri).
+  - Verifica: ⓦ (Wikipedia, «Skylarking»).
+
+### 30 ottobre
+
+- ***Meddle*, Pink Floyd**, uscito il 30 ottobre **1971** negli USA — album
+  - Stato: proposta (settimana del 26/10/2026, 55 anni), non scelta.
+  - Curiosità: «Echoes» (23:30) occupa tutto il lato B; il «ping» iniziale è una nota di piano di Richard Wright passata in un altoparlante Leslie; l'ululato in «Seamus» è del cane di Steve Marriott.
+  - Verifica: ⓦ (mirror di Wikipedia). ⚠️ Per il Regno Unito le fonti danno il 5 o il 13 novembre 1971: da chiarire sul sito ufficiale.
+  - Sul blog: altri pezzi sui Pink Floyd (`atom-heart-mother-pink-floyd-la-mucca-numero-uno`, `pink-floyd-the-dark-side-of-the-moon`, `wish-you-were-here-…`).
+
 ## Novembre
+
+### 7 novembre
+
+- **Leonard Cohen**, morto il 7 novembre **2016** a Los Angeles, a 82 anni (annuncio l'11 novembre, a funerali già fatti a Montréal) — storie
+  - Stato: **usata** → `leonard-cohen-lultimo-salotto` (7/11/2026).
+  - Verifica: ✅ Rockol, Artribune.
+- **Joni Mitchell**, nata il 7 novembre (1943, se gli 83 anni nel 2026 sono giusti) — **non verificata** (citata nel messaggio del 2/11/2026 senza fonte aperta).
+
+### 8 novembre
+
+- ***Led Zeppelin IV***, uscito l'8 novembre **1971** (Atlantic, prodotto da Jimmy Page) — album
+  - Stato: **usata** → `led-zeppelin-iv-quattro-simboli-e-nessun-nome` (pubblicata il 3/11/2026).
+  - Verifica: ✅ This Day in Music (più Wikiwand).
+
+### 12 novembre
+
+- ***Nursery Cryme*, Genesis**, uscito il 12 novembre **1971** — album
+  - Stato: proposta (settimana del 9/11/2026, 55 anni) e indicata come la migliore dal caporedattore, non scelta.
+  - Verifica: ✅ Glide Magazine (più Wikiwand).
+
+### 13 novembre
+
+- ***Fear of Music*, Talking Heads** (1979): edizione super deluxe annunciata per il 13 novembre 2026 — imperdibili
+  - Stato: riserva (settimana del 9/11/2026), non usata.
+  - Verifica: data della ristampa solo da elenchi di uscite (Rolling Stone Italia, Ultimate Classic Rock, Newsic).
+
+### 15 novembre
+
+- ***Licensed to Ill*, Beastie Boys**, uscito il 15 novembre **1986** — album
+  - Stato: **usata** → `licensed-to-ill-beastie-boys-40-anni` (15/11/2026).
+  - Verifica: ✅ (articolo pubblicato; nel messaggio della settimana fonte Wikiwand e date «confermate su più fonti»); pacchetto nel Project, `claude/pacchetto_licensed_to_ill_40_2026-11-09.md`.
+
+### 17 novembre
+
+- **Jeff Buckley**, nato il 17 novembre **1966** — storie
+  - Stato: **usata** → `jeff-buckley-60-anni` (17/11/2026). Era la riserva Imperdibili («Grace») in una delle proposte della settimana del 16/11/2026.
+
+### 18 novembre
+
+- ***Achtung Baby*, U2**, uscito il 18 novembre **1991** — album
+  - Stato: **usata** → `achtung-baby-u2-35-anni` (19/11/2026).
+- **Sharon Jones** (Sharon Jones & the Dap-Kings), morta il 18 novembre **2016** a 60 anni — storie / imperdibili
+  - Stato: riserva (settimana del 16/11/2026) con il disco *Give the People What They Want* (2014, candidato ai Grammy come miglior album R&B), non usata.
+  - Curiosità: prima della musica faceva la guardia carceraria a Rikers Island.
+  - Verifica: ✅ The Current, The Fader.
+
+### 19 novembre
+
+- ***Thirty Three & 1/3*, George Harrison**, uscito il 19 novembre **1976** nel Regno Unito (24 novembre negli USA) — album
+  - Stato: proposta (settimana del 16/11/2026, 50 anni), non scelta.
+  - Curiosità: primo disco della sua etichetta Dark Horse; registrato da maggio a settembre 1976 nello studio di casa a Friar Park, prodotto con Tom Scott; tre brani ebbero video comici, due diretti da Eric Idle; il singolo «This Song» arrivò al n. 25 della Hot 100 USA.
+  - Verifica: ✅ Beatles Bible, Musicalphabet.
+
+### 20 novembre
+
+- **Duane Allman**, nato il 20 novembre **1946** a Nashville, morto il 29 ottobre **1971** a 24 anni — storie
+  - Stato: proposta (settimana del 16/11/2026, 80 anni), non scelta. Prossimi agganci: 60 anni dalla morte il 29 ottobre 2031, 85 anni dalla nascita il 20 novembre 2031.
+  - Curiosità: session man a Muscle Shoals per Wilson Pickett e Aretha Franklin; suona in *Layla and Other Assorted Love Songs* (1970) di Derek and the Dominos, Clapton lo voleva nel gruppo ma lui rifiutò; dopo la sua morte la band completò *Eat a Peach* (1972).
+  - Verifica: ✅ Georgia Encyclopedia, Ultimate Classic Rock. Trovato anche dallo script `giorni.py` nella prova del 18/11/2026 (★).
+
+### 23 novembre
+
+- **R. L. Burnside**, nato il 23 novembre **1926** — segnalata (settimana del 23/11/2026, 100 anni). Verifica: ❔.
+
+### 24 novembre
+
+- **Freddie Mercury**, morto il 24 novembre **1991** — storie
+  - Stato: **usata** → `freddie-mercury-35-anni` (24/11/2026). Collegato anche `the-queen-live-at-knebworth-9-agosto-1986`.
+- **Pino Donaggio**, **Pete Best** e **Donald «Duck» Dunn**, nati il 24 novembre **1941** — segnalate (settimana del 23/11/2026, 85 anni). Verifica: ❔. Donaggio è una possibile chicca italiana.
+
+### 25 novembre
+
+- ***L'ultimo valzer***: ultimo concerto di The Band al Winterland di San Francisco il 25 novembre **1976**, filmato da Martin Scorsese (film del 1978) — film / storie
+  - Stato: proposta (settimana del 23/11/2026, 50 anni), non scelta.
+  - Curiosità: era il giorno del Ringraziamento e Bill Graham servì una cena col tacchino a circa 5.000 persone; Scorsese girò con sette cineprese 35 mm su una scenografia presa in prestito dalla *Traviata* dell'Opera di San Francisco; sul palco Dylan, Neil Young, Joni Mitchell, Van Morrison, Muddy Waters, Clapton; Levon Helm sosteneva che il film desse troppo spazio a Robertson (è la sua versione).
+  - Verifica: ✅ bestclassicbands.com, cinematografo.it.
+
+### 26 novembre
+
+- ***Dangerous*, Michael Jackson**, uscito il 26 novembre **1991** — segnalata (settimana del 23/11/2026, 35 anni; scartata per non fare il terzo album-anniversario di fila). Verifica: ❔.
+
+### 27 novembre
+
+- **Jimi Hendrix**, nato il 27 novembre **1942** — segnalata (84 anni nel 2026, non tondo; 85 nel 2027). Verifica: ❔.
+- **Michael Giles e Andy Taylor** → **usata** `michael-giles-andy-taylor` (27/11/2026).
+
+### 28 novembre
+
+- ***Let It Bleed*, Rolling Stones**, uscito il 28 novembre **1969** — segnalata (57 anni nel 2026; 60 nel 2029). Verifica: ❔.
+
+### 29 novembre
+
+- **George Harrison**, morto il 29 novembre **2001** a Los Angeles, a 58 anni — storie
+  - Stato: **usata** → `george-harrison-25-anni` (29/11/2026).
+  - Curiosità del messaggio: morì in una casa di Paul McCartney e il primo certificato di morte riportava un indirizzo inesistente (la procura aprì un'indagine); Ravi Shankar suonò il sitar accanto a lui; ceneri disperse nel Gange.
+  - Verifica: ✅ beatlesbible.com, thisdayinmusic.com.
 
 ### 30 novembre
 
 - **Red Canzian (Pooh)**, nato il 30 novembre **1951** a Quinto di Treviso (all'anagrafe Bruno Canzian) — storie
-  - Stato: proposta nella settimana del 30/11/2026 (75 anni), **scelta poi scartata** da Marco il 1/12/2026 per Jaco Pastorius. Ricerca e foto non scritte sul ramo.
+  - Stato: proposta (settimana del 30/11/2026, 75 anni), **scelta poi scartata** da Marco il 1/12/2026 per Jaco Pastorius. Ricerca e foto non scritte sul ramo.
   - Curiosità: provino per i Pooh il 15 febbraio 1973 nella lavanderia di un hotel (i rotoli di carta igienica aiutavano l'acustica), per sostituire Riccardo Fogli; non aveva mai suonato il basso, veniva dal gruppo prog Prototipi; nel 1992 un libro sui bonsai comprato in autogrill, poi un suo manuale sul tema; vegano dal 2009; nato in una villa data alla famiglia più povera del paese, oggi vive in una villa del Seicento a pochi chilometri.
   - Collegamento: secondo Rolling Stone Italia avrebbe portato il basso fretless nel pop italiano dopo aver visto Jaco Pastorius dal vivo (una sola fonte; citato nel nostro [Jaco Pastorius](/jaco-pastorius-75-anni/)).
   - Foto trovate su Commons: `File:Red_Canzian.JPG` (Lamezia Terme 2013, Stefano.1991, CC BY-SA 4.0, buona per la copertina); `File:Pooh_in_concert.JPG` (Monza 26/07/2004, Broc, CC BY-SA 3.0). Altre foto valide scarse: per la galleria serve Depositphotos.
@@ -47,6 +166,8 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   - Stato: **usata** → [`jaco-pastorius-75-anni`](/jaco-pastorius-75-anni/), pubblicata il 1/12/2026 (pull request #39). Scheda completa in `redazione/schede/jaco-pastorius-75-anni.md`.
   - Prossimi agganci: 40 anni dalla morte il 21 settembre 2027 (solo come ripresa, con link al pezzo).
   - Verifica: ✅ [jacopastorius.com](https://jacopastorius.com/life), [All About Jazz](https://www.allaboutjazz.com/php/fact.php?id=3323), [Encyclopedia.com](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/pastorius-jaco-john-francis).
+- **Sex Pistols da Bill Grundy** in TV, 1° dicembre **1976** — storie
+  - Stato: in arrivo (settimana del 23/11/2026, 50 anni), non usata. Verifica: ❔.
 - **Gilbert O'Sullivan**, nato il 1° dicembre **1946** — storie
   - Stato: segnalata (80 anni nel 2026). Verifica: ⓦ, da confermare.
 
@@ -75,6 +196,8 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 
 ### 5 dicembre
 
+- **Concerto «Smile Jamaica» di Bob Marley**, 5 dicembre **1976**, due giorni dopo l'attentato — storie
+  - Stato: in arrivo (settimana del 23/11/2026, 50 anni), non usata. Verifica: ❔.
 - **Patricia Kaas**, nata il 5 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ⓦ.
 - **Little Richard**, nato il 5 dicembre **1932** — segnalata (94 anni nel 2026; 95 nel 2027). Verifica: ⓦ.
 - **Andy Kim**, nato il 5 dicembre **1946** — segnalata (80 anni nel 2026). Verifica: ⓦ.
@@ -82,7 +205,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 6 dicembre
 
 - **Randy Rhoads** (Quiet Riot, Ozzy Osbourne), nato il 6 dicembre **1956** a Santa Monica, morto nel 1982 — storie
-  - Stato: proposta nella settimana del 30/11/2026 (70 anni, in coppia con Peter Buck), non scelta.
+  - Stato: proposta (settimana del 30/11/2026, 70 anni, in coppia con Peter Buck), non scelta.
   - Curiosità: la madre gestiva una scuola di musica, la Musonia; chitarra folk e classica a 7 anni; un concerto di Alice Cooper nel 1971 gli aprì la strada; stanco dei Quiet Riot senza contratto, fece il provino per Ozzy, che lo prese sul posto; nel 1981 pensava di studiare chitarra classica alla UCLA.
   - Verifica: ✅ [iHeart](https://www.iheart.com/content/2019-12-06-20-things-you-might-not-know-about-randy-rhoads/).
 - **Peter Buck** (R.E.M.), nato il 6 dicembre **1956** — storie
@@ -97,13 +220,13 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 7 dicembre
 
 - **Greg Lake** (King Crimson, Emerson, Lake & Palmer), nato il 10 novembre 1947 a Bournemouth, morto il 7 dicembre **2016** — storie
-  - Stato: **in arrivo** (10 anni nel 2026). Ripresa dichiarata del nostro `king-crimson-in-the-court-of-crimson-king`. Adatto al periodo: «I Believe in Father Christmas».
+  - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Ripresa dichiarata del nostro `king-crimson-in-the-court-of-crimson-king`. Adatto al periodo: «I Believe in Father Christmas».
   - Verifica: ✅ [Louder](https://www.loudersound.com/features/greg-lake-november-10-1947-december-7-2016).
 
 ### 8 dicembre
 
 - ***Hotel California*, Eagles**, uscito l'8 dicembre **1976** — album
-  - Stato: **in arrivo** (50 anni nel 2026).
+  - Stato: **in arrivo** (proposto due volte, nelle settimane del 23/11 e del 30/11/2026; 50 anni).
   - Curiosità: primo disco con Joe Walsh al posto di Bernie Leadon; due singoli al numero uno; otto settimane in testa alla Billboard 200.
   - Verifica: ✅ [American Songwriter](https://americansongwriter.com/on-this-day-in-1976-the-eagles-released-an-iconic-album-that-ushered-in-a-new-era-for-the-band).
 - **Sinéad O'Connor**, nata l'8 dicembre 1966 — **non verificata** (ricordata a memoria dal Calendario, non letta in nessuna fonte): da controllare prima di proporla.
@@ -116,20 +239,44 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 25 dicembre
 
 - **George Michael**, morto il 25 dicembre **2016** nella sua casa fuori Londra, a 53 anni — storie
-  - Stato: **in arrivo** (10 anni nel 2026). Il giorno è Natale: valutare l'uscita il 24.
+  - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Il giorno è Natale: valutare l'uscita il 24.
   - Verifica: ✅ [Gulf News](https://gulfnews.com/entertainment/music/george-michael-death-a-tragic-year-for-music-1.1951693).
 
 ---
 
 ## Senza data: riserve Imperdibili
 
-- **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**) — imperdibili
-  - Stato: riserva nella settimana del 30/11/2026, non usata. Sul blog non c'è nulla su Nick Drake.
+- **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**)
+  - Stato: riserva (settimana del 30/11/2026), non usata. Sul blog non c'è nulla su Nick Drake.
   - Curiosità: registrato di notte in due sessioni nell'ottobre 1971 ai Sound Techniques di Chelsea, con John Wood; circa 28 minuti; all'epoca vendette poco, poi disco di platino dopo la morte di Drake (novembre 1974).
   - Verifica: ✅ [uDiscover Music](https://www.udiscovermusic.com/stories/pink-moon-nick-drake). Nota: il 25 febbraio 2027 sono 55 anni (album tondo).
+- **Joni Mitchell, *Blue*** (uscito il 22 giugno **1971**, Reprise, prodotto da lei, registrato agli A&M Studios di Hollywood)
+  - Stato: riserva (settimana del 2/11/2026), non usata.
+  - Curiosità: ci suonano James Taylor e Stephen Stills; nel 2003 è al 30° posto nella lista dei 500 dischi di Rolling Stone.
+  - Verifica: ⓦ. Nota: il 22 giugno 2026 erano 55 anni.
+- **The Band, *The Band*** (1969, il «disco marrone»)
+  - Stato: riserva (settimana del 23/11/2026), non usata. Verifica: ❔ (nel messaggio «va ancora verificato»).
+- **Michael Kiwanuka, *Fudge*** (Polydor, uscito il 23 ottobre 2026)
+  - Stato: riserva (settimana del 26/10/2026), non usata. Più attualità che classico.
+  - Curiosità: autoprodotto con Joe Connell, archi di Rosie Danvers, registrato prima dell'ictus del luglio 2025; per l'NME «un dono inaspettato».
+  - Verifica: ✅ NME.
+- **Talking Heads, *Fear of Music*** (1979) e **Sharon Jones & the Dap-Kings, *Give the People What They Want*** (2014): vedi 13 e 18 novembre.
 
 ## Attualità registrata (non da riproporre)
 
+- **Settimana del 26/10/2026**: Queens of the Stone Age, nuovo album (titolo riportato nel messaggio come «Perfecth», da ricontrollare), Matador, 30 ottobre 2026: nove brani prodotti da Josh Homme e Michael Shuman, singolo «Insignificant Other», tour negli stadi nordamericani con i Foo Fighters, nessuna data italiana. Proposta, non scelta. Fonte: Blabbermouth.
+- **Settimana del 2/11/2026**:
+  - Gianna Nannini, *GiannaGold* (Emi/Universal, 6 novembre 2026): 29 brani, 4 inediti (tra cui «America Inc.» con Marracash e «Meraviglioso errore» scritta con Brunori Sas e Dimartino) e 10 riarrangiamenti orchestrali; 19 settembre 2026 Waldbühne di Berlino con circa 20.000 persone; tour italiano dal 13 marzo 2027 a Livorno. Il legame con il debutto del 1976 (*Gianna Nannini*, Dischi Ricordi, produttore Claudio Fabi) è una deduzione nostra: la fonte non parla di anniversario. Proposta, non scelta. Fonti: LaPresse, Wikipedia.
+  - Kings of Leon, *O My Beloved* (6 novembre 2026): decimo album, il primo prodotto interamente dalla band, acustico, 13 tracce. Fonte: JamBase. Nella stessa data anche James Blunt e l'album natalizio di Alanis Morissette.
+- **Settimane del 9/11 e del 16/11/2026**: U2, *Carnaval De Luz* (13 novembre 2026), nove anni dopo il precedente: 12 tracce prodotte da Jacknife Lee, Brian Eno coautore di tre brani, «Torn» in chiusura è un duetto con Dolly Parton presentato come la sua ultima registrazione vocale; San Siro, Milano, 5 e 6 luglio 2027. Proposta due volte, non scelta (poi indicata come possibile ripresa dopo *Achtung Baby*). Fonti: Spin, L'Adige.
+- **Settimana del 16/11/2026**: Joe Strummer, *003* (20 novembre 2026). Proposta in una delle due versioni della lista, non scelta. Sul blog c'è già `joe-strummer-lo-strimpellatore-che-scosse-il-mondo` (2021). Fonte non riportata.
+- **Settimana del 23/11/2026**: *Lorenzo – L'incredibile avventura di Jovanotti* di Dario Zonta e Carlo Zoratti, in sala solo dal 26 novembre al 2 dicembre 2026: oltre quarant'anni di carriera, filmati privati e il lavoro in studio con Rick Rubin (aggancio con il pezzo sui Beastie Boys). Proposta, non scelta. Fonti: Italpress, Rolling Stone Italia.
 - **Settimana del 30/11/2026**:
   - Elisa, ***Kintsugi*** (12° album in studio), uscito il 27 novembre 2026; title track scritta e prodotta con Dardust. Proposta, non scelta. Fonte: [Sorrisi](https://www.sorrisi.com/musica/guida-settimana-2026-48/) (data da confermare sull'etichetta).
   - Fiorella Mannoia, *Anime Salve* dal vivo (De André e Fossati), 27 novembre 2026; Vasco Rossi, *Vasco Live 20|26 - The Essentials*, 27 novembre 2026; Take That, *Dreamers*, e Cosmo, *Il fiore del futuro*, 20 novembre 2026. Fonte: guide settimanali di Sorrisi.
+
+## Note sulle settimane
+
+- **Settimana del 16/11/2026**: esistono due versioni della lista. Una: *Achtung Baby* (35 anni), *Thirty Three & 1/3* (50 anni), Joe Strummer *003*, riserva *Grace* di Jeff Buckley. L'altra: Duane Allman (80 anni), *Thirty Three & 1/3*, U2 *Carnaval De Luz*, riserva Sharon Jones. Sono archiviate tutte e due.
+- **Prova dello script `giorni.py` del 18/11/2026** (pull request #30): sul 20 e 22 novembre uscirono anche Dr. John (★), Jesse Colin Young e Aston Barrett, senza il giorno preciso di ciascuno nel resoconto. Non proposti. Verifica: ⓦ.
+- **Settimane del 26/10 e del 16/11/2026**: Wikipedia non era raggiungibile da quelle sessioni; le date sono state prese solo da fonti che si potevano aprire.
