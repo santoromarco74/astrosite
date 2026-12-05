@@ -31,7 +31,7 @@ Nel 2018 contava 700 mila residenti ed è la ventitreesima città degli Stati Un
 
 La città musicalmente è sempre stata molto attiva: negli anni trenta vedeva gli albori della musica jazz ma ancor di più è diventata famosa per aver dato i natali al famoso chitarrista [Jimi Hendrix](https://it.wikipedia.org/wiki/Jimi_Hendrix).
 
-A metà degli anni ’80 la città divenne la culla del panorama “*grunge*” dando vita a gruppi famosi come [Soundgarden](https://it.wikipedia.org/wiki/Soundgarden), [Pearl Jam](https://it.wikipedia.org/wiki/Pearl_Jam) e [Nirvana](https://docs.google.com/document/d/1GF6O1aQc0PETgpQCZWFoym-zvmzYcA338LOVwwHyDzc/edit#heading=h.ns0ttro0bgfn).
+A metà degli anni ’80 la città divenne la culla del panorama “*grunge*” dando vita a gruppi famosi come [Soundgarden](https://it.wikipedia.org/wiki/Soundgarden), [Pearl Jam](https://it.wikipedia.org/wiki/Pearl_Jam) e [Nirvana](https://it.wikipedia.org/wiki/Nirvana_(gruppo_musicale)).
 
 La città è nota per essere la sede della compagnia aerea [Boeing](https://www.boeing.com/) e questo da sempre è stato un po’ la croce e delizia della città perché in base alle fluttuazioni di mercato dell’agenzia stessa si creavano complessi occupazionali o disoccupazione a livelli inverosimili, creando sacche di povertà molto diffuse.
 

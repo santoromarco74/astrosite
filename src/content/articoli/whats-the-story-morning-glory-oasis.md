@@ -53,7 +53,7 @@ Ed è proprio in quel momento, mentre qualcosa finisce, c’è qualcos’altro c
 
 ## Gli Oasis
 
-Gli Oasis nascono proprio sul finire del movimento di [Madchester](https://docs.google.com/document/d/1iH0x3QtHAbusNGrNsLFaI9N_XybNW3e3FXgUUf3QOtM/edit#heading=h.72vglqzhcj2o), anno 1991, dalla formazione iniziale dei The Rain, con [Paul McGuigan](https://it.wikipedia.org/wiki/Paul_McGuigan_(musicista)) (detto *Guigsy*) al basso, [Paul Arthurs](https://it.wikipedia.org/wiki/Paul_Arthurs) (detto *Bonehead*) alla chitarra, [Tony McCarroll](https://it.wikipedia.org/wiki/Tony_McCarroll) alla batteria e Chris Hutton come cantante.
+Gli Oasis nascono proprio sul finire del movimento di [Madchester](https://it.wikipedia.org/wiki/Madchester), anno 1991, dalla formazione iniziale dei The Rain, con [Paul McGuigan](https://it.wikipedia.org/wiki/Paul_McGuigan_(musicista)) (detto *Guigsy*) al basso, [Paul Arthurs](https://it.wikipedia.org/wiki/Paul_Arthurs) (detto *Bonehead*) alla chitarra, [Tony McCarroll](https://it.wikipedia.org/wiki/Tony_McCarroll) alla batteria e Chris Hutton come cantante.
 
 Il punto di svolta diventa quando il gruppo decide la sostituzione di Giugsy con [Liam Gallagher](https://it.wikipedia.org/wiki/Liam_Gallagher), ma soprattutto quando nel gruppo entra a far parte il fratello [Noel](https://it.wikipedia.org/wiki/Noel_Gallagher), appena rientrato dagli Stati Uniti come roadie degli [Inspiral Carpets](https://it.wikipedia.org/wiki/Inspiral_Carpets), diventando così leader, compositore e paroliere nonché chitarrista principale.
 
