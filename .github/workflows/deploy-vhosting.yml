@@ -10,8 +10,13 @@
 #   FTP_PASSWORD  password di quell'utente
 #   FTP_DIR       cartella del sito vista da quell'utente (es. /  oppure /lamusicadelsanto.it)
 #
-# ATTENZIONE: il caricamento è a specchio. Tutto ciò che sta nella cartella del sito
-# e non fa parte del sito Astro viene CANCELLATO (tranne .well-known, cgi-bin, clone, live e commenti).
+# Caricamento per differenze (scripts/deploy_diff.py): sul server il file .deploy-manifest.json
+# tiene l'impronta di ogni file pubblicato. A ogni push si caricano solo i file nuovi o cambiati
+# (prima immagini, stili e script, poi le pagine), poi si cancellano solo i file che erano
+# nell'elenco precedente e non ci sono più, e per ultimo si aggiorna l'elenco. Le cartelle
+# .well-known, cgi-bin, clone, live e commenti non vengono mai toccate.
+# La prima volta (senza elenco sul server) si carica tutto e non si cancella nulla.
+# Avvio a mano con «completo» = ricarica tutti i file.
 #
 # Commenti: la cartella server/commenti/ (PHP) va in /commenti/ sul server con un caricamento
 # a parte, SENZA cancellazioni, così il config.php caricato a mano resta dov'è.
@@ -23,6 +28,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      completo:
+        description: 'Ricarica tutti i file, anche quelli non cambiati'
+        type: boolean
+        default: false
 
 concurrency:
   group: deploy-vhosting
@@ -32,7 +42,7 @@ jobs:
   deploy:
     if: vars.DEPLOY_VHOSTING == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -64,32 +74,56 @@ jobs:
       - name: Installa lftp
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
 
-      - name: Carica su VHosting (FTPS, a specchio)
+      - name: Prepara il caricamento (solo i file cambiati)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+          COMPLETO: ${{ github.event.inputs.completo }}
+        run: |
+          FTP_DIR="${FTP_DIR:-/}"
+          case "$FTP_DIR" in *[\"\'\ ]*) echo "FTP_DIR non deve contenere virgolette o spazi"; exit 1;; esac
+          mkdir -p "$RUNNER_TEMP/deploy"
+          # elenco dell'ultima pubblicazione. Se la connessione fallisce il job si ferma; se l'elenco
+          # non c'è (primo giro) si carica tutto senza cancellare nulla.
+          LFTP_BASE="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate yes; set net:max-retries 3; set net:timeout 30; set cmd:fail-exit yes"
+          NOMI=$(lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "$LFTP_BASE; cd $FTP_DIR; cls -1a; bye")
+          if printf '%s\n' "$NOMI" | grep -qxF '.deploy-manifest.json'; then
+            lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "$LFTP_BASE; cd $FTP_DIR; get .deploy-manifest.json -o $RUNNER_TEMP/deploy/vecchio.json; bye"
+          else
+            echo "Nessun elenco precedente sul server: primo giro, si carica tutto senza cancellare nulla"
+          fi
+          OPZ=""
+          if [ "$COMPLETO" = "true" ]; then OPZ="--completo"; fi
+          python3 scripts/deploy_diff.py dist "$RUNNER_TEMP/deploy/vecchio.json" \
+            "$RUNNER_TEMP/deploy/nuovo.json" "$RUNNER_TEMP/deploy/comandi.lftp" $OPZ
+
+      - name: Carica su VHosting (FTPS, solo i file cambiati)
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           FTP_DIR: ${{ secrets.FTP_DIR }}
         run: |
-          # cartella di destinazione: niente virgolette (lftp le tratterebbe come parte del nome)
           FTP_DIR="${FTP_DIR:-/}"
-          case "$FTP_DIR" in *[\"\'\ ]*) echo "FTP_DIR non deve contenere virgolette o spazi"; exit 1;; esac
+          # cmd:fail-exit: al primo errore ci si ferma, prima di cancellare qualcosa e di caricare
+          # il nuovo elenco; al giro dopo si ricaricano le differenze. Il primo giro (tutti i file
+          # uno alla volta) è lento: per questo il limite è di 40 minuti.
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
             set ftp:ssl-force true;
             set ftp:ssl-protect-data true;
             set ssl:verify-certificate yes;
             set net:max-retries 3;
             set net:timeout 30;
-            mirror --reverse --delete --verbose --parallel=4 \
-              --exclude-glob .well-known/ \
-              --exclude-glob cgi-bin/ \
-              --exclude-glob clone/ \
-              --exclude-glob live/ \
-              --exclude-glob commenti/ \
-              dist/ $FTP_DIR;
+            set cmd:fail-exit yes;
+            set xfer:clobber on;
+            set xfer:make-backup no;
+            cd $FTP_DIR;
+            source $RUNNER_TEMP/deploy/comandi.lftp;
             mirror --reverse --verbose \
               --exclude-glob config.php \
               --exclude-glob config.example.php \
               --exclude-glob LEGGIMI.md \
-              server/commenti/ $FTP_DIR/commenti;
+              server/commenti/ commenti;
             bye"
