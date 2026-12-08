@@ -82,6 +82,6 @@ Ed è proprio Berlino a chiudere il cerchio di quel **1990**. Il **21 luglio**, 
 
 ## Dal primo piano in lacrime a Potsdamer Platz
 
-Partite da *I Do Not Want What I Haven’t Got* (1990), che trovate nel riquadro «Da ascoltare», e ascoltatelo per intero: «Nothing Compares 2 U» la conoscete già, il resto del disco forse no. Poi guardate il video qui sopra pensando a quelle lacrime. Infine passate a Berlino e alla sua «Mother» con The Band, che trovate nella scaletta del nostro pezzo su *The Wall*. Se invece la volete in buona compagnia romantica, «Nothing Compares 2 U» è anche nelle nostre [20 canzoni più belle di San Valentino](/20-canzoni-piu-belle-san-valentino/).
+Partite da *I Do Not Want What I Haven’t Got* (1990), che trovate nel riquadro «Da ascoltare», e ascoltatelo per intero: «Nothing Compares 2 U» la conoscete già, il resto del disco forse no. Poi guardate il video qui sopra pensando a quelle lacrime. Infine passate a Berlino e alla sua «Mother» con The Band, che trovate nella scaletta del nostro pezzo su [*The Wall – Live in Berlin 1990*](/the-wall-live-in-berlin-1990/). Se invece la volete in buona compagnia romantica, «Nothing Compares 2 U» è anche nelle nostre [20 canzoni più belle di San Valentino](/20-canzoni-piu-belle-san-valentino/).
 
 E voi, che cosa pensaste quella sera del 1992, se l’avete vista, o quando ne avete sentito parlare? Vi sembrò uno scandalo, o una verità detta troppo presto? Raccontatecelo nei commenti.
