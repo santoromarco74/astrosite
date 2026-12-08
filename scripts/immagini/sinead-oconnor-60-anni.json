@@ -3,7 +3,8 @@
   "immagini": [
     {
       "file": "public/images/articoli/sinead-oconnor-60-anni/sinead-oconnor-in-concerto-2014-copertina.jpg",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinead%20O%27Connor%20%2814645054609%29.jpg?width=1600"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinead%20O%27Connor%20%2814645054609%29.jpg?width=1600",
+      "lato_max": 1600
     },
     {
       "file": "public/images/articoli/sinead-oconnor-60-anni/sinead-oconnor-poznan-2007.jpg",
