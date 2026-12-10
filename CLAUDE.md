@@ -6,7 +6,7 @@ autore Marco Santoro. Dettagli tecnici nel `README.md`.
 ## Regola d'oro
 
 **Un push su `main` pubblica il sito** (workflow `.github/workflows/deploy-vhosting.yml`,
-caricamento FTP a specchio). Non fare mai commit o push diretti su `main`: lavora su un ramo
+caricamento FTP dei soli file cambiati, vedi `scripts/deploy_diff.py`). Non fare mai commit o push diretti su `main`: lavora su un ramo
 `claude/<slug>` e apri una pull request. Il merge lo fa Marco.
 
 ## Prima di qualsiasi lavoro di redazione
