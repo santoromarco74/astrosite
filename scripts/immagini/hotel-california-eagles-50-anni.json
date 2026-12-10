@@ -1,0 +1,35 @@
+{
+  "slug": "hotel-california-eagles-50-anni",
+  "immagini": [
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/hotel-california-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b2734637341b9f507521afa9a778",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/beverly-hills-hotel-2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Beverly_Hills_Hotel_(2013).jpg?width=1600"
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/beverly-hills-hotel-1988-b.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Beverly_Hills_Hotel_(2091694067).jpg?width=1500"
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/eagles-concerto-settembre-2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagles_in_concert_September_2014.jpg?width=1600"
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/eagles-amway-center-orlando-2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagles_at_the_Amway_Center_(Orlando,_Florida)_on_23_November_2013_N002_crop.jpg?width=1600"
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/eagles-schmit-borsa-chiavi-hotel-rock-hall-2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagles,_Timothy_B._Schmit's_Bag_of_Hotel_Keys_-_Rock_and_Roll_Hall_of_Fame_(2014-12-30_12.29.03_by_Sam_Howzit).jpg?width=1600"
+    },
+    {
+      "file": "public/images/articoli/hotel-california-eagles-50-anni/eagles-sphere-las-vegas-2024.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagles_at_Sphere,_Las_Vegas,_Nevada_(54189266808).jpg?width=1600"
+    }
+  ],
+  "grafiche": "scripts/social/dati/hotel-california-eagles-50-anni.json"
+}
