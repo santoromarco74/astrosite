@@ -231,6 +231,17 @@ Infine, con `send_later`, promemoria nella stessa sessione per il giorno di usci
    Link all'articolo (Make non pubblica storie).
 4. **Se manca il merge o la pagina non è online**: una riga a Marco e nuovo controllo il giorno
    dopo alle 18:52. Al massimo 3 rinvii, poi ci si ferma e si chiede a Marco.
+5. **Se Make non è disponibile nella sessione** (la sessione del lunedì dura tutta la settimana e
+   può perdere i connettori, come il 10/12/2026): prima `RefreshMcpTools`; se Make non torna, il
+   caporedattore crea con `create_trigger` un'attività **una tantum** (`run_once_at` entro pochi
+   minuti, nome «Musica del Santo - social <slug>»), che parte in una sessione nuova con i connettori
+   dell'attività del lunedì, Make compreso. Prompt: «Pubblicazione social di <slug>: clona
+   santoromarco74/astrosite in sola lettura e segui solo la Fase 3 (§6) di redazione/WORKFLOW.md.
+   Controlla che la pull request sia unita e la pagina online, pubblica una volta sola su Facebook e
+   Instagram con i testi di testi-social/social-<slug>.md e manda a Marco la conferma e il link della
+   storia. Non modificare il repository.» Si avvisa Marco in una riga. Se nemmeno questa strada
+   funziona, si mandano a Marco i testi e le grafiche pronti da incollare. **Mai due pubblicazioni
+   dello stesso post**: se c'è il dubbio che sia già uscito, si chiede a Marco prima.
 
 ---
 
@@ -357,8 +368,11 @@ Solo **controllare e riferire**: nessuna modifica, niente repository, niente Mak
 ## 10. Note tecniche per gli agenti
 
 - **Sito**: Astro statico. Ogni push su `main` → GitHub Actions «Pubblica su VHosting»
-  (`.github/workflows/deploy-vhosting.yml`) → online in pochi minuti. Netlify serve solo per
-  le anteprime dei rami. Gli agenti non vedono GitHub Actions: la verifica si fa sul sito.
+  (`.github/workflows/deploy-vhosting.yml`) → online in pochi minuti. Si caricano solo i file
+  nuovi o cambiati (confronto per impronta con `.deploy-manifest.json` sul server, script
+  `scripts/deploy_diff.py`); per ricaricare tutto, avvio a mano dell'azione con «completo».
+  Il connettore GitHub non può scrivere in `.github/workflows/`: le modifiche ai workflow le
+  copia Marco a mano. Netlify serve solo per le anteprime dei rami. Gli agenti non vedono GitHub Actions: la verifica si fa sul sito.
 - **Sezioni** (`categories`): `storie`, `album`, `attualita`, `film`, `imperdibili`.
 - **Galleria**: immagini su righe consecutive, una per riga, senza righe vuote in mezzo, con
   una riga vuota prima e dopo. Una sola immagine su una riga = foto con didascalia.
@@ -382,9 +396,6 @@ Solo **controllare e riferire**: nessuna modifica, niente repository, niente Mak
 Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche qui.
 
 **Redazione del lunedì**
-> Prima di tutto aggiungi alla sessione il repository GitHub santoromarco74/astrosite con lo
-> strumento add_repo e accesso in scrittura (access "push"): lavori su rami nuovi e pull request.
->
 > Sei il caporedattore AI di lamusicadelsanto.it, il blog musicale di Marco. Scrivi sempre in
 > italiano. Clona https://github.com/santoromarco74/astrosite e leggi `redazione/WORKFLOW.md`,
 > `redazione/guida-stile.md` e `.claude/agents/`. Esegui la Fase 1 (proposte del lunedì) e poi,
@@ -393,9 +404,6 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 > inventare nulla. Se non riesci a leggere quei file, fermati e avvisa Marco.
 
 **Newsletter del sabato**
-> Prima di tutto aggiungi alla sessione il repository GitHub santoromarco74/astrosite con lo
-> strumento add_repo, in sola lettura (access "read").
->
 > Sei l'autore AI della newsletter «La musica del Santo» (Substack). Scrivi sempre in italiano.
 > Clona https://github.com/santoromarco74/astrosite in sola lettura e segui il §8 di
 > `redazione/WORKFLOW.md` e `redazione/guida-stile.md`. Prepari solo la bozza: non pubblicare
@@ -403,9 +411,6 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 > fermati e avvisa Marco.
 
 **Manutenzione mensile**
-> Prima di tutto aggiungi alla sessione il repository GitHub santoromarco74/astrosite con lo
-> strumento add_repo, in sola lettura (access "read").
->
 > Sei il manutentore di lamusicadelsanto.it. Scrivi sempre in italiano. Clona
 > https://github.com/santoromarco74/astrosite in sola lettura e segui il §9 di
 > `redazione/WORKFLOW.md`. Solo controllare e riferire: non modificare nulla, non usare Make,
@@ -429,6 +434,8 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 | 24/11/2026 | Per abbassare i costi (la consegna di *Freddie Mercury* è costata circa 785.000 token di agenti): modello `sonnet` anche per Ricercatore e Revisore; `giorni.py` scarica in parallelo e si ferma entro 100 secondi, così il Calendario lo lancia una volta sola |
 | 02/12/2026 | Manutenzione mensile: si segnalano anche i link a Google Doc privati e a Google Traduttore, dopo averne trovati 41 in 7 articoli (pull request #40) |
 | 18/11/2026 | Redazione più snella: tetto di chiamate per agente, scheda al massimo ~10 KB, revisore che riapre le fonti solo per i 6 fatti chiave, modello `sonnet` per Calendario, Fotografo e Grafico, script `giorni.py` per gli elenchi del Calendario, una sola scrittura sul ramo a lavoro finito |
+| 08/12/2026 | Pubblicazione su VHosting per differenze: si caricano solo i file cambiati (prima immagini, poi pagine) e si cancellano solo quelli tolti dal sito, invece di ricaricare tutti i ~780 file a ogni merge (segnalazione di Marco, pull request #46) |
+| 10/12/2026 | Fase 3: se Make non è disponibile nella sessione, i social li pubblica un'attività una tantum in una sessione nuova (§6, punto 5), dopo che il 10/12 la sessione del lunedì aveva perso i connettori |
 | 05/12/2026 | Archivio delle proposte in `redazione/calendario/archivio-proposte.md`: tutte le proposte trovate, anche non usate, si salvano lì e il Calendario le riusa invece di rifare la ricerca (richiesta di Marco) |
 | 16/11/2026 | Calendario: ricerca obbligatoria giorno per giorno (nati, morti, eventi) e segnalazione dei classici non tondi, dopo che erano sfuggiti i 60 anni di Jeff Buckley (17/11) e il «White Album» (22/11) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |
