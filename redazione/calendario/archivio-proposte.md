@@ -19,7 +19,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - Per l'**attualità** (uscite, tour, film in sala) conta solo la settimana in cui è stata trovata:
   è registrata per memoria, non per essere riproposta.
 - Provenienza: settimane dal 26/10 al 23/11/2026 ricopiate dai messaggi delle sessioni del lunedì
-  (PDF «Programmazione articoli» mandato da Marco il 5/12/2026); settimana del 30/11/2026 dalla
+  (PDF «Programmazione articoli» mandato da Marco il 5/12/2026); settimane del 30/11 e del 7/12/2026 dalla
   consegna del Calendario. Le fonti sono quelle citate nei messaggi: dove il messaggio dava solo il
   nome del sito, il link va ritrovato.
 
@@ -220,17 +220,66 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 7 dicembre
 
 - **Greg Lake** (King Crimson, Emerson, Lake & Palmer), nato il 10 novembre 1947 a Bournemouth, morto il 7 dicembre **2016** — storie
-  - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Ripresa dichiarata del nostro `king-crimson-in-the-court-of-crimson-king`. Adatto al periodo: «I Believe in Father Christmas».
+  - Stato: in arrivo (settimana del 30/11/2026), poi segnalata nella settimana del 7/12/2026 (10 anni, giorno già passato), non usata. Ripresa possibile del nostro `king-crimson-in-the-court-of-crimson-king`.
   - Verifica: ✅ [Louder](https://www.loudersound.com/features/greg-lake-november-10-1947-december-7-2016).
+- **Tom Waits**, nato il 7 dicembre **1949** — segnalata (77 anni nel 2026; 80 nel 2029). Verifica: ⓦ.
+- **Gem Archer** (Oasis) e **Louise Post** (Veruca Salt), nati il 7 dicembre **1966** — segnalate (60 anni nel 2026). Verifica: ⓦ.
+- **Darby Crash** (Germs), morto il 7 dicembre **1980**; **Damien Rice** (1973), **Dominic Howard** (Muse, 1977), **Gazzelle** (1989) — segnalate. Verifica: ⓦ.
+- **Corinaldo**, 7 dicembre **2018**: panico in discoteca durante la serata di Sfera Ebbasta, 6 morti — segnalata (tragedia, non tonda nel 2026). Verifica: ⓦ.
 
 ### 8 dicembre
 
 - ***Hotel California*, Eagles**, uscito l'8 dicembre **1976** — album
-  - Stato: **in arrivo** (proposto due volte, nelle settimane del 23/11 e del 30/11/2026; 50 anni).
-  - Curiosità: primo disco con Joe Walsh al posto di Bernie Leadon; due singoli al numero uno; otto settimane in testa alla Billboard 200.
-  - Verifica: ✅ [American Songwriter](https://americansongwriter.com/on-this-day-in-1976-the-eagles-released-an-iconic-album-that-ushered-in-a-new-era-for-the-band).
-- **Sinéad O'Connor**, nata l'8 dicembre 1966 — **non verificata** (ricordata a memoria dal Calendario, non letta in nessuna fonte): da controllare prima di proporla.
-- **John Lennon**, morto l'8 dicembre 1980 — non verificata, non tonda nel 2026 (50 anni nel 2030).
+  - Stato: **usata** — `hotel-california-eagles-50-anni` (pubblicato il 10/12/2026; proposto nelle settimane del 23/11, 30/11 e 7/12/2026).
+  - Verifica: ✅ [American Songwriter](https://americansongwriter.com/on-this-day-in-1976-the-eagles-released-an-iconic-album-that-ushered-in-a-new-era-for-the-band). Scheda completa in `redazione/schede/hotel-california-eagles-50-anni.md`.
+- **Sinéad O'Connor**, nata l'8 dicembre **1966** a Glenageary (Dublino), morta il 26 luglio 2023 a Londra — storie
+  - Stato: **usata** — `sinead-oconnor-60-anni` (pubblicato l'8/12/2026, 60 anni).
+  - Verifica: ✅ [IrishCentral](https://www.irishcentral.com/culture/entertainment/sinead-oconnor-birthday), Irish Times. Scheda completa in `redazione/schede/sinead-oconnor-60-anni.md`.
+- **John Lennon**, morto l'8 dicembre **1980** — segnalata (46 anni nel 2026; 50 nel 2030). Verifica: ⓦ.
+- **Jim Morrison**, nato l'8 dicembre **1943** — segnalata (83 anni nel 2026). Sul blog c'è già `il-re-lucertola-e-le-porte-della-percezione`. Verifica: ⓦ.
+- **Henry Mancini** registra «Moon River», 8 dicembre **1960**; **Bobby Elliott** (Hollies, 1941, 85 anni nel 2026); **Gregg Allman** (1947); **Dimebag Darrell**, ucciso l'8 dicembre **2004**; **Antônio Carlos Jobim**, morto l'8 dicembre **1994** — segnalate. Verifica: ⓦ.
+- Attualità: documentario *Cremonini – Amateur Forever*, 8 dicembre 2026 su Sky (vedi «Attualità registrata»).
+
+### 9 dicembre
+
+- **Dennis Dunaway** (Alice Cooper), nato il 9 dicembre **1946** — segnalata (80 anni nel 2026, nome di nicchia). Verifica: ⓦ.
+- **Patty Donahue** (The Waitresses), morta il 9 dicembre **1996** (30 anni nel 2026); **Marie Fredriksson** (Roxette), morta il 9 dicembre **2019** — segnalate. Verifica: ⓦ.
+- **Dan Hicks** (1941), **Joan Armatrading** (1950), **Jakob Dylan** (1969), **Geoff Barrow** (Portishead, 1971), **Neil Innes** (1944) — segnalate. Verifica: ⓦ.
+
+### 10 dicembre
+
+- **Guitar Slim** (Eddie Jones), nato il 10 dicembre **1926** a Greenwood (Mississippi) — storie
+  - Stato: segnalata (settimana del 7/12/2026, 100 anni).
+  - Curiosità: «The Things That I Used to Do» (Specialty) fu il maggior successo R&B del 1954.
+  - Verifica: ✅ [Mississippi Blues Trail](https://msbluestrail.org/blues-trail-markers/guitar-slim).
+- **Otis Redding**, morto il 10 dicembre **1967** — segnalata (59 anni nel 2026; **60 nel 2027**). Verifica: ⓦ.
+- **Grateful Dead**, primo concerto al Fillmore di San Francisco, 10 dicembre **1965**; reunion dei **Led Zeppelin** all'O2 per Ahmet Ertegun, 10 dicembre **2007** — segnalate. Verifica: ⓦ.
+- **Peter Sarstedt** (1941), **J Mascis** (1965), **Rick Danko** (morto nel 1999), **Michael Nesmith** (morto nel 2021) — segnalate. Verifica: ⓦ.
+
+### 11 dicembre
+
+- **Willie Mae «Big Mama» Thornton**, nata l'11 dicembre **1926** a Montgomery (Alabama), morta il 25 luglio 1984 — storie
+  - Stato: segnalata (settimana del 7/12/2026, 100 anni): prima alternativa, scartata solo per il limite di tre proposte.
+  - Curiosità: figlia di un pastore, canto di chiesa da piccola; il suo «Hound Dog» precede quello di Elvis.
+  - Verifica: ✅ [Alabama Heritage](https://www.alabamaheritage.com/blog/2026/05/26/the-undeniable-impact-of-big-mama-thornton-hound-dog/), [Britannica Students](https://kids.britannica.com/students/article/Big-Mama-Thornton/606722).
+- ***Turnstiles* (50th Anniversary Edition), Billy Joel**, ristampa dell'11 dicembre 2026 (originale del 19 maggio **1976**) — vedi «Attualità registrata».
+- ***John Lennon/Plastic Ono Band***: uscito un 11 dicembre, anno non letto — da verificare. **Brenda Lee** (1944), **Nikki Sixx** (1958) — segnalate. Verifica: ⓦ.
+
+### 12 dicembre
+
+- **Dionne Warwick** (1940, 86 anni nel 2026), **Dickey Betts** (1943), **Tony Williams** (1945), **Grover Washington Jr.** (1943), **Sheila E.** (1957); **Mildred Bailey**, morta il 12 dicembre 1951 — segnalate. Verifica: ⓦ.
+
+### 13 dicembre
+
+- **Chuck Schuldiner** (Death), morto il 13 dicembre **2001** — segnalata (25 anni nel 2026). Verifica: ⓦ.
+- **Ted Nugent** (1948), **Jeff «Skunk» Baxter** (1948), **Tom Verlaine** (Television, 1949), **Amy Lee** (Evanescence, 1981) — segnalate. Verifica: ⓦ.
+
+### 17 dicembre
+
+- ***Hunky Dory*, David Bowie**, uscito il 17 dicembre **1971** nel Regno Unito (4 dicembre negli USA), RCA — album
+  - Stato: **in arrivo** (settimana del 7/12/2026, 55 anni).
+  - Curiosità: quarto album di Bowie, il primo con i musicisti che l'anno dopo diventeranno gli Spiders from Mars.
+  - Verifica: ✅ [Bowie Bible](https://www.bowiebible.com/1971/12/17/uk-album-release-hunky-dory/), [The Lead-In](https://www.theleadin.com/deep-dive/hunky-dory).
 
 ### 18 dicembre
 
@@ -241,13 +290,37 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **George Michael**, morto il 25 dicembre **2016** nella sua casa fuori Londra, a 53 anni — storie
   - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Il giorno è Natale: valutare l'uscita il 24.
   - Verifica: ✅ [Gulf News](https://gulfnews.com/entertainment/music/george-michael-death-a-tragic-year-for-music-1.1951693).
+  - Collegamento interno: `le-20-canzoni-di-natale-piu-famose-di-sempre` (tag `george-michael`). Confermato in arrivo nella settimana del 7/12/2026.
+
+### 29 dicembre
+
+- **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
+  - Stato: **in arrivo** (settimana del 7/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
+  - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
+
+### 30 dicembre
+
+- **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
+  - Stato: **in arrivo** (settimana del 7/12/2026, 80 anni).
+  - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
+- **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
+
+## Gennaio
+
+### 1 gennaio
+
+- **«The Sound of Silence»**, Simon & Garfunkel, al n. 1 della Billboard Hot 100 il 1° gennaio **1966** — segnalata (61 anni nel 2027). Verifica: ☑️ This Day in Music.
+
+### 3 gennaio
+
+- **John Paul Jones** (Led Zeppelin), nato il 3 gennaio **1946** a Sidcup — segnalata (81 anni nel 2027; 85 nel 2031). Sul blog: `led-zeppelin-iv-quattro-simboli-e-nessun-nome`. Verifica: ✅ IMDb, musicthisday.com.
 
 ---
 
 ## Senza data: riserve Imperdibili
 
 - **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**)
-  - Stato: riserva (settimana del 30/11/2026), non usata. Sul blog non c'è nulla su Nick Drake.
+  - Stato: riserva (settimane del 30/11 e del 7/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
   - Curiosità: registrato di notte in due sessioni nell'ottobre 1971 ai Sound Techniques di Chelsea, con John Wood; circa 28 minuti; all'epoca vendette poco, poi disco di platino dopo la morte di Drake (novembre 1974).
   - Verifica: ✅ [uDiscover Music](https://www.udiscovermusic.com/stories/pink-moon-nick-drake). Nota: il 25 febbraio 2027 sono 55 anni (album tondo).
 - **Joni Mitchell, *Blue*** (uscito il 22 giugno **1971**, Reprise, prodotto da lei, registrato agli A&M Studios di Hollywood)
@@ -274,9 +347,15 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **Settimana del 30/11/2026**:
   - Elisa, ***Kintsugi*** (12° album in studio), uscito il 27 novembre 2026; title track scritta e prodotta con Dardust. Proposta, non scelta. Fonte: [Sorrisi](https://www.sorrisi.com/musica/guida-settimana-2026-48/) (data da confermare sull'etichetta).
   - Fiorella Mannoia, *Anime Salve* dal vivo (De André e Fossati), 27 novembre 2026; Vasco Rossi, *Vasco Live 20|26 - The Essentials*, 27 novembre 2026; Take That, *Dreamers*, e Cosmo, *Il fiore del futuro*, 20 novembre 2026. Fonte: guide settimanali di Sorrisi.
+- **Settimana del 7/12/2026**:
+  - Ozzy Osbourne e Black Sabbath, *Back to the Beginning* (film e concerto dell'addio, Villa Park di Birmingham, 5 luglio 2025; Ozzy morto 17 giorni dopo), in Blu-ray+CD e vinile nel New Music Friday dell'11 dicembre 2026 (giorno da confermare). Proposta, non scelta. Fonti: [Rockol, 7/12/2026](https://www.rockol.it/news-763172/da-ozzy-a-mengoni-gli-album-da-ascoltare-questa-settimana), Rolling Stone Italia.
+  - Billy Joel, *Turnstiles* 50th Anniversary Edition (11 dicembre 2026): 67 tracce audio, 54 inedite. Segnalata. Fonti: Sony Music Canada, Rock and Roll Globe.
+  - Marco Mengoni, *Felice sì, ma tutto sbagliato*; Brunori Sas, *Tuttobrunori* e documentario *Quasi TuttoBrunori* (Sky, 28 dicembre 2026); Morphine, *Cocoon*; EP *Wham! in China*; King Gizzard & The Lizard Wizard, *Entropy*. Fonti: Rockol, Rolling Stone Italia.
+  - Documentario *Cremonini – Amateur Forever*, 8 dicembre 2026 su Sky Documentaries, Sky Uno e NOW. Fonte: Elle Italia.
 
 ## Note sulle settimane
 
 - **Settimana del 16/11/2026**: esistono due versioni della lista. Una: *Achtung Baby* (35 anni), *Thirty Three & 1/3* (50 anni), Joe Strummer *003*, riserva *Grace* di Jeff Buckley. L'altra: Duane Allman (80 anni), *Thirty Three & 1/3*, U2 *Carnaval De Luz*, riserva Sharon Jones. Sono archiviate tutte e due.
 - **Prova dello script `giorni.py` del 18/11/2026** (pull request #30): sul 20 e 22 novembre uscirono anche Dr. John (★), Jesse Colin Young e Aston Barrett, senza il giorno preciso di ciascuno nel resoconto. Non proposti. Verifica: ⓦ.
 - **Settimane del 26/10 e del 16/11/2026**: Wikipedia non era raggiungibile da quelle sessioni; le date sono state prese solo da fonti che si potevano aprire.
+- **Settimana del 7/12/2026**: proposte *Hotel California* (album), Sinéad O'Connor 60 (storie), Ozzy e Black Sabbath (attualità); Marco ha scelto le prime due (Sinéad l'8, Eagles il 10 dicembre). Non lette dallo script le pagine it «Nati» e «Morti» dell'8 e dell'11 e «Eventi»/«Nati» del 9 (coperte dalla pagina en); per «In arrivo» letti solo il 17, 19 e 30 dicembre e il 1° gennaio.
