@@ -10,8 +10,8 @@ export const SITE = {
   motto: 'Cronache di bella musica',
   author: 'Marco Santoro',
   url: 'https://lamusicadelsanto.it',
-  // profili ufficiali, per i dati strutturati (sameAs): aggiungere qui la pagina Facebook
-  profili: ['https://www.instagram.com/lamusicadelsanto/'],
+  // profili ufficiali, per i dati strutturati (sameAs)
+  profili: ['https://www.facebook.com/lamusicadelsanto', 'https://www.instagram.com/lamusicadelsanto/'],
 };
 
 /** Autore ed editore per i dati strutturati schema.org (articoli, home, Chi sono). */
