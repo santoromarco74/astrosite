@@ -7,7 +7,7 @@ import Pezzo from '../components/Pezzo.astro';
 import Lightbox from '../components/Lightbox.astro';
 import Commenti from '../components/Commenti.astro';
 import categorie from '../data/categorie.json';
-import { getArticoli, SITE, dataPunti, nomeCategoria, nomeTag, minutiLettura, titoloBreve, type Articolo } from '../lib/site';
+import { getArticoli, SITE, AUTORE_LD, SITO_LD, dataPunti, nomeCategoria, nomeTag, minutiLettura, titoloBreve, type Articolo } from '../lib/site';
 
 export async function getStaticPaths() {
   const articoli = await getArticoli();
@@ -40,10 +40,20 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
 {kind === 'articolo' && (() => {
   const a = props.entry as Articolo; const d = a.data; const cat = d.categories[0];
   const tutti = props.tutti as Articolo[];
-  const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
-    datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-    author: { '@type': 'Person', name: SITE.author }, image: d.cover ? new URL(d.cover, SITE.url).href : undefined,
-    mainEntityOfPage: new URL(`/${a.id}/`, SITE.url).href, inLanguage: 'it-IT' };
+  const pagina = new URL(`/${a.id}/`, SITE.url).href;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'BlogPosting', headline: d.title, description: d.description,
+      datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
+      author: AUTORE_LD, publisher: AUTORE_LD, isPartOf: { '@id': SITO_LD['@id'] },
+      image: d.cover ? new URL(d.cover, SITE.url).href : undefined,
+      articleSection: cat ? nomeCategoria(cat) : undefined, keywords: d.tags.map(nomeTag).join(', ') || undefined,
+      mainEntityOfPage: pagina, inLanguage: 'it-IT' },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      ...(cat ? [{ '@type': 'ListItem', position: 2, name: nomeCategoria(cat), item: `${SITE.url}/${cat}/` }] : []),
+      { '@type': 'ListItem', position: cat ? 3 : 2, name: titoloBreve(a), item: pagina },
+    ] },
+  ] };
   // titolo grande = titolo breve; se diverso, il titolo completo va sotto
   const breve = titoloBreve(a);
   const lung = breve.length > 40 ? 'lungo' : breve.length > 24 ? 'medio' : '';
@@ -121,7 +131,12 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
 })()}
 
 {kind === 'pagina' && (
-  <Base title={props.entry.data.title}>
+  <Base title={props.entry.data.title} description={props.entry.data.description}>
+    {props.entry.id === 'chi-sono' && <script slot="head" type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org', '@graph': [
+        { '@type': 'ProfilePage', url: `${SITE.url}/chi-sono/`, mainEntity: { '@id': AUTORE_LD['@id'] }, inLanguage: 'it-IT' },
+        { ...AUTORE_LD, sameAs: SITE.profili, knowsAbout: ['Musica', 'Tecnologia'] },
+      ] })} />}
     <header class="pagina-testa"><h1 class="titolo">{props.entry.data.title}</h1></header>
     <div class="corpo pagina-corpo"><Content /></div>
   </Base>

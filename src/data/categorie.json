@@ -1,11 +1,11 @@
 {
  "album": {
   "name": "Album",
-  "description": ""
+  "description": "Dischi che compiono gli anni: come sono nati, cosa è successo in studio e perché si ascoltano ancora."
  },
  "attualita": {
   "name": "Attualità",
-  "description": ""
+  "description": "Compleanni, anniversari e notizie dal mondo della musica, raccontati con il tono semiserio della casa."
  },
  "biografie": {
   "name": "Biografie",
@@ -17,7 +17,7 @@
  },
  "film": {
   "name": "Film & Musical",
-  "description": ""
+  "description": "Film, documentari e musical che hanno raccontato la musica sul grande schermo."
  },
  "libri": {
   "name": "Libri",
@@ -33,7 +33,7 @@
  },
  "storie": {
   "name": "Storie",
-  "description": ""
+  "description": "Le storie dietro le canzoni: aneddoti, coincidenze e retroscena da sala d’incisione."
  },
  "imperdibili": {
   "name": "Imperdibili",

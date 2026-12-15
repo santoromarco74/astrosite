@@ -1,5 +1,6 @@
 ---
 title: Chi sono
+description: 'Chi c’è dietro La musica del Santo: Marco Santoro, tra musica e tecnologia. Anniversari, storie dietro le canzoni e bella musica senza etichette.'
 updated: '2026-10-25'
 ---
 
