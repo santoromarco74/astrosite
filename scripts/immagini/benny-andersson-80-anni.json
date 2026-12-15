@@ -1,0 +1,22 @@
+{
+  "slug": "benny-andersson-80-anni",
+  "immagini": [
+    {
+      "file": "public/images/articoli/benny-andersson-80-anni/benny-andersson-ritratto-2012.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Benny_Andersson_2012-09-24_001.jpg"
+    },
+    {
+      "file": "public/images/articoli/benny-andersson-80-anni/benny-andersson-fisarmonica-2008.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Benny_Andersson_Av_Daniel_%C3%85hs.jpg"
+    },
+    {
+      "file": "public/images/articoli/benny-andersson-80-anni/benny-andersson-al-pianoforte-2008.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Benny_Andersson_Aula_Magna_2008-1.jpg"
+    },
+    {
+      "file": "public/images/articoli/benny-andersson-80-anni/benny-andersson-aula-magna-2008.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Benny_Andersson_Aula_Magna_2008-2.jpg"
+    }
+  ],
+  "grafiche": "scripts/social/dati/benny-andersson-80-anni.json"
+}
