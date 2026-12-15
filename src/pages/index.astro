@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import Pezzo from '../components/Pezzo.astro';
-import { getArticoli, url, dataBreve, dataPunti, minutiLettura, nomeCategoria, titoloBreve, SITE } from '../lib/site';
+import { getArticoli, AUTORE_LD, SITO_LD, url, dataBreve, dataPunti, minutiLettura, nomeCategoria, titoloBreve, SITE } from '../lib/site';
 
 const articoli = await getArticoli();
 const [primo, ...resto] = articoli;
@@ -16,7 +16,8 @@ const cat = primo.data.categories[0];
 // il numero del biglietto è il numero dell'articolo, in ordine di uscita
 const numero = String(articoli.length).padStart(4, '0');
 ---
-<Base image={primo.data.cover}>
+<Base image={primo.data.cover} description={`${SITE.tagline}: anniversari di dischi e artisti, storie dietro le canzoni, film e musical. Di ${SITE.author}.`}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': [SITO_LD, { ...AUTORE_LD, sameAs: SITE.profili }] })} />
   <section class="primo-piano" aria-label="In primo piano">
     <p class="occhiello">Stasera in cartellone</p>
     <a class="biglietto" href={url(primo)}>

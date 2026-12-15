@@ -26,7 +26,7 @@ const articoli = defineCollection({
 
 const pagine = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pagine' }),
-  schema: z.object({ title: z.string(), updated: z.coerce.date().optional() }),
+  schema: z.object({ title: z.string(), description: z.string().optional(), updated: z.coerce.date().optional() }),
 });
 
 export const collections = { articoli, pagine };

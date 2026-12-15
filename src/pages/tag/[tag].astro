@@ -11,7 +11,8 @@ export async function getStaticPaths() {
 const { tag } = Astro.params;
 const { lista } = Astro.props as { lista: Articolo[] };
 ---
-<Base title={`Tag: ${nomeTag(tag!)}`} description={`Articoli su ${nomeTag(tag!)}`}>
+{/* con meno di 3 articoli la pagina tag è troppo povera: resta navigabile ma fuori dall'indice */}
+<Base title={`${nomeTag(tag!)}: articoli e storie`} description={`${lista.length} ${lista.length === 1 ? 'articolo' : 'articoli'} della Musica del Santo su ${nomeTag(tag!)}: anniversari, dischi e storie dietro le canzoni.`} noindex={lista.length < 3}>
   <header class="pagina-testa">
     <span class="etichetta">Tag</span>
     <h1 class="titolo">{nomeTag(tag!)}</h1>
