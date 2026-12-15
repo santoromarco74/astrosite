@@ -274,34 +274,75 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **Chuck Schuldiner** (Death), morto il 13 dicembre **2001** — segnalata (25 anni nel 2026). Verifica: ⓦ.
 - **Ted Nugent** (1948), **Jeff «Skunk» Baxter** (1948), **Tom Verlaine** (Television, 1949), **Amy Lee** (Evanescence, 1981) — segnalate. Verifica: ⓦ.
 
+### 14 dicembre
+
+- **Jane Birkin**, nata il 14 dicembre **1946** a Londra, morta nel 2023 a Parigi — segnalata (80 anni nel 2026, settimana del 14/12/2026). Curiosità: «Je t'aime...Moi Non Plus» (album *Jane Birkin and Serge Gainsbourg*, 1969) al n. 1 nel Regno Unito nell'ottobre 1969; Hermès le ha dedicato una borsa nel 1984. Verifica: ✅ [IMDb](https://imdb.com/es/name/nm0000945/bio).
+- **Ahmet Ertegun**, morto il 14 dicembre **2006** — segnalata (20 anni). Verifica: ⓦ.
+- **Jobriath** (1946), **Dinah Washington** (morta il 14 dicembre **1963**), **Vinicio Capossela** (1965), **Lester Bangs** (1948), **Spike Jones** (1911), **Charlie Rich** (1932), **Mike Scott** (Waterboys, 1958), **Beth Orton** (1970) — segnalate. Verifica: ⓦ.
+
+### 15 dicembre
+
+- **Rufus Thomas**, morto il 15 dicembre **2001** — segnalata (25 anni). Verifica: ⓦ.
+- **Glenn Miller**, scomparso il 15 dicembre **1944**; **Fats Waller**, morto il 15 dicembre **1943**; **Zakir Hussain**, morto il 15 dicembre **2024**; **Joe Ely**, morto il 15 dicembre **2025**; **Davy Graham**, morto il 15 dicembre **2008**; **Jackie Brenston**, morto il 15 dicembre **1979** — segnalate. Verifica: ⓦ.
+
+### 16 dicembre
+
+- **Benny Andersson** (ABBA), nato il 16 dicembre **1946** vicino a Stoccolma — storie
+  - Stato: **scelta** (settimana del 14/12/2026, 80 anni) — slug `benny-andersson-80-anni`, uscita 16/12/2026.
+  - Curiosità: parte dalla fisarmonica, poi gli Hep Stars; con Ulvaeus scrive *Chess* e *Kristina från Duvemåla*; Benny Andersson Orkester dal 2001; ha riscritto «Mamma Mia» per una campagna elettorale svedese (una sola fonte).
+  - Verifica: ✅ [bluewin](https://www.bluewin.ch/en/people/abba-star-benny-andersson-turns-80-li.3705615), [IMDb](https://www.imdb.com/name/nm0027630). Sul blog: `gli-abba-il-pop-in-salsa-svedese`.
+- **Don McLean, «American Pie»**, 16 dicembre **1971** — segnalata (55 anni nel 2026; singolo o album da chiarire). Verifica: ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
+- **Ludwig van Beethoven**, nato il 16 dicembre **1770** — segnalata. Verifica: ☑️ calendario NetBSD.
+- **Billy Gibbons** (ZZ Top), nato il 16 dicembre **1949** — segnalata, da verificare. Verifica: ❔.
+
 ### 17 dicembre
 
 - ***Hunky Dory*, David Bowie**, uscito il 17 dicembre **1971** nel Regno Unito (4 dicembre negli USA), RCA — album
-  - Stato: **in arrivo** (settimana del 7/12/2026, 55 anni).
-  - Curiosità: quarto album di Bowie, il primo con i musicisti che l'anno dopo diventeranno gli Spiders from Mars.
-  - Verifica: ✅ [Bowie Bible](https://www.bowiebible.com/1971/12/17/uk-album-release-hunky-dory/), [The Lead-In](https://www.theleadin.com/deep-dive/hunky-dory).
+  - Stato: **proposta** (settimana del 14/12/2026, 55 anni; già «in arrivo» nella settimana del 7/12/2026).
+  - Curiosità: apre con «Changes», contiene «Oh! You Pretty Things», «Life on Mars?», «Queen Bitch»; quarto album di Bowie e primo con i futuri Spiders from Mars; in *Uncut* (1999) Bowie dice che gli diede il suo primo vero pubblico.
+  - Verifica: ✅ [Bowie Bible](https://www.bowiebible.com/1971/12/17/uk-album-release-hunky-dory/), [The Current](https://www.thecurrent.org/feature/2020/12/11/today-in-music-history-david-bowie-released-hunky-dory), [The Lead-In](https://www.theleadin.com/deep-dive/hunky-dory).
+- **Paul Rodgers** (1949), **Mike Mills** (R.E.M., 1958), **Paul Butterfield** (1942), **Eddie Kendricks** (1939), **Dave Dee** (1941), **Sarah Dallin** (Bananarama, 1961) — segnalate. Verifica: ☑️ [Songfacts](https://prod-calendar.songfacts.com/browse/born-this-day/december/17).
 
 ### 18 dicembre
 
-- **Keith Richards**, nato il 18 dicembre — non verificata.
+- **Keith Richards**, nato il 18 dicembre **1943** a Dartford — segnalata (83 anni nel 2026). Verifica: ☑️ [Songfacts](https://prod-calendar.songfacts.com/december/18) (aggiorna la voce «non verificata» già in archivio).
+- **Kirsty MacColl**, morta il 18 dicembre **2000** — segnalata (26 anni); **Terry Hall** (The Specials), morto il 18 dicembre **2022**; **Christina Aguilera** (1980), **Sia** (1975), **Billie Eilish** (2001) — segnalate. Verifica: ☑️ Songfacts.
+- **Paul McCartney, *McCartney III***, 18 dicembre **2020** — segnalata. Verifica: ☑️ Songfacts.
+
+### 19 dicembre
+
+- **Maurice White** (Earth, Wind & Fire), nato il 19 dicembre **1941** a Memphis — storie
+  - Stato: **proposta** (settimana del 14/12/2026, 85 anni).
+  - Curiosità: il nome della band viene dai tre elementi del suo tema astrale; prima Salty Peppers (con Wade Flemons e Don Whitehead); primo album omonimo del 1970 per la Warner Bros.
+  - Verifica: ✅ [sito ufficiale EWF](https://www.earthwindandfire.com/bio/), [Songfacts](https://prod-calendar.songfacts.com/browse/born-this-day/december/19).
+- **Alvin Lee** (Ten Years After) e **Zal Yanovsky** (Lovin' Spoonful), nati il 19 dicembre **1944**; **Professor Longhair**, nato il 19 dicembre **1918**; **Limahl** (1958) — segnalate. Verifica: ☑️ Songfacts.
+
+### 20 dicembre
+
+- ***Let It Bleed*, Rolling Stones**, dicembre **1969**, indicato dalla fonte come uscito il 20 dicembre — segnalata (57 anni nel 2026; data da confermare). Verifica: ☑️ [The Current](https://www.thecurrent.org/feature/2024/12/20/december-20-in-music-history-happy-birthday-billy-bragg).
+- **Bobby Darin**, morto il 20 dicembre **1973**; **Hank Snow**, morto il 20 dicembre **1999**; **Billy Bragg**, nato il 20 dicembre **1957**; **Stevie Wright** (Easybeats), nato il 20 dicembre **1947**; **Peter Criss** (1945) — segnalate. Verifica: ☑️ The Current.
+
+### 21 dicembre
+
+- **Frank Zappa**, nato il 21 dicembre **1940** a Baltimora — segnalata (90 anni nel 2030). Verifica: ☑️ calendario NetBSD.
 
 ### 25 dicembre
 
 - **George Michael**, morto il 25 dicembre **2016** nella sua casa fuori Londra, a 53 anni — storie
   - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Il giorno è Natale: valutare l'uscita il 24.
   - Verifica: ✅ [Gulf News](https://gulfnews.com/entertainment/music/george-michael-death-a-tragic-year-for-music-1.1951693).
-  - Collegamento interno: `le-20-canzoni-di-natale-piu-famose-di-sempre` (tag `george-michael`). Confermato in arrivo nella settimana del 7/12/2026.
+  - Collegamento interno: `le-20-canzoni-di-natale-piu-famose-di-sempre` (tag `george-michael`). Confermato in arrivo nelle settimane del 7/12 e del 14/12/2026.
 
 ### 29 dicembre
 
 - **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
-  - Stato: **in arrivo** (settimana del 7/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
+  - Stato: **in arrivo** (settimane del 7/12 e del 14/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
   - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
 
 ### 30 dicembre
 
 - **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
-  - Stato: **in arrivo** (settimana del 7/12/2026, 80 anni).
+  - Stato: **in arrivo** (settimane del 7/12 e del 14/12/2026, 80 anni).
   - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
 - **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
 
@@ -315,12 +356,17 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 
 - **John Paul Jones** (Led Zeppelin), nato il 3 gennaio **1946** a Sidcup — segnalata (81 anni nel 2027; 85 nel 2031). Sul blog: `led-zeppelin-iv-quattro-simboli-e-nessun-nome`. Verifica: ✅ IMDb, musicthisday.com.
 
+### 8 gennaio
+
+- **David Bowie**, nato l'8 gennaio **1947** a Londra — storie. Stato: **in arrivo** (settimana del 14/12/2026, 80 anni nel 2027); aggancio con *Hunky Dory*. Verifica: ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
+- **Jimmy Page** (9 gennaio **1945**), **Rod Stewart** (10 gennaio **1945**), **Jim Croce** (10 gennaio **1943**), **Howlin' Wolf** (morto il 10 gennaio **1976**) — segnalate. Verifica: ☑️ calendario NetBSD.
+
 ---
 
 ## Senza data: riserve Imperdibili
 
 - **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**)
-  - Stato: riserva (settimane del 30/11 e del 7/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
+  - Stato: riserva (settimane del 30/11, del 7/12 e del 14/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
   - Curiosità: registrato di notte in due sessioni nell'ottobre 1971 ai Sound Techniques di Chelsea, con John Wood; circa 28 minuti; all'epoca vendette poco, poi disco di platino dopo la morte di Drake (novembre 1974).
   - Verifica: ✅ [uDiscover Music](https://www.udiscovermusic.com/stories/pink-moon-nick-drake). Nota: il 25 febbraio 2027 sono 55 anni (album tondo).
 - **Joni Mitchell, *Blue*** (uscito il 22 giugno **1971**, Reprise, prodotto da lei, registrato agli A&M Studios di Hollywood)
@@ -352,6 +398,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   - Billy Joel, *Turnstiles* 50th Anniversary Edition (11 dicembre 2026): 67 tracce audio, 54 inedite. Segnalata. Fonti: Sony Music Canada, Rock and Roll Globe.
   - Marco Mengoni, *Felice sì, ma tutto sbagliato*; Brunori Sas, *Tuttobrunori* e documentario *Quasi TuttoBrunori* (Sky, 28 dicembre 2026); Morphine, *Cocoon*; EP *Wham! in China*; King Gizzard & The Lizard Wizard, *Entropy*. Fonti: Rockol, Rolling Stone Italia.
   - Documentario *Cremonini – Amateur Forever*, 8 dicembre 2026 su Sky Documentaries, Sky Uno e NOW. Fonte: Elle Italia.
+- **Settimana del 14/12/2026**: nessuna proposta di attualità valida. Segnalati: Ozzy Osbourne e Black Sabbath, *Back to the Beginning* (11 dicembre 2026); Oklou e Rob, *In Waves* (11/12/2026); Justice, *Grand Theft Auto VI: Original Score* (11/12/2026); Night Skinny, *Silk Road* (11/12/2026); Ariana Grande, *The Eternal Sunshine Tour Live* (12/12/2026); Vybz Kartel, *The Sun*, e Primus, *Claypool Gold Live* (EP), 18/12/2026. Fonte: [Rolling Stone Italia](https://www.rollingstone.it/musica/classifiche-liste-musica/i-dischi-da-ascoltare-a-dicembre-2026/1046562/). Brunori Sas, *Tuttobrunori* (11/12/2026) e documentario *Quasi TuttoBrunori* su Sky e Now il 28/12/2026.
 
 ## Note sulle settimane
 
@@ -359,3 +406,4 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **Prova dello script `giorni.py` del 18/11/2026** (pull request #30): sul 20 e 22 novembre uscirono anche Dr. John (★), Jesse Colin Young e Aston Barrett, senza il giorno preciso di ciascuno nel resoconto. Non proposti. Verifica: ⓦ.
 - **Settimane del 26/10 e del 16/11/2026**: Wikipedia non era raggiungibile da quelle sessioni; le date sono state prese solo da fonti che si potevano aprire.
 - **Settimana del 7/12/2026**: proposte *Hotel California* (album), Sinéad O'Connor 60 (storie), Ozzy e Black Sabbath (attualità); Marco ha scelto le prime due (Sinéad l'8, Eagles il 10 dicembre). Non lette dallo script le pagine it «Nati» e «Morti» dell'8 e dell'11 e «Eventi»/«Nati» del 9 (coperte dalla pagina en); per «In arrivo» letti solo il 17, 19 e 30 dicembre e il 1° gennaio.
+- **Settimana del 14/12/2026**: proposte Benny Andersson 80 (storie), *Hunky Dory* 55 (album), Maurice White 85 (storie); nessuna attualità valida. Marco ha scelto Benny Andersson (uscita 16 dicembre). Lo script ha letto solo il 14 (nati it, tutto en) e il 15 (eventi e morti it); il resto della settimana è coperto con Songfacts, The Current e il calendario NetBSD, con buchi sui morti del 16, 17 e 19.
