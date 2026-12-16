@@ -6,9 +6,9 @@ updated: '2022-07-20'
 categories:
 - storie
 tags: []
-cover: /images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-voyage-arena-2022.jpg
-coverAlt: 'Gli avatar digitali degli ABBA sul palco della ABBA Arena a Londra'
-coverCredit: 'Gli "ABBA-tars" sul palco della ABBA Arena di Londra la sera del debutto di ABBA Voyage, 27 maggio 2022. Foto di Raph_PH via Wikimedia Commons (CC BY 2.0)'
+cover: /images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-edmonton-1979.jpg
+coverAlt: 'In bianco e nero, i quattro ABBA cantano in fila sul palco con tutine attillate e stivali, uno di loro indica il pubblico'
+coverCredit: 'Gli ABBA dal vivo al Northlands Coliseum di Edmonton, il 13 settembre 1979, prima tappa del tour nordamericano. Foto di Anders Hanser via Wikimedia Commons (CC BY 3.0)'
 draft: false
 wpId: 3083
 ---
@@ -55,7 +55,7 @@ Oltre che per la loro musica, gli ABBA vengono ricordati per i loro costumi, sem
 
 L’accoglienza del gruppo è tiepida ma loro ci credono comunque e anche il loro manager Stig non demorde; Michael Tretow introduce la tecnica del “[wall of sound](https://it.wikipedia.org/wiki/Wall_of_Sound)“, che prevede l’aggiunta di ottoni e archi in aggiunta al classico binomio chitarra-tastiera, conferendo alla canzone lo stile di una mini sinfonia, diventando anche una delle caratteristiche principali dell’ “ABBA sound”.
 
-Benny e Bjorn continuano a scrivere pezzi su pezzi e nasce il marchio di fabbrica ABBA (con la prima B rovesciata), dato dalle iniziali dei loro nomi di battesimo (**A**gnetha, **B**enny, **B**jörn e **A**nni-Frid).
+Benny e Bjorn continuano a scrivere pezzi su pezzi e nasce il marchio di fabbrica ABBA (con la prima B rovesciata), dato dalle iniziali dei loro nomi di battesimo (**A**gnetha, **B**enny, **B**jörn e **A**nni-Frid).
 
 Il 1974 è un’annata storica per il gruppo; questa volta riescono a partecipare all’Eurofestival con “[*Waterloo*](https://www.youtube.com/watch?v=mcssw3utx7o)*“,* che stravince su tutti e che li porterà alla ribalta anche per la loro esibizione in costumi ottocenteschi, proprio a ricordare l’epoca napoleonica, anche se i testi non si riferiscono a Napoleone ma bensì ad una sorta di “Waterloo” sentimentale che abbiamo tutti quanti dentro di noi.
 
@@ -145,7 +145,7 @@ Il risultato è buono, le sonorità sono quelle di una volta, volutamente, anche
 
 Forse l’esecuzione può sembrare un pò “tirata” per quanto riguarda le parti vocali, ma resta sempre un buon risultato in termini globali.
 
-> ***Bjorn**: Quando Benny mi ha suonato al piano la melodia di Faith in You ho capito che avevamo qualcosa in mano. È una canzone che parla un po’ di noi, del fatto che è quasi inconcepibile essere dove siamo, non c’è fantasia che avrebbe potuto anticiparlo, fare un nuovo album dopo 40 anni ed essere ancora grandi amici e provare piacere nella reciproca compagnia. Appena in studio ognuno è entrato nei ruoli abituali, non sembravano passati 39 anni».*
+> ***Bjorn**: Quando Benny mi ha suonato al piano la melodia di Faith in You ho capito che avevamo qualcosa in mano. È una canzone che parla un po’ di noi, del fatto che è quasi inconcepibile essere dove siamo, non c’è fantasia che avrebbe potuto anticiparlo, fare un nuovo album dopo 40 anni ed essere ancora grandi amici e provare piacere nella reciproca compagnia. Appena in studio ognuno è entrato nei ruoli abituali, non sembravano passati 39 anni».*
 >
 > ***Benny**: «Nelle nuove canzoni c’è ovviamente una certa maturità, c’è la nostra esperienza e ci sono gli anni di amore per quello che facciamo».*
 >
@@ -179,6 +179,9 @@ Pochi gruppi al mondo hanno saputo essere “trasversali” come gli ABBA, capac
 
 Durante le interviste più recenti Benny si è affrettato a dichiarare che non ci saranno più reunion degli ABBA … sarà da credergli ?? Mah … staremo a vedere!!
 
+![Pagina pubblicitaria arancione di «Waterloo» con la foto in bianco e nero dei quattro ABBA in costume di scena](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-waterloo-cash-box-1974.jpg "La pubblicità di «Waterloo» sulla rivista Cash Box, marzo 1974, con i quattro in costume di scena. Via Wikimedia Commons (pubblico dominio)")
+![In bianco e nero, i quattro ABBA sorridenti tra fan e fotografi all’aeroporto di Schiphol: Benny a sinistra con un mazzo di fiori, Agnetha al centro con un premio](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-schiphol-1976.jpg "Gli ABBA all’aeroporto di Schiphol il 19 novembre 1976: da sinistra Benny, Anni-Frid, Agnetha e Björn. Foto di Bert Verhoeff (Anefo) via Wikimedia Commons (CC0)")
+![Gli avatar digitali degli ABBA sul palco della ABBA Arena a Londra](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-voyage-arena-2022.jpg "Gli «ABBA-tars» sul palco della ABBA Arena di Londra la sera del debutto di ABBA Voyage, 27 maggio 2022. Foto di Raph_PH via Wikimedia Commons (CC BY 2.0)")
 ![Björn Ulvaeus in posa con altri vincitori svedesi dell'Eurovision](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-museum-vincitori-eurovision.jpg "Björn Ulvaeus con altri vincitori svedesi dell'Eurovision all'ABBA The Museum, maggio 2016. Foto di Frankie Fouganthin via Wikimedia Commons (CC BY-SA 4.0)")
 ![Il foyer della ABBA Arena di Londra affollato di spettatori](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-voyage-pubblico-2023.jpg "Il pubblico in attesa dello spettacolo ABBA Voyage nella ABBA Arena di Londra, 2023. Foto di Marmat564 via Wikimedia Commons (CC BY-SA 4.0)")
 ![La medaglia dell'Eurovision Song Contest 1974 esposta al museo degli ABBA](/images/articoli/gli-abba-il-pop-in-salsa-svedese/abba-museum-premio-eurovision-1974.jpg "Il premio dell'Eurovision 1974 vinto con “Waterloo“, esposto all'ABBA The Museum di Stoccolma. Foto di Ssu via Wikimedia Commons (CC BY-SA 4.0)")
