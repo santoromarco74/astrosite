@@ -17,8 +17,8 @@
   --gutter: clamp(16px, 4vw, 56px);
   --f-titolo: 'Big Shoulders Display', Impact, 'Arial Narrow', sans-serif;
   --f-testo: 'Courier Prime', 'Courier New', ui-monospace, monospace;   /* etichette, date, menu */
-  --f-lettura: 'Literata', Georgia, 'Times New Roman', serif;            /* testo degli articoli */
-  --f-sottotitolo: 'Archivo', 'Arial Narrow', Arial, sans-serif;        /* titoletti dentro gli articoli */
+  --f-lettura: 'Literata Variable', 'Literata', Georgia, 'Times New Roman', serif;            /* testo degli articoli */
+  --f-sottotitolo: 'Archivo Variable', 'Archivo', 'Arial Narrow', Arial, sans-serif;        /* titoletti dentro gli articoli */
   color-scheme: light;
 }
 

@@ -1,4 +1,13 @@
 ---
+// font ospitati sul sito (Fontsource), al posto di Google Fonts: niente richieste esterne che bloccano la pagina
+import '@fontsource/big-shoulders-display/800';
+import '@fontsource/big-shoulders-display/900';
+import '@fontsource/courier-prime/400';
+import '@fontsource/courier-prime/400-italic';
+import '@fontsource/courier-prime/700';
+import '@fontsource-variable/literata/opsz';
+import '@fontsource-variable/literata/opsz-italic';
+import '@fontsource-variable/archivo/wdth';
 import '../styles/global.css';
 import { SITE, SEZIONI, nomeCategoria, getArticoli } from '../lib/site';
 
@@ -41,9 +50,6 @@ const corrente = (href: string) => (path === href ? 'page' : sezione && href ===
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
   <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo:wdth,wght@87,700;87,800&display=swap" />
   <slot name="head" />
 </head>
 <body>

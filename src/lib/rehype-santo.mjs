@@ -2,8 +2,8 @@
 // - paragrafo con una sola immagine  -> <figure> con didascalia (dal title dell'immagine)
 // - paragrafo con più immagini       -> galleria
 // - paragrafo con solo un link YouTube/Spotify -> player incorporato
-// - immagini lazy e leggere (Netlify Image CDN), link esterni in nuova scheda
-import { cdn, srcset } from './img.mjs';
+// - immagini lazy e leggere (copie WebP, vedi img.mjs) con larghezza e altezza, link esterni in nuova scheda
+import { cdn, srcset, dimensioni } from './img.mjs';
 
 const isWs = (n) => n.type === 'text' && !n.value.trim();
 const isBr = (n) => n.type === 'element' && n.tagName === 'br';
@@ -16,6 +16,9 @@ function youtubeId(url) {
 function alleggerisci(img, sizes = '(max-width: 760px) 100vw, 700px') {
   const src = String(img.properties.src || '');
   const set = srcset(src);
+  const dim = dimensioni(src);
+  // larghezza e altezza: il browser riserva lo spazio prima che la foto arrivi (niente salti di pagina)
+  if (dim) { img.properties.width = dim.width; img.properties.height = dim.height; }
   img.properties.src = cdn(src, 1000);
   if (set) { img.properties.srcSet = set; img.properties.sizes = sizes; }
   img.properties.loading = 'lazy';
