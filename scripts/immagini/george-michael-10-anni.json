@@ -1,0 +1,21 @@
+{
+  "slug": "george-michael-10-anni",
+  "immagini": [
+    {
+      "file": "public/images/articoli/george-michael-10-anni/george-michael-monaco-2006.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/George_Michael_02.jpg"
+    },
+    {
+      "file": "public/images/articoli/george-michael-10-anni/george-michael-wembley-2006.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/George_Michael_25_Live_London_%282%29.jpg"
+    },
+    {
+      "file": "public/images/articoli/george-michael-10-anni/george-michael-atene-2007.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/George_Michael_in_OAKA_stadium_Athens_%283%29.jpg"
+    },
+    {
+      "file": "public/images/articoli/george-michael-10-anni/george-michael-symphonica-nizza-2011.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/George_Michael%27s_Symphonica_Orchestra.jpg"
+    }
+  ]
+}
