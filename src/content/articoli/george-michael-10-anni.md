@@ -30,7 +30,7 @@ George Michael è morto il **25 dicembre 2016**, a **53 anni**, nella sua casa d
 
 ## Il primo George: capelli cotonati e un autobus
 
-Il primo è quello degli **Wham!**, messi in piedi con l’amico **Andrew Ridgeley**: canzoni leggere, sorrisi, nessuna voglia di fare i pensierosi. Eppure la crepa c’è già. A 17 anni, su un autobus che lo porta a fare il dj, gli viene in mente la melodia di **«Careless Whisper»**. La firma con Ridgeley, ma quando esce, nel **luglio 1984**, nel Regno Unito è a nome del solo George Michael (negli Stati Uniti diventa «Wham! featuring George Michael»). Va al **numero 1** in tutti e due i Paesi.
+Il primo è quello degli **Wham!**, messi in piedi con l’amico **Andrew Ridgeley**: canzoni leggere, sorrisi, nessuna voglia di fare i pensierosi. Eppure la crepa c’è già. A 17 anni, su un autobus che lo porta a fare il dj, gli viene in mente la melodia di **«Careless Whisper»**. La firma con Ridgeley, ma quando esce, nel **luglio 1984**, nel Regno Unito è a nome del solo George Michael (negli Stati Uniti diventa «Wham! featuring George Michael»). Va al **numero 1** in tutti e due i Paesi. E c’è ancora chi la attribuisce agli Wham!, con qualche ragione: sta dentro *Make It Big*, il loro album del **1984**.
 
 https://www.youtube.com/watch?v=izGwDsrQ1eQ
 
@@ -40,7 +40,7 @@ Il **28 giugno 1986** gli Wham! salutano tutti con un concerto d’addio. Dove? 
 
 ## Il secondo George: una canzone da mandare in onda dopo cena
 
-Il secondo si presenta nella tarda primavera del **1987** con un titolo che non lascia spazio all’immaginazione: **«I Want Your Sex»**. Da solo aveva già pubblicato qualcosa, e aveva duettato con Aretha Franklin, ma è qui che cambia faccia. La BBC accetta di trasmetterla solo in fascia serale, in Nord America il video circola in una versione ritoccata. Siamo negli anni della paura dell’AIDS, e un idolo delle ragazzine che parla di sesso fa saltare sulla sedia parecchia gente. Il dettaglio buffo è che una delle versioni del brano si intitola «Monogamy Mix».
+Il secondo si presenta nella tarda primavera del **1987** con un titolo che non lascia spazio all’immaginazione: **«I Want Your Sex»**. A suo nome erano già usciti «Careless Whisper» e «A Different Corner», ma gli Wham! esistevano ancora, e tutte e due finirono anche nei dischi del duo. Questo, messo da parte il duetto con Aretha Franklin, è il primo singolo tutto suo dopo l’addio. Ed è qui che cambia faccia. La BBC accetta di trasmetterla solo in fascia serale, in Nord America il video circola in una versione ritoccata. Siamo negli anni della paura dell’AIDS, e un idolo delle ragazzine che parla di sesso fa saltare sulla sedia parecchia gente. Il dettaglio buffo è che una delle versioni del brano si intitola «Monogamy Mix».
 
 Il **30 ottobre 1987** arriva [***Faith***](https://it.wikipedia.org/wiki/Faith_(album_George_Michael)): oltre dieci milioni di copie negli Stati Uniti e, nel **1989**, il Grammy per l’album dell’anno. Seguono anni meno comodi. Porta in tribunale la Sony per liberarsi del contratto, e nel **giugno 1994** perde. Nel **2002**, con «Shoot the Dog», se la prende con la guerra al terrore e disegna Tony Blair come il barboncino di George W. Bush.
 
