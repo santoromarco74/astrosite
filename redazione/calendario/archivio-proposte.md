@@ -324,25 +324,60 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 
 ### 21 dicembre
 
-- **Frank Zappa**, nato il 21 dicembre **1940** a Baltimora — segnalata (90 anni nel 2030). Verifica: ☑️ calendario NetBSD.
+- **Frank Zappa**, nato il 21 dicembre **1940** a Baltimora — segnalata (90 anni nel 2030; segnalata di nuovo nella settimana del 21/12/2026, 86 anni). Verifica: ☑️ calendario NetBSD.
+- **Carl Wilson** (Beach Boys), nato il 21 dicembre **1946** — segnalata (settimana del 21/12/2026, 80 anni; troppo a ridosso per scrivere). Verifica: ⓦ (script `giorni.py`).
+
+### 22 dicembre
+
+- **Chris Rea**, morto il 22 dicembre **2025** a 74 anni dopo una breve malattia — segnalata (settimana del 21/12/2026, 1 anno). Curiosità: debutto *Whatever Happened To Benny Santini?* (1978) con «Fool (If You Think It's Over)», candidatura ai Grammy come miglior artista esordiente; «Driving Home For Christmas» è un classico delle radio dal 1988. Verifica: ✅ [Hot Press](https://www.hotpress.com/culture/newsflash-chris-rea-has-died-23123202) (il giorno si deduce dalla data dell'articolo).
+- **Joe Strummer**, morto il 22 dicembre **2002** — segnalata (24 anni). Sul blog: `joe-strummer-lo-strimpellatore-che-scosse-il-mondo`. Verifica: ⓦ.
+- **Joe Cocker**, morto il 22 dicembre **2014**; **Maurice e Robin Gibb**, nati il 22 dicembre **1949**; **Luca Prodan**, morto il 22 dicembre **1987**; **Richey Edwards**, nato il 22 dicembre **1967** — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
+
+### 23 dicembre
+
+- **Tim Hardin** (1941), **Jorma Kaukonen** (1940), **Adrian Belew** (1949), **Anthony Phillips** (Genesis, 1951), **Dave Murray** (Iron Maiden, 1956), **Eddie Vedder** (1964), nati il 23 dicembre — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
+
+### 24 dicembre
+
+- **Rick Parfitt** (Status Quo), morto il 24 dicembre **2016** a Marbella, a 68 anni, per una grave infezione dopo le complicazioni di una frattura alla spalla — segnalata (settimana del 21/12/2026, 10 anni). Curiosità: oltre 50 anni nei Quo, lasciati nell'ottobre 2016; la band ha venduto oltre 100 milioni di album. Verifica: ✅ [NME](https://www.nme.com/news/music/status-quo-guitarist-rick-parfitt-dies-1922959).
+- **Jan Akkerman** (Focus), nato il 24 dicembre **1946** (80 anni nel 2026); **Ricky Martin**, nato il 24 dicembre **1971** — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
 
 ### 25 dicembre
 
 - **George Michael**, morto il 25 dicembre **2016** nella sua casa fuori Londra, a 53 anni — storie
-  - Stato: **in arrivo** (settimana del 30/11/2026, 10 anni). Il giorno è Natale: valutare l'uscita il 24.
-  - Verifica: ✅ [Gulf News](https://gulfnews.com/entertainment/music/george-michael-death-a-tragic-year-for-music-1.1951693).
+  - Stato: **usata**, uscita il 25 dicembre 2026 come `george-michael-10-anni` (in arrivo dalla settimana del 30/11/2026, 10 anni; riproposta nella settimana del 21/12/2026).
+  - Curiosità: nato Georgios Kyriacos Panayiotou da genitori greco-ciprioti; Wham! fondati nel 1981 con Andrew Ridgeley; oltre 100 milioni di album venduti; morto nella casa di Goring (Oxfordshire), per il manager per insufficienza cardiaca, per la polizia morte «inspiegata ma non sospetta». Attualità: EP live *10 Days in China* (4 dicembre 2026); «Last Christmas» di nuovo al n. 1 dei singoli UK l'11 dicembre 2026 (tredicesima settimana non consecutiva).
+  - Verifica: ✅ [Gulf News](https://gulfnews.com/entertainment/music/george-michael-death-a-tragic-year-for-music-1.1951693), [Al Jazeera](https://www.aljazeera.com/news/2016/12/26/george-michael-british-pop-star-dies-aged-53), [PinkNews](https://www.thepinknews.com/2026/12/12/last-christmas-uk-number-one-2026/).
   - Collegamento interno: `le-20-canzoni-di-natale-piu-famose-di-sempre` (tag `george-michael`). Confermato in arrivo nelle settimane del 7/12 e del 14/12/2026.
+- **James Brown**, morto il 25 dicembre **2006** a 73 anni all'Emory Crawford Long Hospital di Atlanta, per polmonite — segnalata (settimana del 21/12/2026, 20 anni; stesso giorno di George Michael).
+  - Curiosità: nato a Barnwell (Carolina del Sud) nel 1933, cresciuto ad Augusta; primo successo con i Famous Flames, «Please, Please, Please» (King Records, 1956); *Live at the Apollo* (1962); arrestato nel 1988, rilasciato nel 1991, graziato nel 2003.
+  - Verifica: ✅ [NME](https://www.nme.com/news/music/james-brown-34-1337149). Chicca italiana da cercare.
+- **Jimmy Buffett** (1946), **Dido** (1971), **Armin van Buuren** (1976), **Tuomas Holopainen** (1976), nati il 25 dicembre — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
+
+### 26 dicembre
+
+- **«I Want to Hold Your Hand» / «I Saw Her Standing There»**, Beatles, uscita negli USA il 26 dicembre **1963** — segnalata (settimana del 21/12/2026, 63 anni). Verifica: ⓦ.
+- **John Scofield** (1951), **Jay Farrar** (Son Volt, 1966), **Jared Leto** (1971), nati il 26 dicembre — segnalate. Verifica: ⓦ.
+
+### 27 dicembre
+
+- **Mike Pinder** (Moody Blues), nato il 27 dicembre **1941** a Erdington (Birmingham), morto il 24 aprile 2024 a 82 anni — storie
+  - Stato: **scelta poi scartata** (settimana del 21/12/2026, 85 anni): scelta dal caporedattore il 23/12, saltata da Marco il 25/12. Scheda e foto già pronte sul ramo `claude/mike-pinder-85-anni` (senza pull request): il prossimo aggancio è il 24 aprile, giorno della morte (2024).
+  - Curiosità: lavorò allo sviluppo del Mellotron alla Streetly Electronics; ne comprò uno usato per 300 sterline e lo rese il suono dei Moody Blues («Love and Beauty», 1967); che sia stato lui a farlo conoscere ai Beatles è solo la sua versione (per un'altra fonte Lennon ne aveva uno già nell'agosto 1965); non fu il primo a usarlo nel rock (Graham Bond 1965, Manfred Mann 1966); 18 mesi in fabbrica come collaudatore; tour italiano dell'ottobre 1970 annullato per la sua operazione alle corde vocali (una sola fonte); doveva suonarlo su *Imagine* di Lennon, ma i nastri erano rovinati e finì al tamburello in «I Don't Want to Be a Soldier, Mama»; *Days of Future Passed* nacque come demo stereo per la Deram e vendette oltre un milione di copie negli USA; soprannome «Mickey the Moon Boy»; negli anni Ottanta lavorò per Atari.
+  - Verifica: ✅ [Telegraph, via Yahoo](https://uk.news.yahoo.com/mike-pinder-co-founder-moody-125033070.html).
+  - Collegamento interno: `king-crimson-in-the-court-of-crimson-king`.
+- **Lenny Kaye** (1946, 80 anni nel 2026), **Karla Bonoff** (1951), **Guthrie Govan** (1971), nati il 27 dicembre; **Hoagy Carmichael**, morto il 27 dicembre **1981** — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
 
 ### 29 dicembre
 
 - **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
-  - Stato: **in arrivo** (settimane del 7/12 e del 14/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
+  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
   - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
 
 ### 30 dicembre
 
 - **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
-  - Stato: **in arrivo** (settimane del 7/12 e del 14/12/2026, 80 anni).
+  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni).
   - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
 - **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
 
@@ -356,9 +391,17 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 
 - **John Paul Jones** (Led Zeppelin), nato il 3 gennaio **1946** a Sidcup — segnalata (81 anni nel 2027; 85 nel 2031). Sul blog: `led-zeppelin-iv-quattro-simboli-e-nessun-nome`. Verifica: ✅ IMDb, musicthisday.com.
 
+### 4 gennaio
+
+- ***The Doors*, The Doors**, uscito il 4 gennaio **1967** — album
+  - Stato: **in arrivo** (settimana del 21/12/2026, 60 anni nel 2027).
+  - Curiosità: contiene «Light My Fire» e «The End»; i brani furono rodati dal vivo al Whisky a Go Go e al London Fog sul Sunset Strip; circa 20 milioni di copie; nella Grammy Hall of Fame.
+  - Verifica: ✅ [The Current](https://www.thecurrent.org/feature/2016/12/28/today-in-music-history-the-doors-release-their-selftitled-debut-album).
+  - Sul blog: `il-re-lucertola-e-le-porte-della-percezione`, `the-doors-il-film`, `the-doors-oliver-stone-35-anni`.
+
 ### 8 gennaio
 
-- **David Bowie**, nato l'8 gennaio **1947** a Londra — storie. Stato: **in arrivo** (settimana del 14/12/2026, 80 anni nel 2027); aggancio con *Hunky Dory*. Verifica: ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
+- **David Bowie**, nato l'8 gennaio **1947** a Brixton (Londra), al 40 di Stansfield Road — storie. Stato: **in arrivo** (settimane del 14/12 e del 21/12/2026, 80 anni nel 2027); aggancio con *Hunky Dory*. Curiosità: il padre Haywood Stenton «John» Jones lavorava alla Barnardo's, la madre Peggy Burns faceva la cameriera; nel 1953 la famiglia si trasferì a Bromley. Verifica: ✅ [Bowie Bible](https://bowiebible.com/1947/01/08/david-bowie-born), ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
 - **Jimmy Page** (9 gennaio **1945**), **Rod Stewart** (10 gennaio **1945**), **Jim Croce** (10 gennaio **1943**), **Howlin' Wolf** (morto il 10 gennaio **1976**) — segnalate. Verifica: ☑️ calendario NetBSD.
 
 ---
@@ -366,7 +409,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ## Senza data: riserve Imperdibili
 
 - **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**)
-  - Stato: riserva (settimane del 30/11, del 7/12 e del 14/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
+  - Stato: riserva (settimane del 30/11, del 7/12, del 14/12 e del 21/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
   - Curiosità: registrato di notte in due sessioni nell'ottobre 1971 ai Sound Techniques di Chelsea, con John Wood; circa 28 minuti; all'epoca vendette poco, poi disco di platino dopo la morte di Drake (novembre 1974).
   - Verifica: ✅ [uDiscover Music](https://www.udiscovermusic.com/stories/pink-moon-nick-drake). Nota: il 25 febbraio 2027 sono 55 anni (album tondo).
 - **Joni Mitchell, *Blue*** (uscito il 22 giugno **1971**, Reprise, prodotto da lei, registrato agli A&M Studios di Hollywood)
@@ -399,6 +442,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   - Marco Mengoni, *Felice sì, ma tutto sbagliato*; Brunori Sas, *Tuttobrunori* e documentario *Quasi TuttoBrunori* (Sky, 28 dicembre 2026); Morphine, *Cocoon*; EP *Wham! in China*; King Gizzard & The Lizard Wizard, *Entropy*. Fonti: Rockol, Rolling Stone Italia.
   - Documentario *Cremonini – Amateur Forever*, 8 dicembre 2026 su Sky Documentaries, Sky Uno e NOW. Fonte: Elle Italia.
 - **Settimana del 14/12/2026**: nessuna proposta di attualità valida. Segnalati: Ozzy Osbourne e Black Sabbath, *Back to the Beginning* (11 dicembre 2026); Oklou e Rob, *In Waves* (11/12/2026); Justice, *Grand Theft Auto VI: Original Score* (11/12/2026); Night Skinny, *Silk Road* (11/12/2026); Ariana Grande, *The Eternal Sunshine Tour Live* (12/12/2026); Vybz Kartel, *The Sun*, e Primus, *Claypool Gold Live* (EP), 18/12/2026. Fonte: [Rolling Stone Italia](https://www.rollingstone.it/musica/classifiche-liste-musica/i-dischi-da-ascoltare-a-dicembre-2026/1046562/). Brunori Sas, *Tuttobrunori* (11/12/2026) e documentario *Quasi TuttoBrunori* su Sky e Now il 28/12/2026.
+- **Settimana del 21/12/2026**: Ozzy Osbourne e Black Sabbath, *Back to the Beginning*: colonna sonora e film (Mercury Studios) in 4K, Blu-ray, CD, vinile e digitale dall'11 dicembre 2026, film al cinema dal 28 ottobre 2026; ospiti Jack Black («Mr. Crowley») e Fred Durst («Changes»); cofanetto deluxe da 35 brani ad aprile 2027. Proposta per la terza volta. Fonti: [Blabbermouth](https://blabbermouth.net/news/ozzy-osbourne-and-black-sabbath-back-to-the-beginning-soundtrack-and-film-set-for-release-in-december), Rolling Stone Italia. Nessun'altra uscita di rilievo tra il 19 e il 27 dicembre 2026 per Rolling Stone Italia. *Quasi TuttoBrunori* su Sky il 28/12/2026 non riconfermato.
 
 ## Note sulle settimane
 
@@ -407,3 +451,4 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **Settimane del 26/10 e del 16/11/2026**: Wikipedia non era raggiungibile da quelle sessioni; le date sono state prese solo da fonti che si potevano aprire.
 - **Settimana del 7/12/2026**: proposte *Hotel California* (album), Sinéad O'Connor 60 (storie), Ozzy e Black Sabbath (attualità); Marco ha scelto le prime due (Sinéad l'8, Eagles il 10 dicembre). Non lette dallo script le pagine it «Nati» e «Morti» dell'8 e dell'11 e «Eventi»/«Nati» del 9 (coperte dalla pagina en); per «In arrivo» letti solo il 17, 19 e 30 dicembre e il 1° gennaio.
 - **Settimana del 14/12/2026**: proposte Benny Andersson 80 (storie), *Hunky Dory* 55 (album), Maurice White 85 (storie); nessuna attualità valida. Marco ha scelto Benny Andersson (uscita 16 dicembre). Lo script ha letto solo il 14 (nati it, tutto en) e il 15 (eventi e morti it); il resto della settimana è coperto con Songfacts, The Current e il calendario NetBSD, con buchi sui morti del 16, 17 e 19.
+- **Settimana del 21/12/2026**: proposte George Michael 10 anni (storie, già scelto, uscito il 25 dicembre), *Back to the Beginning* di Ozzy e Black Sabbath (attualità), Mike Pinder 85 (storie; preparato e poi saltato da Marco per le feste). Il 22 dicembre è uscito sui social anche il rilancio delle 20 canzoni di Natale. Lo script ha coperto tutti e sette i giorni (it + en), salvo «Morti» it del 22 ed «Eventi» it del 24 (coperti dalla pagina en). Concerti in Italia non verificati (TicketOne non leggibile).
