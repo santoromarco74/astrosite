@@ -17,5 +17,6 @@
       "file": "public/images/articoli/george-michael-10-anni/george-michael-symphonica-nizza-2011.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/George_Michael%27s_Symphonica_Orchestra.jpg"
     }
-  ]
+  ],
+  "grafiche": "scripts/social/dati/george-michael-10-anni.json"
 }
