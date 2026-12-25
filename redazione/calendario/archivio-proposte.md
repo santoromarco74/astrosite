@@ -371,13 +371,13 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 29 dicembre
 
 - **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
-  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
+  - Stato: **scelta** da Marco il 25/12/2026: pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita mercoledì 30 dicembre 2026. In lavorazione sul ramo `claude/marianne-faithfull-patti-smith-80-anni`: non riproporre. Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
   - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
 
 ### 30 dicembre
 
 - **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
-  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni).
+  - Stato: **scelta** da Marco il 25/12/2026: pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita mercoledì 30 dicembre 2026. In lavorazione sul ramo `claude/marianne-faithfull-patti-smith-80-anni`: non riproporre.
   - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
 - **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
 
