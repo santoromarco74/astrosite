@@ -176,13 +176,18 @@ Le regole complete (fonti, licenze, copertine dei dischi, illustrazioni, formati
 
 ## Social
 
-Per ogni articolo esiste `testi-social/social-<slug>.md` con tre parti:
+Per ogni articolo esiste `testi-social/social-<slug>.md` con quattro parti:
 
 - **Facebook**: tono diretto, una domanda ai lettori, link `https://lamusicadelsanto.it/<slug>/`.
   Emoji con parsimonia (🎵 🎸 💿).
 - **Instagram - caption**: più evocativa, chiusa da «link nel primo commento» e dagli hashtag
   `#lamusicadelsanto #anniversario #bellamusica` più quelli pertinenti.
 - **Instagram - primo commento**: «👉 L'articolo completo: lamusicadelsanto.it/<slug>».
+- **Threads** (in prova fino al 28/02/2027): **un solo** aneddoto o un'opinione che stia in piedi
+  anche senza aprire il link, poi una domanda vera, poi il link
+  `https://lamusicadelsanto.it/<slug>/?utm_source=threads`. Al massimo 450 caratteri, link compreso
+  (il limite di Threads è 500 e le emoji contano di più). Niente hashtag, niente «leggi tutto sul
+  blog», mai la caption di Instagram accorciata. Non si attribuiscono a Marco opinioni che non ha dato.
 
 Anche qui: date assolute, niente testi di canzoni. Le grafiche si generano con `scripts/social/`
 (vedi il suo LEGGIMI); la fascia porta sempre una data assoluta («Accadde il 24 ottobre 1936»).
