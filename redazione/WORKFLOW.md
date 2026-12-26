@@ -26,6 +26,7 @@ Se due documenti si contraddicono, vale questo file; poi si corregge l'altro.
    Il merge lo fa solo Marco.
 2. **Il merge vale come ok per i social** (decisione di Marco, 01/11/2026): il giorno di uscita
    alle 19 i post Facebook e Instagram partono da soli, se l'articolo è online.
+   Durante la prova (§6, punto 6) vale anche per il post su Threads.
    Nient'altro viene pubblicato fuori da questo flusso.
 3. **Non si inventa nulla.** Ogni data e ogni fatto vanno letti in una fonte aperta davvero.
    Ciò che non è verificato si scarta o si dichiara «non verificato».
@@ -243,6 +244,15 @@ Infine, con `send_later`, promemoria nella stessa sessione per il giorno di usci
    storia. Non modificare il repository.» Si avvisa Marco in una riga. Se nemmeno questa strada
    funziona, si mandano a Marco i testi e le grafiche pronti da incollare. **Mai due pubblicazioni
    dello stesso post**: se c'è il dubbio che sia già uscito, si chiede a Marco prima.
+6. **Threads (in prova fino al 28/02/2027)**: dopo Facebook e Instagram, scenario Make
+   «LMS - Threads (prova)» con `testo` (sezione «Threads» di `testi-social/social-<slug>.md`) e
+   `image_url` (la grafica `-ig.jpg`).
+   - Se lo scenario è spento o il file non ha la sezione «Threads», si salta e lo si dice a Marco
+     in una riga: Facebook e Instagram non aspettano Threads.
+   - Se `post_id` torna vuoto o c'è un errore, **non si ripete**: si riferisce a Marco.
+   - Alle risposte dei lettori risponde solo Marco: nessun agente commenta al posto suo.
+   - Il 28/02/2027 si decide con Marco se continuare, guardando le visite con `utm_source=threads`
+     e le risposte ricevute. Senza una sua decisione, dopo quella data non si pubblica più su Threads.
 
 ---
 
@@ -469,4 +479,5 @@ nome (creata il 6/12/2026, prompt corto) è disattivata dal 26/12/2026.
 | 16/11/2026 | Calendario: ricerca obbligatoria giorno per giorno (nati, morti, eventi) e segnalazione dei classici non tondi, dopo che erano sfuggiti i 60 anni di Jeff Buckley (17/11) e il «White Album» (22/11) |
 | 05/12/2026 | Newsletter: i numeri contano solo le lettere davvero inviate; ogni numero ha una foto a licenza libera; anteprima da copiare sempre allo stesso link (decisioni di Marco) |
 | 26/12/2026 | Newsletter: nuova sezione «Accadde in settimana» con i temi proposti il lunedì e non pubblicati; si nominano anche gli articoli rilanciati, dopo che erano sfuggite le 20 canzoni di Natale (richieste di Marco) |
+| 26/12/2026 | Threads in prova fino al 28/02/2027, un post per articolo (§6, punto 6). X scartato: un canale da avviare da zero, con API a pagamento |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |
