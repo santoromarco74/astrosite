@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import { cdn } from '../lib/img.mjs';
 import Pezzo from '../components/Pezzo.astro';
+import Newsletter from '../components/Newsletter.astro';
 import Lightbox from '../components/Lightbox.astro';
 import PlayerSuClic from '../components/PlayerSuClic.astro';
 import Commenti from '../components/Commenti.astro';
@@ -119,6 +120,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
         )}
       </div>
     </article>
+    <Newsletter />
     <Commenti slug={a.id} />
     <Lightbox />
     <PlayerSuClic />

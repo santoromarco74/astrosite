@@ -10,6 +10,7 @@ Sito statico di lamusicadelsanto.it, migrato da WordPress (32 articoli, 2 pagine
 - `keystatic.config.ts` — editor visuale
 - `_wp/migrate.py` — script di migrazione (riutilizzabile)
 - `server/commenti/` — commenti in PHP + MySQL sul server (unico PHP del sito): vedi `server/commenti/LEGGIMI.md`
+- `src/components/Newsletter.astro` — riquadro della newsletter in home e in fondo agli articoli: apre la pagina di iscrizione di Substack con l’email già scritta (indirizzo in `src/lib/site.ts`)
 
 ## Comandi
 ```
