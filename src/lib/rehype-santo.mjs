@@ -1,7 +1,7 @@
 // Trasforma il Markdown del blog in HTML "da giornale":
 // - paragrafo con una sola immagine  -> <figure> con didascalia (dal title dell'immagine)
 // - paragrafo con più immagini       -> galleria
-// - paragrafo con solo un link YouTube/Spotify -> player incorporato
+// - paragrafo con solo un link YouTube/Spotify -> riquadro che carica il player solo su clic
 // - immagini lazy e leggere (copie WebP, vedi img.mjs) con larghezza e altezza, link esterni in nuova scheda
 import { cdn, srcset, dimensioni } from './img.mjs';
 
@@ -37,26 +37,39 @@ function figureFor(img, sizes) {
   return { type: 'element', tagName: 'figure', properties: {}, children };
 }
 
+const testo = (value) => ({ type: 'text', value });
+const el = (tagName, properties, children = []) => ({ type: 'element', tagName, properties, children });
+
+// Il player non si carica da solo: nella pagina c'è un riquadro, e YouTube o Spotify vengono contattati
+// solo quando il lettore preme il pulsante (vedi PlayerSuClic.astro). Niente anteprima presa da YouTube:
+// anche quella sarebbe una richiesta esterna. Senza JavaScript resta il link.
+function riquadro({ servizio, tipo, src, url, azione, privacy }) {
+  return el('div', { className: ['embed', `embed-${tipo}`], dataPlayer: tipo, dataSrc: src, dataPagefindIgnore: '' }, [
+    el('p', { className: ['embed-servizio'] }, [testo(servizio)]),
+    el('button', { type: 'button', className: ['embed-avvia'], hidden: true }, [testo(azione)]),
+    el('p', { className: ['embed-nota'] }, [
+      testo(`Premendo il pulsante si carica il player di ${servizio}, che può raccogliere dati e usare cookie (`),
+      el('a', { href: privacy, target: '_blank', rel: ['noopener'] }, [testo(`privacy di ${servizio}`)]),
+      testo('). '),
+      el('a', { href: url, target: '_blank', rel: ['noopener'] }, [testo(`Apri su ${servizio}`)]),
+    ]),
+  ]);
+}
+
 function embedFor(url) {
   const yid = youtubeId(url);
   if (yid) {
-    return {
-      type: 'element', tagName: 'div', properties: { className: ['embed', 'embed-video'] },
-      children: [{ type: 'element', tagName: 'iframe', properties: {
-        src: `https://www.youtube-nocookie.com/embed/${yid}`, title: 'Video YouTube', loading: 'lazy',
-        allow: 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture', allowFullScreen: true,
-      }, children: [] }],
-    };
+    return riquadro({
+      servizio: 'YouTube', tipo: 'video', url, azione: 'Guarda il video',
+      src: `https://www.youtube-nocookie.com/embed/${yid}?autoplay=1`, privacy: 'https://policies.google.com/privacy',
+    });
   }
   const sp = url.match(/open\.spotify\.com\/(artist|album|track|playlist)\/(\w+)/);
   if (sp) {
-    return {
-      type: 'element', tagName: 'div', properties: { className: ['embed', 'embed-spotify'] },
-      children: [{ type: 'element', tagName: 'iframe', properties: {
-        src: `https://open.spotify.com/embed/${sp[1]}/${sp[2]}`, title: 'Spotify', loading: 'lazy', height: 352,
-        allow: 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture',
-      }, children: [] }],
-    };
+    return riquadro({
+      servizio: 'Spotify', tipo: 'spotify', url, azione: 'Carica il player',
+      src: `https://open.spotify.com/embed/${sp[1]}/${sp[2]}`, privacy: 'https://www.spotify.com/it/legal/privacy-policy/',
+    });
   }
   return null;
 }

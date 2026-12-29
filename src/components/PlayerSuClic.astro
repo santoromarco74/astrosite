@@ -1,0 +1,25 @@
+---
+// Player YouTube e Spotify caricati solo su richiesta del lettore. I riquadri li crea rehype-santo.mjs:
+// prima del clic la pagina non contatta nessuno dei due servizi. La scelta non viene memorizzata.
+---
+<script is:inline>
+(function () {
+  var riquadri = document.querySelectorAll('.embed[data-player]');
+  Array.prototype.forEach.call(riquadri, function (box) {
+    var avvia = box.querySelector('.embed-avvia');
+    avvia.hidden = false;
+    avvia.addEventListener('click', function () {
+      var video = box.getAttribute('data-player') === 'video';
+      var f = document.createElement('iframe');
+      f.title = video ? 'Video YouTube' : 'Player Spotify';
+      f.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      if (!video) f.height = '352';
+      f.src = box.getAttribute('data-src');
+      box.classList.add('embed-attivo');
+      box.replaceChildren(f);
+      f.focus();
+    });
+  });
+})();
+</script>
