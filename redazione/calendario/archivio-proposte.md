@@ -371,13 +371,13 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 ### 29 dicembre
 
 - **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
-  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni dalla nascita). Sul blog è citata nel pezzo su *The Wall – Live in Berlin 1990*.
+  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita prevista il 30 dicembre 2026.
   - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
 
 ### 30 dicembre
 
 - **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
-  - Stato: **in arrivo** (settimane del 7/12, del 14/12 e del 21/12/2026, 80 anni).
+  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita prevista il 30 dicembre 2026.
   - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
 - **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
 
@@ -385,7 +385,18 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 
 ### 1 gennaio
 
+- **Ivan Graziani**, morto il 1° gennaio **1997** nella sua casa di Novafeltria, a 51 anni — storie
+  - Stato: proposta (settimana del 28/12/2026, 30 anni nel 2027); da aggiornare se Marco la sceglie.
+  - Curiosità: sepolto con una delle sue chitarre e con il gilet di pelle con gancio per reggere lo strumento, che aveva brevettato; *Pigro* è tra i 100 migliori dischi italiani per Rolling Stone; primo cantautore a salire sul palco del Premio Tenco, nella prima edizione del 1974.
+  - Verifica: ✅ [Sky TG24](https://tg24.sky.it/spettacolo/musica/approfondimenti/ivan-graziani).
 - **«The Sound of Silence»**, Simon & Garfunkel, al n. 1 della Billboard Hot 100 il 1° gennaio **1966** — segnalata (61 anni nel 2027). Verifica: ☑️ This Day in Music.
+
+### 2 gennaio
+
+- **Erroll Garner**, morto il 2 gennaio **1977** a 55 anni — storie
+  - Stato: proposta (settimana del 28/12/2026, 50 anni nel 2027); da aggiornare se Marco la sceglie.
+  - Curiosità: autore di «Misty», al centro anche del film *Play Misty for Me* (1971); non imparò mai a leggere la musica e suonava a orecchio; *Concert by the Sea* fu tra i dischi jazz più venduti della Columbia.
+  - Verifica: ☑️ [Encyclopedia.com](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/garner-erroll) (nel testo 2 gennaio, nella scheda 27: riaprire una seconda fonte prima di usarla).
 
 ### 3 gennaio
 
