@@ -1,0 +1,21 @@
+---
+// Iscrizione alla newsletter su Substack. Il modulo apre la pagina di iscrizione di Substack con l'email
+// già scritta: lì il lettore conferma. Niente riquadro incorporato, così prima dell'invio la pagina
+// non contatta Substack e non riceve i suoi cookie.
+import { SITE } from '../lib/site';
+---
+<section class="newsletter" id="newsletter" aria-labelledby="newsletter-titolo">
+  <div>
+    <p class="newsletter-occhiello">La newsletter</p>
+    <h2 class="titolo" id="newsletter-titolo">Una lettera ogni domenica</h2>
+    <p class="newsletter-testo">Gli articoli della settimana, un pezzo d’archivio e un disco da ascoltare, nella vostra casella di posta.</p>
+  </div>
+  <form action={`${SITE.newsletter}/subscribe`} method="get">
+    <label for="newsletter-email">La vostra email</label>
+    <div class="newsletter-campi">
+      <input id="newsletter-email" name="email" type="email" maxlength="190" autocomplete="email" aria-describedby="newsletter-nota" required />
+      <button type="submit">Iscrivetevi</button>
+    </div>
+    <p class="newsletter-nota" id="newsletter-nota">L’iscrizione si completa su Substack, il servizio che spedisce la lettera. <a href={SITE.newsletter}>Leggete i numeri usciti</a>.</p>
+  </form>
+</section>

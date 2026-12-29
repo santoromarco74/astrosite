@@ -147,6 +147,22 @@ a:hover .retino img { transform: scale(1.03); }
   .pezzo-piede { display: none; }
 }
 
+/* ---------- Newsletter ---------- */
+.newsletter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 48px; align-items: center; margin-top: 52px; padding: 30px 36px; background: var(--zucchero); border-radius: 10px; }
+.newsletter p { margin: 0; }
+.newsletter .newsletter-occhiello { margin-bottom: 10px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.newsletter .titolo { font-size: clamp(32px, 4vw, 48px); }
+.newsletter .newsletter-testo { margin-top: 12px; font-family: var(--f-lettura); font-size: 17px; line-height: 1.45; }
+.newsletter label { display: block; margin-bottom: 6px; font-size: 15px; font-weight: 700; }
+.newsletter-campi { display: flex; flex-wrap: wrap; gap: 10px; }
+.newsletter input { flex: 1 1 200px; min-width: 0; min-height: 48px; padding: 10px 12px; font: 17px/1.4 var(--f-lettura); color: var(--nero); background: var(--bianco); border: 2px solid var(--nero); border-radius: 4px; }
+.newsletter button { min-height: 48px; padding: 10px 20px; font: 700 16px var(--f-testo); text-transform: uppercase; background: var(--nero); color: var(--carta); border: 2px solid var(--nero); border-radius: 4px; cursor: pointer; }
+.newsletter button:hover { background: var(--carta); color: var(--nero); }
+.newsletter input:focus-visible, .newsletter button:focus-visible, .newsletter a:focus-visible { outline-color: var(--nero); }
+.newsletter .newsletter-nota { margin-top: 10px; font-size: 14px; line-height: 1.45; }
+.newsletter a:hover { color: var(--nero); text-decoration-thickness: 2px; }
+@media (max-width: 760px) { .newsletter { grid-template-columns: 1fr; padding: 22px 20px; } }
+
 /* ---------- Archivio ---------- */
 .archivio { columns: 2; column-gap: 44px; list-style: none; padding: 0; margin: 0; }
 .archivio li { break-inside: avoid; padding: 10px 0; border-bottom: 1px dashed var(--tratteggio); display: flex; gap: 16px; align-items: baseline; }

@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import Pezzo from '../components/Pezzo.astro';
+import Newsletter from '../components/Newsletter.astro';
 import { getArticoli, AUTORE_LD, SITO_LD, url, dataBreve, dataPunti, minutiLettura, nomeCategoria, titoloBreve, SITE } from '../lib/site';
 
 const articoli = await getArticoli();
@@ -45,6 +46,8 @@ const numero = String(articoli.length).padStart(4, '0');
   <div class="pezzi">
     {inEvidenza.map((a) => <Pezzo a={a} />)}
   </div>
+
+  <Newsletter />
 
   <h2 class="sezione-titolo" id="archivio">Archivio</h2>
   <ul class="archivio">
