@@ -19,9 +19,12 @@ cover: /images/articoli/marianne-faithfull-patti-smith-80-anni/faithfull-smith-c
 coverAlt: 'Dittico in bianco e nero: a sinistra Patti Smith canta a occhi chiusi, a destra Marianne Faithfull di profilo davanti a un microfono.'
 coverCredit: 'Patti Smith a San Francisco nel 1978 e Marianne Faithfull nel 1966. Foto di p0ps Harlow via Flickr (CC BY 2.0) e di A. Vente via Wikimedia Commons (CC BY-SA 3.0 NL). Ritagli e accostamento di La musica del Santo (CC BY-SA 3.0 NL)'
 ascolto:
-  titolo: 'Broken English (1979)'
-  nota: 'Il disco con cui Marianne Faithfull smette di essere un personaggio nelle storie degli altri.'
+- titolo: 'Marianne Faithfull, Broken English (1979)'
+  nota: 'Il disco con cui Marianne smette di essere un personaggio nelle storie degli altri.'
   link: 'https://open.spotify.com/album/3H0cWLh4X4x5TB8TTkE3LE'
+- titolo: 'Patti Smith, Easter (1978)'
+  nota: 'Dentro ci sono «Because the Night» e la «Ghost Dance» che Marianne canterà sedici anni dopo.'
+  link: 'https://open.spotify.com/album/1p6cWoueuunhpgy6131zAd'
 draft: false
 ---
 
@@ -76,7 +79,7 @@ Se quella versione dance ve la ricordate anche voi, siete in buona compagnia: ca
 
 ## Un disco a testa
 
-Per Marianne, *Broken English*: è nel riquadro «Da ascoltare», e se come me la conoscete poco è il posto giusto da cui partire. Per Patti, *Horses* se volete l’inizio, *Easter* se volete «Because the Night» e la «Ghost Dance» originale. E se tornate a quella notte a Berlino, sul palco con Marianne trovate anche [Sinéad O’Connor](/sinead-oconnor-60-anni/).
+Li trovate tutti e due nei riquadri «Da ascoltare». Per Marianne, *Broken English*: se come me la conoscete poco, è il posto giusto da cui partire. Per Patti, *Easter*, con «Because the Night» e la «Ghost Dance» originale. Se poi volete risalire all’inizio, c’è *Horses*. E se tornate a quella notte a Berlino, sul palco con Marianne trovate anche [Sinéad O’Connor](/sinead-oconnor-60-anni/).
 
 Patti Smith intanto non ha smesso: il **27 luglio 2026** era [al Circo Massimo di Roma](https://www.ansa.it/sito/notizie/cultura/musica/2026/07/28/patti-smith-al-circo-massimo-lemozione-e-limpegno_66a12dca-102e-4b41-94e2-dcf8c145e957.html), con i figli Jackson e Jesse sul palco.
 
