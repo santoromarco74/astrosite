@@ -71,7 +71,8 @@ token di soli agenti e quasi un'ora: l'obiettivo è stare sotto la metà.
 | **Musica del Santo - manutenzione mensile** | giorno 1, 8:52 | Link rotti e controlli di sicurezza, solo rapporto (§9) |
 
 I prompt di queste attività sono volutamente corti: dicono di clonare il repository e di
-seguire questo file (i testi sono al §11). L'attività «Calendario La musica del Santo» del
+seguire questo file (i testi sono al §11); fa eccezione la newsletter del sabato, il cui prompt
+ripete per intero le regole del §8. L'attività «Calendario La musica del Santo» del
 lunedì 7:33 è stata assorbita dalla redazione del lunedì (16/11/2026).
 
 ---
@@ -306,33 +307,56 @@ l'album giusto, non un singolo o un remix).
 
 ## 8. Newsletter del sabato
 
-Solo **bozza**: non si pubblica nulla, non si usa Make, non si tocca il repository.
-Su Substack la lettera la incolla e la invia Marco.
+Solo **bozza**: non si pubblica nulla, non si usa Make, non si modifica il repository (si legge
+soltanto). Su Substack la lettera la incolla e la invia Marco.
 
 1. Raccogli gli articoli usciti negli ultimi 7 giorni (dal sabato precedente al venerdì
    compreso) da `https://lamusicadelsanto.it/rss.xml` e dalla sitemap. Leggili davvero.
-2. Struttura fissa della lettera:
-   - **Oggetto**: «N. <numero> — <titolo breve>». Il N. 1 è uscito domenica 8 novembre 2026:
-     si contano le domeniche da allora (15 novembre 2026 = N. 2, 22 novembre 2026 = N. 3…),
-     controllando la coerenza con l'ultima bozza `claude/newsletter_*.md` del Project.
+   Il feed riporta solo la data originale: cerca anche gli articoli vecchi **rivisti e
+   rilanciati** nella settimana, nella storia dei commit e nelle note di
+   `redazione/calendario/archivio-proposte.md`. Conta un rilancio vero, non un ritocco tecnico
+   o di foto.
+2. Struttura fissa della lettera, in quest'ordine:
+   - **Oggetto**: «N. <numero> — <titolo breve>». I numeri contano **solo le lettere davvero
+     inviate**, non le domeniche: il nuovo numero è quello della bozza
+     `claude/newsletter_n*.md` più recente nel Project + 1. Se Marco segnala che una bozza non è
+     stata inviata, si rinomina in `claude/newsletter_non_inviata_<AAAA-MM-GG>.md` e non conta.
    - **Sottotitolo**: una riga.
+   - **Foto del numero**: una, la più legata al titolo, dagli articoli della settimana (o da un
+     pezzo d'archivio citato nella lettera), con didascalia e credito completi. Solo licenze
+     libere (CC BY, CC BY-SA, CC0, pubblico dominio) o «Illustrazione di La musica del Santo»:
+     niente copertine di dischi, Depositphotos o foto stampa. Va scaricata e guardata.
    - **Apertura**: 2-3 righe nel tono del blog + segnaposto «[Qui una riga tua sulla settimana]».
      Mai inventare esperienze o opinioni di Marco.
    - **Gli articoli della settimana**: titolo in grassetto, due righe scritte apposta (non il
-     sommario del sito), link «Leggi la storia →».
+     sommario del sito), link «Leggi la storia →». I rilanci vanno dopo i pezzi nuovi, indicati
+     come nuova edizione e con l'anno dell'originale.
+   - **Accadde in settimana**: da 3 a 5 temi della settimana (dal lunedì alla domenica
+     dell'invio) proposti o segnalati nel messaggio del lunedì e **non** diventati articoli.
+     Fonte: `redazione/calendario/archivio-proposte.md`; se la settimana non è ancora su `main`,
+     si cerca nei rami e nelle pull request aperte. Una o due frasi l'uno, senza link, nel
+     formato «**<giorno mese> – <nome>.** testo». Prima le proposte non scelte, poi gli
+     anniversari tondi; esclusi i temi con un articolo già previsto nei giorni successivi.
+     Senza voci utilizzabili la sezione si omette e lo si dice a Marco.
    - **Se ve lo siete persi**: un articolo d'archivio legato alla settimana o a un anniversario
-     vicino, mai già usato nelle newsletter precedenti.
+     vicino, mai già usato nelle newsletter **inviate**. I pezzi usciti nelle settimane delle
+     bozze non inviate sono buoni candidati.
    - **Il disco della settimana**: anno, una riga sul perché + «[Una riga tua su questo disco]».
    - **La domanda** ai lettori, con invito a rispondere all'email.
    - **Chiusura**: «A domenica prossima,\nMarco» e il P.S. «Se la lettera vi è piaciuta,
      inoltratela a un amico che ascolta bella musica.»
 3. Valgono le regole di `guida-stile.md` (date assolute, niente testi di canzoni); ogni fatto
    aggiunto rispetto agli articoli va verificato, altrimenti non si scrive.
-4. Se in settimana non è uscito nulla: dirlo in una riga e fare una lettera breve con due
-   pezzi d'archivio e il disco della settimana.
+4. Se in settimana non è uscito nulla: dirlo in una riga e fare una lettera breve con «Accadde
+   in settimana», due pezzi d'archivio, il disco della settimana e una foto presa da uno dei due.
 5. Salva la bozza nel Project come `claude/newsletter_n<numero>_<AAAA-MM-GG della domenica>.md`.
-6. Un solo messaggio a Marco con la lettera pronta da incollare e in fondo: «Aggiungi le tue
-   righe tra parentesi quadre, incolla su Substack e programma l'invio per domenica mattina.»
+   Formato, che serve al convertitore: in testa le righe `OGGETTO:`, `SOTTOTITOLO:`, `FOTO:`,
+   `Didascalia:`, poi `---` e il testo; titoli di sezione da soli su una riga, in MAIUSCOLO;
+   link come «Leggi la storia → <URL>».
+6. Genera la pagina da copiare con `claude/newsletter_anteprima.py` (nel Project, da non
+   modificare) e aggiorna l'artifact «Anteprima newsletter», sempre allo stesso link.
+7. Manda a Marco la foto e un solo messaggio con il link dell'anteprima, la lettera completa e
+   le istruzioni per Substack.
 
 ---
 
@@ -407,14 +431,10 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 > inventare nulla. Se non riesci a leggere quei file, fermati e avvisa Marco.
 
 **Newsletter del sabato**
-> Prima di tutto aggiungi alla sessione il repository GitHub santoromarco74/astrosite con lo
-> strumento add_repo, in sola lettura (access "read").
->
-> Sei l'autore AI della newsletter «La musica del Santo» (Substack). Scrivi sempre in italiano.
-> Clona https://github.com/santoromarco74/astrosite in sola lettura e segui il §8 di
-> `redazione/WORKFLOW.md` e `redazione/guida-stile.md`. Prepari solo la bozza: non pubblicare
-> nulla, non usare Make, non modificare il repository. Se non riesci a leggere quei file,
-> fermati e avvisa Marco.
+
+Il prompt attivo su claude.ai è lungo e ripete per intero le regole del §8: qui non si ricopia.
+Se cambia il §8 va aggiornato anche il prompt, e viceversa. La seconda attività con lo stesso
+nome (creata il 6/12/2026, prompt corto) è disattivata dal 26/12/2026.
 
 **Manutenzione mensile**
 > Prima di tutto aggiungi alla sessione il repository GitHub santoromarco74/astrosite con lo
@@ -447,4 +467,6 @@ Testo di riferimento: se si cambia un'attività su claude.ai, si aggiorna anche 
 | 10/12/2026 | Fase 3: se Make non è disponibile nella sessione, i social li pubblica un'attività una tantum in una sessione nuova (§6, punto 5), dopo che il 10/12 la sessione del lunedì aveva perso i connettori |
 | 05/12/2026 | Archivio delle proposte in `redazione/calendario/archivio-proposte.md`: tutte le proposte trovate, anche non usate, si salvano lì e il Calendario le riusa invece di rifare la ricerca (richiesta di Marco) |
 | 16/11/2026 | Calendario: ricerca obbligatoria giorno per giorno (nati, morti, eventi) e segnalazione dei classici non tondi, dopo che erano sfuggiti i 60 anni di Jeff Buckley (17/11) e il «White Album» (22/11) |
+| 05/12/2026 | Newsletter: i numeri contano solo le lettere davvero inviate; ogni numero ha una foto a licenza libera; anteprima da copiare sempre allo stesso link (decisioni di Marco) |
+| 26/12/2026 | Newsletter: nuova sezione «Accadde in settimana» con i temi proposti il lunedì e non pubblicati; si nominano anche gli articoli rilanciati, dopo che erano sfuggite le 20 canzoni di Natale (richieste di Marco) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |

@@ -5,6 +5,7 @@ import Foto from '../components/Foto.astro';
 import { cdn } from '../lib/img.mjs';
 import Pezzo from '../components/Pezzo.astro';
 import Lightbox from '../components/Lightbox.astro';
+import PlayerSuClic from '../components/PlayerSuClic.astro';
 import Commenti from '../components/Commenti.astro';
 import categorie from '../data/categorie.json';
 import { getArticoli, SITE, AUTORE_LD, SITO_LD, dataPunti, nomeCategoria, nomeTag, minutiLettura, titoloBreve, type Articolo } from '../lib/site';
@@ -120,6 +121,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
     </article>
     <Commenti slug={a.id} />
     <Lightbox />
+    <PlayerSuClic />
     {correlati.length > 0 && <>
       <h2 class="sezione-titolo">Anche in cartellone</h2>
       <div class="pezzi">{correlati.map((x) => <Pezzo a={x} />)}</div>
@@ -139,6 +141,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
       ] })} />}
     <header class="pagina-testa"><h1 class="titolo">{props.entry.data.title}</h1></header>
     <div class="corpo pagina-corpo"><Content /></div>
+    <PlayerSuClic />
   </Base>
 )}
 
