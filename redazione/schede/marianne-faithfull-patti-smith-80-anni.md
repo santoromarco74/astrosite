@@ -85,3 +85,14 @@ Per l'anti-copia: Domani (1979), Rock Hall PDF, NPR (morte), Saga (intervista), 
 ## Foto (licenze lette dal Fotografo il 25/12/2026)
 - **Copertina, dittico** `faithfull-smith-copertina.jpg` (fuoco "50% 35%") e `faithfull-smith-verticale.jpg` per le grafiche (fuoco "50% 40%"): «Patti Smith a San Francisco nel 1978 e Marianne Faithfull nel 1966. Foto di p0ps Harlow via Flickr (CC BY 2.0) e di A. Vente via Wikimedia Commons (CC BY-SA 3.0 NL). Ritagli e accostamento di La musica del Santo, CC BY-SA 3.0 NL». Da caricare a mano sul ramo: l’azione non compone immagini. Riserva: `marianne-faithfull-1966-profilo.jpg`.
 - Galleria: `marianne-faithfull-1966-microfono.jpg` (A. Vente, Commons, CC BY-SA 3.0 NL) · `patti-smith-1978-winterland.jpg` (p0ps Harlow, Flickr, CC BY 2.0) · `marianne-faithfull-2010-concerto.jpg` (kelcorazon, Flickr, CC BY 2.0) · `patti-smith-2007-londra.jpg` (fabbio, Flickr, CC BY-SA 2.0) · `marianne-faithfull-2007-irina-palm.jpg` (Siebbi, Flickr, CC BY 2.0) · `patti-smith-2007-lollapalooza.jpg` (swimfinfan, Flickr, CC BY-SA 2.0)
+
+## Verifiche aggiunte il 29/12/2026 (dopo le risposte di Marco)
+- ✅ «As Tears Go By» (1964), di Jagger e Richards, top 10 UK; candidatura ai Grammy per *Broken English* — [NPR](https://www.npr.org/2025/01/30/g-s1-45635/marianne-faithfull-dead)
+- ☑️ Storia con Jagger 1966-1970; due anni per strada a Soho — [Wikipedia](https://en.wikipedia.org/wiki/Marianne_Faithfull)
+- ✅ Sanremo 1967, «C’è chi spera», in italiano — [sito ufficiale](https://mariannefaithfull.com/?p=1302), Wikipedia (coppia con Riki Maiocchi)
+- ✅ Firenze 1979: la sera stessa decise di smettere (parole sue) — [Rolling Stone Italia](https://www.rollingstone.it/musica/news-musica/patti-smith-ricorda-concerto-firenze-1979/2015-10-07/); il gruppo si sciolse poco dopo — [Rolling Stone Italia](https://www.rollingstone.it/musica/storie-musica/patti-in-florence-un-viaggio-nel-tempo-nella-storia-damore-tra-patti-smith-e-firenze/539794/)
+- ☑️ «Because the Night»: nastro di Springsteen con titolo e poco testo, portato da Jimmy Iovine; singolo del 2/3/1978 — [Wikipedia](https://en.wikipedia.org/wiki/Because_the_Night)
+- ☑️ «Frederick» e «Dancing Barefoot» (*Wave*, 1979) dedicate a Fred «Sonic» Smith; la seconda ispirata anche a Jeanne Hébuterne; copertina di *Horses* di Mapplethorpe — [Wikipedia](https://en.wikipedia.org/wiki/Patti_Smith)
+- ✅ CO.RO. feat. Taleesa, «Because the Night», 1992: 17° singolo più venduto in Italia nell’anno — [Rolling Stone Italia](https://www.rollingstone.it/musica/classifiche-liste-musica/i-20-singoli-piu-venduti-in-italia-nel-1992/653647/)
+- «Ghost Dance» è firmata Patti Smith e Lenny Kaye; «As Tears Go By» anche da Andrew Loog Oldham; Jeanne Hébuterne era pittrice (controlli del revisore)
+- The Wall a Berlino è del 21 luglio 1990 (Marco aveva scritto 1991).
