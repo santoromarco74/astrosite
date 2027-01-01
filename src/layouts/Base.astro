@@ -19,7 +19,8 @@ const { title, seoTitle, description = SITE.tagline, image, type = 'website', se
 // il suffisso col nome del sito si aggiunge solo se il titolo resta entro ~60 caratteri (oltre Google lo taglia)
 const perGoogle = seoTitle?.trim() || title;
 const conSuffisso = perGoogle ? `${perGoogle} | ${SITE.name}` : '';
-const fullTitle = !title ? `${SITE.name} — ${SITE.tagline}` : conSuffisso.length <= 60 ? conSuffisso : perGoogle;
+// home: titolo breve (il payoff completo resta nella descrizione)
+const fullTitle = !title ? `${SITE.name} — Guida semiseria alla musica` : conSuffisso.length <= 60 ? conSuffisso : perGoogle;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // senza immagine propria si usa l'icona del sito, così ogni condivisione ha un'anteprima
 const ogImage = new URL(image ?? '/icona-512.png', Astro.site).href;

@@ -2,7 +2,7 @@
 title: 'Sting a 75 anni: il maestro elementare vestito da vespa che scrisse la canzone più trasmessa della radio'
 seoTitle: 'Sting, 75 anni: il maestro elementare vestito da vespa'
 headline: 'Il maestro elementare vestito da vespa'
-description: 'Il 2 ottobre 1951 nasceva a Wallsend Gordon Sumner, per tutti Sting. Un maglione a righe da vespa, uno spot di chewing gum mai andato in onda e «Every Breath You Take» scritta alla scrivania di Ian Fleming.'
+description: 'Il 2 ottobre 1951 nasceva a Wallsend Gordon Sumner, per tutti Sting: «Every Breath You Take» nacque alla scrivania di Ian Fleming.'
 date: '2026-10-05'
 categories:
 - storie

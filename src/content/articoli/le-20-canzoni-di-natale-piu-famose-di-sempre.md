@@ -1,6 +1,6 @@
 ---
 title: Le 20 canzoni di Natale più famose di sempre
-description: 'Venti canzoni di Natale, da «Stille Nacht» (1818) a «A Natale puoi» (2005): autori, date e curiosità ricontrollati sulle fonti. Edizione rivista il 21 dicembre 2026.'
+description: 'Venti canzoni di Natale, da «Stille Nacht» (1818) a «A Natale puoi» (2005): autori, date e curiosità ricontrollati sulle fonti.'
 date: '2022-12-25'
 updated: '2026-12-21'
 categories:

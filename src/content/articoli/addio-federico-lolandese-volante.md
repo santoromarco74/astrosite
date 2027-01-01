@@ -2,7 +2,7 @@
 title: 'Addio a Federico l’Olandese Volante, la voce che ha fatto volare la radio italiana'
 seoTitle: 'Addio a Federico l’Olandese Volante, voce della radio'
 headline: 'L’Olandese Volante ha chiuso il microfono'
-description: 'Nato a Deventer nel 1950, cresciuto sul lago di Garda, in onda dal 1969: Radio Monte Carlo, Radio 105, RTL 102.5 e Radio Norba. Il ricordo di Federico l’Olandese Volante, scomparso a 76 anni.'
+description: 'Da Deventer al lago di Garda, in onda dal 1969 tra Radio Monte Carlo, 105, RTL 102.5 e Norba: il ricordo di Federico l’Olandese Volante.'
 date: '2026-10-09'
 categories:
 - attualita

@@ -1,6 +1,6 @@
 ---
 title: Oasis – (What’s the Story) Morning Glory?
-description: Tutti noi conosciamo le peripezie dei “famosi” fratelli Liam e Noel Gallagher, anche loro originari di Manchester, quella Manchester (o “Madchester” come veniva detta all’epoca)…
+description: 'Dalla Manchester degli anni ’90 ai Rockfield Studios nel 1995: come i fratelli Gallagher registrarono «(What’s the Story) Morning Glory?».'
 date: '2021-03-02'
 updated: '2022-10-10'
 categories:

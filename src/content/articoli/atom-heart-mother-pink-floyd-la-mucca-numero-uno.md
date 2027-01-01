@@ -2,7 +2,7 @@
 title: 'Atom Heart Mother: la mucca, l’orchestra e il primo numero uno dei Pink Floyd'
 seoTitle: 'Pink Floyd, Atom Heart Mother: la mucca al numero 1'
 headline: 'La mucca che arrivò al numero 1'
-description: 'Il 2 ottobre 1970 usciva «Atom Heart Mother»: una suite di 23 minuti con fiati e coro, un titolo preso da un giornale e una mucca in copertina. Il primo numero uno inglese dei Pink Floyd, che i Pink Floyd non hanno mai amato.'
+description: 'Il 2 ottobre 1970 usciva «Atom Heart Mother»: una suite di 23 minuti e una mucca in copertina. Primo numero uno inglese dei Pink Floyd, che non l’amarono.'
 date: '2026-10-02'
 categories:
 - album

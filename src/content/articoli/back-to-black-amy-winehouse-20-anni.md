@@ -2,7 +2,7 @@
 title: '«Back to Black» compie vent’anni: il disco che Amy Winehouse scrisse col cuore a pezzi (e che non abbiamo più smesso di ascoltare)'
 seoTitle: 'Back to Black, 20 anni: Amy Winehouse col cuore a pezzi'
 headline: 'Vent’anni in nero'
-description: 'Il 27 ottobre 2006 usciva «Back to Black», il secondo album di Amy Winehouse: undici canzoni in 35 minuti, scritte dopo una rottura e suonate con i Dap-Kings. Cinque Grammy vinti in collegamento da Londra, oltre 20 milioni di copie e una ristampa per i vent’anni.'
+description: 'Il 27 ottobre 2006 usciva «Back to Black» di Amy Winehouse: undici canzoni in 35 minuti con i Dap-Kings, cinque Grammy e oltre 20 milioni di copie.'
 date: '2026-10-27'
 categories:
 - album
