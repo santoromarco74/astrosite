@@ -149,7 +149,7 @@ Ancora oggi, classifica italiana FIMI dei vinili più venduti, al terzo posto in
 
 Il successo di *The Dark Side of the Moon* portò improvvisa ricchezza a tutti i membri del gruppo; Rick Wright e Roger Waters si comprarono grandi case di campagna e Nick Mason divenne un collezionista di auto di lusso, mentre una parte del ricavato fu investito nella produzione del film [*Monty Python e il Sacro Graal*](https://it.wikipedia.org/wiki/Monty_Python_e_il_Sacro_Graal)*,* di cui loro erano grandi fan*.*
 
-Alan Parsons ottenne una candidatura ai [Grammy Awards](https://it.wikipedia.org/wiki/Grammy_Awards_1974) del 1974 nella categoria [miglior sonoro per un album non-classico](https://it.wikipedia.org/w/index.php?title=Grammy_Award_al_miglior_sonoro_per_un_album_non-classico&action=edit&redlink=1) che lo portò a staccarsi dal gruppo ed iniziare la sua carriera come produttore e musicista.
+Alan Parsons ottenne una candidatura ai [Grammy Awards](https://it.wikipedia.org/wiki/Grammy_Awards_1974) del 1974 nella categoria [miglior sonoro per un album non-classico](https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Engineered_Album,_Non-Classical) che lo portò a staccarsi dal gruppo ed iniziare la sua carriera come produttore e musicista.
 
 La sua pubblicazione è spesso considerata un punto di svolta nella storia della musica rock, e spesso ai Pink Floyd vengono accostati i [Radiohead](https://it.wikipedia.org/wiki/Radiohead), in particolare il loro album [*“OK Computer”*](https://it.wikipedia.org/wiki/OK_Computer) del 1997, che è stato definito il *Dark Side of the Moon* degli anni novanta per il loro tema comune: la perdita della capacità creativa dell’individuo per avere uno scopo nel mondo moderno.
 
