@@ -24,3 +24,17 @@ agenti, attività programmate, foto, social, newsletter, manutenzione). Per la s
 - Agenti: `.claude/agents/` — calendario, ricercatore, fotografo, redattore, grafico, revisore
 
 Nessun agente inventa fatti: ciò che non è verificato va dichiarato come tale.
+
+## Agent skills
+
+### Issue tracker
+
+Issue e specifiche stanno nelle GitHub Issues del repository (pubblico), via `gh api`. Vedi `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+I cinque ruoli canonici con i nomi predefiniti. Vedi `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Contesto singolo: `CONTEXT.md` e `docs/adr/` nella radice. Vedi `docs/agents/domain.md`.
