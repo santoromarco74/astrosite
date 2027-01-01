@@ -5,10 +5,13 @@ import '@fontsource/big-shoulders-display/900';
 import '@fontsource/courier-prime/400';
 import '@fontsource/courier-prime/400-italic';
 import '@fontsource/courier-prime/700';
-import '@fontsource-variable/literata/opsz';
-import '@fontsource-variable/literata/opsz-italic';
+// solo l'asse del peso: pesa la metà della versione con l'asse ottico e ha le stesse larghezze
+import '@fontsource-variable/literata/wght';
+import '@fontsource-variable/literata/wght-italic';
 import '@fontsource-variable/archivo/wdth';
 import '../styles/global.css';
+// il font dei titoli si scarica subito, senza aspettare il CSS: è quello che farebbe spostare la pagina
+import fontTitoli from '@fontsource/big-shoulders-display/files/big-shoulders-display-latin-900-normal.woff2?url';
 import { SITE, SEZIONI, nomeCategoria, getArticoli } from '../lib/site';
 
 // sezione: la voce di menu da evidenziare anche fuori dalla sua pagina (es. la sezione di un articolo)
@@ -36,6 +39,7 @@ const corrente = (href: string) => (path === href ? 'page' : sezione && href ===
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preload" href={fontTitoli} as="font" type="font/woff2" crossorigin />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   {noindex && <meta name="robots" content="noindex, follow" />}

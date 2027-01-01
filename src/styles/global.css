@@ -1,4 +1,13 @@
 /* La musica del Santo — tema "Biglietti" chiaro (ottobre 2026) */
+
+/* Caratteri provvisori: font già presenti sul dispositivo, ridimensionati alla larghezza di quelli del sito.
+   Finché i font non arrivano il testo occupa lo stesso spazio, così la pagina non si sposta (CLS).
+   Le percentuali vengono dalle larghezze medie misurate su titoli e testi del blog: se si cambia font vanno ricalcolate. */
+@font-face { font-family: 'Titolo provvisorio'; font-weight: 800 900; src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'); size-adjust: 70%; }
+@font-face { font-family: 'Titolo provvisorio Android'; font-weight: 800 900; src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); size-adjust: 76%; }
+@font-face { font-family: 'Lettura provvisorio'; src: local('Georgia'); size-adjust: 107.5%; }
+@font-face { font-family: 'Lettura provvisorio Android'; src: local('Noto Serif'), local('NotoSerif'); size-adjust: 99.5%; }
+
 :root {
   /* Fondo carta chiara, inchiostro quasi nero, biglietti pastello */
   --nero: #1C1A1F;                 /* inchiostro: testo e filetti */
@@ -15,9 +24,9 @@
   --max: 1200px;
   --testo: 720px;
   --gutter: clamp(16px, 4vw, 56px);
-  --f-titolo: 'Big Shoulders Display', Impact, 'Arial Narrow', sans-serif;
+  --f-titolo: 'Big Shoulders Display', 'Titolo provvisorio', 'Titolo provvisorio Android', Impact, 'Arial Narrow', sans-serif;
   --f-testo: 'Courier Prime', 'Courier New', ui-monospace, monospace;   /* etichette, date, menu */
-  --f-lettura: 'Literata Variable', 'Literata', Georgia, 'Times New Roman', serif;            /* testo degli articoli */
+  --f-lettura: 'Literata Variable', 'Lettura provvisorio', 'Lettura provvisorio Android', Georgia, 'Times New Roman', serif;            /* testo degli articoli */
   --f-sottotitolo: 'Archivo Variable', 'Archivo', 'Arial Narrow', Arial, sans-serif;        /* titoletti dentro gli articoli */
   color-scheme: light;
 }

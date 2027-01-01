@@ -22,7 +22,7 @@ const numero = String(articoli.length).padStart(4, '0');
   <section class="primo-piano" aria-label="In primo piano">
     <p class="occhiello">Stasera in cartellone</p>
     <a class="biglietto" href={url(primo)}>
-      {primo.data.cover ? <Foto src={primo.data.cover} alt={primo.data.coverAlt ?? ''} eager verticale={primo.data.coverVerticale} fuoco={primo.data.coverFuoco} sizes="(max-width: 860px) 100vw, 840px" max={1000} /> : <div class="retino" />}
+      {primo.data.cover ? <Foto src={primo.data.cover} alt={primo.data.coverAlt ?? ''} eager verticale={primo.data.coverVerticale} fuoco={primo.data.coverFuoco} sizes="(max-width: 860px) calc(100vw - 32px), 840px" max={1000} /> : <div class="retino" />}
       <div class="biglietto-corpo">
         <p class="biglietto-testa"><span>{SITE.name} presenta</span><span>N. {numero}</span></p>
         <div>

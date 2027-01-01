@@ -93,7 +93,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
           <span class="buco giu" aria-hidden="true"></span>
         </div>
       </header>
-      {d.cover && <div class="articolo-copertina" style={`--sfondo: url("${cdn(d.cover, 400)}")`}><Foto src={d.cover} alt={d.coverAlt ?? ''} credit={d.coverCredit} eager zoom max={1800} sizes="(max-width: 1200px) 100vw, 1100px" /></div>}
+      {d.cover && <div class="articolo-copertina" style={`--sfondo: url("${cdn(d.cover, 400)}")`}><Foto src={d.cover} alt={d.coverAlt ?? ''} credit={d.coverCredit} eager zoom max={1800} sizes="(max-width: 1200px) calc(100vw - 32px), 1100px" /></div>}
       <div class="articolo-griglia">
         <div class="corpo" data-pagefind-body>
           {d.description && <p>{d.description}</p>}
