@@ -19,7 +19,8 @@ const keystaticSoloDev = {
 export default defineConfig({
   site: 'https://lamusicadelsanto.it',
   trailingSlash: 'ignore', // 'always' blocca le rotte di Keystatic; gli URL restano /slug/
-  build: { format: 'directory' },
+  // CSS dentro la pagina (circa 7 KB compressi): una richiesta in meno prima che compaia qualcosa
+  build: { format: 'directory', inlineStylesheets: 'always' },
   // nella sitemap solo articoli, sezioni e pagine: fuori tag, ricerca e 404 (vedi noindex in Base.astro)
   integrations: [variantiImmagini(), react(), sitemap({ filter: (page) => !/\/(tag|cerca|404)\//.test(page) }), keystaticSoloDev],
   markdown: { rehypePlugins: [rehypeSanto] },
