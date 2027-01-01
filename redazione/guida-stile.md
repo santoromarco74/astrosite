@@ -151,6 +151,8 @@ categories:
 tags:                         # slug minuscoli con trattini: artista, band, dischi, persone
 - nome-artista
 cover: /images/articoli/<slug>/<file>.jpg
+coverFuoco: '50% 30%'   # sempre: il «fuoco» indicato dal Fotografo
+# coverVerticale: /images/articoli/<slug>/<file>-verticale.jpg   # solo se serve (WORKFLOW, §7)
 coverAlt: 'Descrizione visiva della foto, per chi non la vede.'
 coverCredit: '<Soggetto> nel <anno>. Foto di <Autore> via Wikimedia Commons (<licenza>)'
 ascolto:

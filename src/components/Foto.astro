@@ -1,10 +1,15 @@
 ---
 import { cdn, srcset, dimensioni } from '../lib/img.mjs';
-interface Props { src: string; alt?: string; credit?: string; eager?: boolean; sizes?: string; max?: number; zoom?: boolean; }
-const { src, alt = '', credit, eager = false, sizes = '(max-width: 760px) 100vw, 60vw', max = 1400, zoom = false } = Astro.props;
+interface Props { src: string; alt?: string; credit?: string; eager?: boolean; sizes?: string; max?: number; zoom?: boolean; verticale?: string; fuoco?: string; }
+const { src, alt = '', credit, eager = false, sizes = '(max-width: 760px) 100vw, 60vw', max = 1400, zoom = false, verticale, fuoco } = Astro.props;
 const dim = dimensioni(src); // larghezza e altezza dell'originale, per riservare lo spazio
+// verticale: foto alternativa per il riquadro alto e stretto della home su desktop (stessa soglia del CSS: 860px)
+// fuoco: punto da tenere in vista nel ritaglio, es. '50% 30%'
 ---
 {zoom
   ? <a class="zoom retino" href={cdn(src, 1800)} data-didascalia={credit} aria-label="Ingrandisci la foto"><img src={cdn(src, Math.min(max, 1000))} srcset={srcset(src, max)} sizes={sizes} alt={alt} width={dim?.width} height={dim?.height} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /></a>
-  : <div class="retino"><img src={cdn(src, Math.min(max, 1000))} srcset={srcset(src, max)} sizes={sizes} alt={alt} width={dim?.width} height={dim?.height} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /></div>}
+  : <div class="retino"><picture>
+      {verticale && <source media="(min-width: 861px)" srcset={srcset(verticale, 1000) ?? verticale} sizes="420px" />}
+      <img src={cdn(src, Math.min(max, 1000))} srcset={srcset(src, max)} sizes={sizes} alt={alt} width={dim?.width} height={dim?.height} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" style={fuoco ? `object-position: ${fuoco}` : undefined} />
+    </picture></div>}
 {credit && <p class="didascalia">{credit}</p>}

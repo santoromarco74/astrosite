@@ -41,7 +41,7 @@ a:hover { color: var(--mattone); }
 .logo:hover { color: var(--nero); }
 .logo-nome { font-family: var(--f-titolo); font-weight: 900; font-size: clamp(30px, 4.2vw, 54px); line-height: .9; letter-spacing: .01em; text-transform: uppercase; }
 .logo-motto { font-size: 14px; color: var(--grigio-testo); }
-.menu { flex: 0 0 auto; }
+.menu { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; }
 .menu ul { display: flex; flex-wrap: nowrap; justify-content: flex-end; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .menu a { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 11px; border: 1.5px solid var(--nero); font-size: 14px; font-weight: 700; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .menu a:hover { background: var(--nero); color: var(--carta); }
@@ -54,9 +54,11 @@ a:hover { color: var(--mattone); }
   .logo { align-items: center; text-align: center; }
   .logo-nome { font-size: clamp(30px, 9vw, 44px); }
   .logo-motto { font-size: 12px; }
-  /* Sezioni in una fila che scorre col dito */
-  .menu { flex: none; margin: 0 calc(-1 * var(--gutter)); }
-  .menu ul { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 2px var(--gutter) 4px; scrollbar-width: none; }
+  /* Sezioni in una fila che scorre col dito (sfumata a destra); la lente resta fuori dalla fila, sempre visibile */
+  .menu { flex: none; gap: 0; margin: 0 calc(-1 * var(--gutter)); }
+  .menu .cerca-icona { flex: none; min-width: 44px; justify-content: center; margin-right: calc(var(--gutter) - 8px); }
+  .menu ul { flex-wrap: nowrap; justify-content: flex-start; flex: 0 1 auto; min-width: 0; overflow-x: auto; padding: 2px 28px 4px var(--gutter); scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
   .menu ul::-webkit-scrollbar { display: none; }
   .menu a { min-height: 44px; font-size: 13px; padding: 10px 11px; }
 }
@@ -69,12 +71,14 @@ a.etichetta:hover { background: var(--mattone); color: var(--bianco); }
 .leggi { font-weight: 700; font-size: 15px; color: var(--mattone); }
 .meta { font-size: 14px; color: var(--grigio-testo); }
 .retino { position: relative; overflow: hidden; background: var(--tratteggio); }
+.retino picture { display: contents; }
 .retino img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 a:hover .retino img { transform: scale(1.03); }
 @media (prefers-reduced-motion: reduce) { .retino img { transition: none; } a:hover .retino img { transform: none; } }
 .didascalia { font-size: 13px; color: var(--grigio-testo); margin-top: 8px; }
 .sezione-titolo { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 52px 0 20px; font-family: var(--f-titolo); font-weight: 800; font-size: clamp(30px, 3.4vw, 40px); line-height: 1; text-transform: uppercase; }
-.sezione-titolo a { flex: 0 0 auto; font-family: var(--f-testo); font-size: 15px; font-weight: 700; text-transform: none; color: var(--mattone); }
+.sezione-titolo h2 { margin: 0; font: inherit; }
+.sezione-titolo a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 24px; font-family: var(--f-testo); font-size: 15px; font-weight: 700; text-transform: none; color: var(--mattone); }
 .occhiello { margin: 0 0 14px; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--grigio-testo); }
 .occhiello a { color: inherit; }
 
@@ -104,6 +108,11 @@ a:hover .retino img { transform: scale(1.03); }
 .primo-piano .buco.su { left: 402px; top: -18px; }
 .primo-piano .buco.giu { left: 402px; bottom: -18px; }
 .primo-piano .didascalia { margin-top: 8px; }
+.primo-piano .biglietto-testa span:last-child { flex: none; }
+/* su desktop l'altezza la decide il testo: la foto riempie il riquadro */
+@media (min-width: 861px) { .primo-piano .retino img { position: absolute; inset: 0; } }
+/* larghezze intermedie: i quattro dati su due righe, altrimenti data e durata si toccano */
+@media (min-width: 861px) and (max-width: 1100px) { .primo-piano .biglietto-dati { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 @media (max-width: 860px) {
   .primo-piano { margin-top: 18px; }
@@ -113,8 +122,8 @@ a:hover .retino img { transform: scale(1.03); }
   .primo-piano .buco.su, .primo-piano .buco.giu { left: auto; bottom: auto; width: 32px; height: 32px; top: calc((100vw - 2 * var(--gutter)) * 2 / 3 - 16px); }
   .primo-piano .buco.su { left: -16px; }
   .primo-piano .buco.giu { right: -16px; }
-  .primo-piano .biglietto-testa { font-size: 11px; letter-spacing: .1em; }
-  .primo-piano .biglietto-dati { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 11px; }
+  .primo-piano .biglietto-testa { font-size: 12px; letter-spacing: .04em; }
+  .primo-piano .biglietto-dati { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 12px; }
   .primo-piano .biglietto-dati dd { font-size: 14px; }
   .primo-piano .biglietto-dati .ingresso { display: none; }
 }
@@ -225,9 +234,9 @@ a:hover .retino img { transform: scale(1.03); }
   .articolo-testa { padding-top: 14px; }
   .articolo-testa .biglietto { grid-template-columns: 1fr; }
   .articolo-testa .biglietto-corpo { padding: 20px 20px 18px; gap: 14px; }
-  .articolo-testa .biglietto-testa { font-size: 11px; letter-spacing: .1em; }
+  .articolo-testa .biglietto-testa { font-size: 12px; letter-spacing: .04em; }
   .articolo-testa .sommario { font-size: 16px; }
-  .articolo-testa .biglietto-dati { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 11px; }
+  .articolo-testa .biglietto-dati { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 12px; }
   .articolo-testa .biglietto-dati dd { font-size: 14px; }
   .tagliando { flex-direction: row; padding: 14px 20px; border-left: 0; border-top: 3px dashed var(--nero); }
   .tagliando span { display: none; }
