@@ -72,7 +72,7 @@ I tre si trovano così sperduti e confusi nella polvere lasciata dal decollo. �
 - [**Columbia**](https://it.wikipedia.org/wiki/Columbia_(personaggio)): è una [groupie](https://it.wikipedia.org/wiki/Groupie) di Frank-N-Furter che alla fine si rivela essere innamorata di lui. Nel film è interpretata da [Nell Campbell](https://it.wikipedia.org/wiki/Nell_Campbell).
 - [**Dr. Everett Scott**](https://it.wikipedia.org/wiki/Dr._Everett_Scott): scienziato di nascoste origini tedesche (nel film Frank-n-Furter lo chiama Everett *von* Scott) e probabili simpatie [naziste](https://it.wikipedia.org/wiki/Nazismo), invalido, bloccato su una sedia a rotelle, che arriva a sventare i piani di Frank-N-Furter. Nel film il personaggio è interpretato da [Jonathan Adams](https://it.wikipedia.org/wiki/Jonathan_Adams_(attore_britannico)).
 - [**Eddie**](https://it.wikipedia.org/wiki/Eddie_(The_Rocky_Horror_Show)): è un motociclista tossicodipendente appassionato di [rock’n’roll](https://it.wikipedia.org/wiki/Rock_and_roll), ex amante di Columbia, a cui Frank-N-Furter, dopo averlo congelato, preleva parte del cervello per costruire la sua creatura. Nel film la parte è interpretata dal cantante rock [Meat Loaf](https://it.wikipedia.org/wiki/Meat_Loaf).
-- [**Rocky**](https://it.wikipedia.org/wiki/Rocky_(The_Rocky_Horror_Show)): è la creatura costruita in laboratorio da Frank-N-Furter utilizzando mezzo cervello di Eddie. Nel film il personaggio è interpretato dall’attore [Peter Hinwood](https://it.wikipedia.org/wiki/Peter_Hinwood) e doppiato dal cantante [Trevor White](https://it.wikipedia.org/w/index.php?title=Trevor_White_(cantante)&action=edit&redlink=1) (Rocky in effetti non parla mai: canta solamente).
+- [**Rocky**](https://it.wikipedia.org/wiki/Rocky_(The_Rocky_Horror_Show)): è la creatura costruita in laboratorio da Frank-N-Furter utilizzando mezzo cervello di Eddie. Nel film il personaggio è interpretato dall’attore [Peter Hinwood](https://it.wikipedia.org/wiki/Peter_Hinwood) e doppiato dal cantante Trevor White (Rocky in effetti non parla mai: canta solamente).
 - [**The Criminologist**](https://it.wikipedia.org/wiki/The_Criminologist): il criminologo ha il ruolo di narratore e guida per tutto il film, apparendo spesso durante la pellicola. È interpretato da [Charles Gray](https://it.wikipedia.org/wiki/Charles_Gray).
 
 ## Le musiche
@@ -98,8 +98,8 @@ Qui sotto la lista completa dei pezzi con gli interpreti:
 - Richard O’Brien – Science Fiction/Double Feature – 4:30
 - Barry Bostwick, Susan Sarandon – Dammit Janet – 2:51
 - Barry Bostwick – Over at the Frankenstein Place – 2:37
-- Richard O’Brien – [Time Warp](app://it.wikipedia.org/wiki/Time_Warp) – 3:15
-- Tim Curry – [Sweet Transvestite](app://it.wikipedia.org/wiki/Sweet_Transvestite) – 3:21
+- Richard O’Brien – [Time Warp](https://it.wikipedia.org/wiki/Time_Warp) – 3:15
+- Tim Curry – [Sweet Transvestite](https://it.wikipedia.org/wiki/Sweet_Transvestite) – 3:21
 - Tim Curry – I Can Make You a Man – 2:07
 - Meat Loaf – Hot Patootie – Bless My Soul – 3:00
 - Tim Curry – I Can Make You a Man (Reprise) – 1:44
