@@ -1,5 +1,6 @@
 ---
 title: 'Ivan Graziani, 30 anni dopo: il chitarrista che scriveva canzoni con la mano di un fumettista'
+seoTitle: 'Ivan Graziani, 30 anni dopo: la matita e la chitarra'
 headline: 'Ivan Graziani, la matita e la chitarra'
 description: 'Il 1° gennaio 1997 moriva Ivan Graziani. Disegnava fumetti, suonava per Battisti, diceva di no ai discografici: storia di una mano sola, che faceva ridere e commuovere.'
 date: '2027-01-01'
@@ -15,10 +16,10 @@ tags:
 - pfm
 - premio-tenco
 - filippo-graziani
-cover: /images/articoli/ivan-graziani-30-anni/aielli-scalinata-ivan-graziani.jpg
-coverFuoco: '50% 60%'
-coverAlt: 'Scalinata all’aperto dipinta con fasce colorate e, al centro, un motivo a tasti bianchi e neri; su un gradino la scritta “Dedicato a Ivan Graziani”.'
-coverCredit: 'La scalinata dedicata a Ivan Graziani ad Aielli. Foto di Marica Massaro via Wikimedia Commons (CC BY-SA 4.0)'
+cover: /images/articoli/ivan-graziani-30-anni/ivan-graziani-dal-vivo-gilet.jpg
+coverFuoco: '28% 30%'
+coverAlt: 'Ivan Graziani in bianco e nero sul palco, con occhiali scuri e gilet di pelle, mentre suona la chitarra accanto a un microfono.'
+coverCredit: 'Ivan Graziani dal vivo. Foto dal sito ufficiale ivangraziani.it, autore non indicato'
 ascolto:
   titolo: 'Pigro (1978)'
   nota: 'Otto brani in cui il chitarrista e il narratore sono la stessa persona.'
@@ -45,8 +46,6 @@ Disse di no anche ai colleghi. La **Premiata Forneria Marconi** lo voleva nel gr
 ## Dal centralino a Battisti
 
 La chitarra, prima che per sé, l’aveva suonata per gli altri. Alla **Numero Uno**, l’etichetta di Mogol e Battisti, era entrato per rispondere al telefono. Lo racconta la [biografia sul sito ufficiale](https://ivangraziani.it/biografia/): prima centralinista, poi turnista in studio, finché **Lucio Battisti** non si accorge di lui per caso. Nel **1976** la sua chitarra è in *La batteria, il contrabbasso, eccetera*, anche in «Ancora tu». Insomma, è probabile che Graziani lo abbiate ascoltato parecchie volte senza saperlo.
-
-![Ivan Graziani in bianco e nero sul palco, con occhiali scuri e gilet di pelle, mentre suona la chitarra accanto a un microfono.](/images/articoli/ivan-graziani-30-anni/ivan-graziani-dal-vivo-gilet.jpg "Ivan Graziani dal vivo. Foto dal sito ufficiale ivangraziani.it, autore non indicato")
 
 Da Battisti si porta via la squadra: **Hugh Bullen**, **Walter Calloni**, **Claudio Maioli** e **Claudio Pascoli** suonano anche nei dischi suoi. Il primo, *Ballata per quattro stagioni* (**1976**), lo notano in pochi. Il secondo è *I lupi* (**1977**), con **Antonello Venditti** che dà una mano agli arrangiamenti, e dentro c’è «Lugano addio». Da lì in poi lo conoscono tutti.
 
@@ -79,6 +78,10 @@ Anche per reggere la chitarra aveva fatto a modo suo: un gilet di pelle con un g
 Malato di tumore, volle suonare finché ne ebbe la forza. Nel cimitero di Novafeltria riposa insieme a una sua chitarra e, secondo più fonti, a quel gilet. Su quale chitarra sia le versioni divergono: per *Rockit* la Gibson preferita, per Anna la più leggera, quella degli ultimi tempi.
 
 Le canzoni, intanto, sono rimaste in famiglia. Il figlio **Filippo** le ha riportate a Teramo in un live con vari ospiti, tra cui Lucio Corsi ed Eugenio Finardi: *80 Buon compleanno Ivan*, uscito il **12 dicembre 2025**, ha vinto la **Targa Tenco 2026** come miglior album a progetto. Nell’ottobre **2026** Filippo ha poi presentato il suo *Verso casa*, dove c’è [«Le tre chiavi»](https://www.ilfoglio.it/musica/2026/10/23/news/filippo-graziani-fiero-di-essere-figlio-di-ivan-sul-nepotismo-ci-rido-su--411439), un inedito del padre ritrovato su una cassetta di provini.
+
+![Scalinata all’aperto dipinta con fasce colorate e, al centro, un motivo a tasti bianchi e neri.](/images/articoli/ivan-graziani-30-anni/aielli-scalinata-ivan-graziani.jpg "La scalinata dedicata a Ivan Graziani ad Aielli. Foto di Marica Massaro via Wikimedia Commons (CC BY-SA 4.0)")
+![La stessa scalinata dipinta fotografata da più lontano, tra il prato e gli alberi.](/images/articoli/ivan-graziani-30-anni/aielli-scalinata-veduta.jpg "La scalinata di Aielli vista da un’altra angolazione. Foto di Marica Massaro via Wikimedia Commons (CC BY-SA 4.0)")
+![Un parco cittadino innevato, con palme, pini, panchine e un cane sul prato.](/images/articoli/ivan-graziani-30-anni/teramo-parco-ivan-graziani-neve-2007.jpg "Il Parco Ivan Graziani a Teramo sotto la neve, il 15 dicembre 2007. Foto di Franco aq via Wikimedia Commons (CC BY-SA 3.0)")
 
 ## Tre dischi per cominciare
 
