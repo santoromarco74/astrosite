@@ -128,9 +128,9 @@ Infatti, con Kilmer che cantava non in sincrono ma in diretta e loro tre che suo
 - [Michael Wincott](https://it.wikipedia.org/wiki/Michael_Wincott) nel ruolo di [Paul A. Rothchild](https://it.wikipedia.org/wiki/Paul_A._Rothchild)
 - [Michael Madsen](https://it.wikipedia.org/wiki/Michael_Madsen) nel ruolo di [Tom Baker](https://it.wikipedia.org/wiki/Tom_Baker_(attore_statunitense))
 - [Crispin Glover](https://it.wikipedia.org/wiki/Crispin_Glover) nel ruolo di [Andy Warhol](https://it.wikipedia.org/wiki/Andy_Warhol)
-- [Christina Fulton](https://it.wikipedia.org/w/index.php?title=Christina_Fulton&action=edit&redlink=1) nel ruolo di [Nico](https://it.wikipedia.org/wiki/Nico_(cantante))
-- [Josh Evans](https://it.wikipedia.org/wiki/Josh_Evans_(produttore)) nel ruolo di [Bill Siddons](https://it.wikipedia.org/w/index.php?title=Bill_Siddons&action=edit&redlink=1)
-- [Dennis Burkley](https://it.wikipedia.org/w/index.php?title=Dennis_Burkley&action=edit&redlink=1) nel ruolo di Dog
+- [Christina Fulton](https://en.wikipedia.org/wiki/Christina_Fulton) nel ruolo di [Nico](https://it.wikipedia.org/wiki/Nico_(cantante))
+- [Josh Evans](https://it.wikipedia.org/wiki/Josh_Evans_(produttore)) nel ruolo di [Bill Siddons](https://en.wikipedia.org/wiki/Bill_Siddons)
+- [Dennis Burkley](https://it.wikipedia.org/wiki/Dennis_Burkley) nel ruolo di Dog
 - [Billy Idol](https://it.wikipedia.org/wiki/Billy_Idol) nel ruolo di Cat
 - [John Densmore](https://it.wikipedia.org/wiki/John_Densmore) nel ruolo di John, tecnico del suono
 - [Floyd ‘Red Crow’ Westerman](https://it.wikipedia.org/wiki/Floyd_%27Red_Crow%27_Westerman) nel ruolo di sciamano
