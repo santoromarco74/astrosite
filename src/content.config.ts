@@ -15,6 +15,10 @@ const articoli = defineCollection({
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     cover: z.string().optional(),
+    // punto della copertina da tenere in vista quando viene ritagliata (il «fuoco» del Fotografo), es. '50% 30%'
+    coverFuoco: z.string().regex(/^(\d{1,3}% \d{1,3}%)?$/, 'Formato: "50% 30%"').optional(),
+    // versione verticale della copertina: la home la usa su desktop, dove il riquadro è alto e stretto
+    coverVerticale: z.string().optional(),
     coverAlt: z.string().optional(),
     coverCredit: z.string().optional(),
     // «Da ascoltare»: un disco, oppure un elenco di dischi (un riquadro per ciascuno)

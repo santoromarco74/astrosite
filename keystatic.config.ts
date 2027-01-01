@@ -33,6 +33,8 @@ export default config({
         }),
         tags: fields.array(fields.text({ label: 'Tag' }), { label: 'Tag', itemLabel: (p) => p.value }),
         cover: fields.image({ label: 'Immagine di copertina', directory: 'public/images/articoli', publicPath: '/images/articoli/' }),
+        coverFuoco: fields.text({ label: 'Punto focale della copertina', description: 'Orizzontale e verticale, es. 50% 30%. Serve quando la foto viene ritagliata in home.' }),
+        coverVerticale: fields.image({ label: 'Copertina verticale (facoltativa, per la home su desktop)', directory: 'public/images/articoli', publicPath: '/images/articoli/' }),
         coverAlt: fields.text({ label: 'Testo alternativo copertina' }),
         coverCredit: fields.text({ label: 'Credito foto (autore, fonte, licenza)' }),
         ascolto: fields.object({

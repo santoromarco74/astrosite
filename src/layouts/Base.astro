@@ -63,10 +63,10 @@ const corrente = (href: string) => (path === href ? 'page' : sezione && href ===
       <nav class="menu" aria-label="Sezioni">
         <ul>
           {voci.map((v) => <li><a href={v.href} aria-current={corrente(v.href)}>{v.label}</a></li>)}
-          <li><a class="cerca-icona" href="/cerca/" aria-label="Cerca nel sito" aria-current={corrente('/cerca/')}>
-            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </a></li>
         </ul>
+        <a class="cerca-icona" href="/cerca/" aria-label="Cerca nel sito" aria-current={corrente('/cerca/')}>
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </a>
       </nav>
     </div>
   </header>

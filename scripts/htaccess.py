@@ -86,6 +86,7 @@ righe += [
     'ExpiresByType image/webp "access plus 1 month"',
     'ExpiresByType image/svg+xml "access plus 1 month"',
     'ExpiresByType text/css "access plus 1 year"',
+    'ExpiresByType font/woff2 "access plus 1 year"',
     'ExpiresByType application/javascript "access plus 1 year"',
     "</IfModule>",
     "",

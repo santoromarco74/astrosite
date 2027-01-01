@@ -16,6 +16,8 @@ tags:
 - broken-english
 - the-wall
 cover: /images/articoli/marianne-faithfull-patti-smith-80-anni/faithfull-smith-copertina.jpg
+coverFuoco: '50% 35%'
+coverVerticale: /images/articoli/marianne-faithfull-patti-smith-80-anni/faithfull-smith-verticale.jpg
 coverAlt: 'Dittico in bianco e nero: a sinistra Patti Smith canta a occhi chiusi, a destra Marianne Faithfull di profilo davanti a un microfono.'
 coverCredit: 'Patti Smith a San Francisco nel 1978 e Marianne Faithfull nel 1966. Foto di p0ps Harlow via Flickr (CC BY 2.0) e di A. Vente via Wikimedia Commons (CC BY-SA 3.0 NL). Ritagli e accostamento di La musica del Santo (CC BY-SA 3.0 NL)'
 ascolto:

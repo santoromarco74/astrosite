@@ -14,7 +14,8 @@ lettera (ordine delle fonti, licenze ammesse, copertine dei dischi, illustrazion
 - La **copertina** e una **galleria di 3 oppure 6 foto** (o nessuna galleria se le foto valide
   sono meno di 3), salvate in `public/images/articoli/<slug>/` con nomi descrittivi.
 - Per ogni immagine: file, didascalia con credito completo, alt text, pagina della fonte e
-  licenza letta su quella pagina; per la copertina anche il punto focale («fuoco», es. "50% 30%").
+  licenza letta su quella pagina; per la copertina anche il punto focale («fuoco», es. "50% 30%")
+  e, se serve, la versione verticale per la home (§7, «Copertina in home»).
 - Se copertina o galleria restano deboli: l'**elenco Depositphotos** (soggetto, periodo,
   2-3 parole chiave in inglese, dove va, quale foto sostituirebbe).
 
