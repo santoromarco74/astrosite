@@ -368,59 +368,82 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   - Collegamento interno: `king-crimson-in-the-court-of-crimson-king`.
 - **Lenny Kaye** (1946, 80 anni nel 2026), **Karla Bonoff** (1951), **Guthrie Govan** (1971), nati il 27 dicembre; **Hoagy Carmichael**, morto il 27 dicembre **1981** — segnalate (settimana del 21/12/2026). Verifica: ⓦ.
 
+### 28 dicembre
+
+- **Freddie King**, morto il 28 dicembre **1976** (50 anni nel 2026); **Edgar Winter**, nato il 28 dicembre **1946** (80 anni nel 2026); **Max Steiner**, morto il 28 dicembre **1971**; **Debbie Reynolds**, morta il 28 dicembre **2016** — segnalate (settimana del 28/12/2026). Verifica: ⓦ (script `giorni.py`).
+
 ### 29 dicembre
 
 - **Marianne Faithfull**, nata il 29 dicembre **1946** a Hampstead (Londra), morta il 30 gennaio 2025 — storie
-  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita prevista il 30 dicembre 2026.
+  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita il 30 dicembre 2026.
   - Verifica: ✅ [Encyclopedia.com](https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/marianne-faithfull), [AllMusic](https://www.allmusic.com/artist/marianne-faithfull-mn0000651107); data di morte solo ⓦ.
 
 ### 30 dicembre
 
 - **Patti Smith**, nata il 30 dicembre **1946** a Chicago — storie
-  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita prevista il 30 dicembre 2026.
+  - Stato: **usata** in un pezzo unico Faithfull + Patti Smith, slug `marianne-faithfull-patti-smith-80-anni`, uscita il 30 dicembre 2026.
   - Verifica: ✅ [Born to Listen](https://borntolisten.com/2020/12/30/december-30-the-fantastic-patti-smith-was-born-in-1946/), [Prabook](https://prabook.com/web/patti.smith/1671205).
+- **Clive Bunker** (Jethro Tull), nato il 30 dicembre **1946** (80 anni nel 2026) — segnalata (settimana del 28/12/2026). Verifica: ⓦ.
 - **Pink Floyd e Soft Machine** al Blarney Club di Londra, 30 dicembre **1966** — segnalata (60 anni nel 2026). Verifica: ☑️ This Day in Music (una sola fonte).
+
+### 31 dicembre
+
+- **Causa di Paul McCartney per lo scioglimento dei Beatles**, depositata il 31 dicembre **1970** — segnalata (settimana del 28/12/2026); lo script parla di scioglimento «legale», formula da verificare. Verifica: ⓦ.
+- **Andy Summers** (Police), nato il 31 dicembre **1942** — segnalata (settimana del 28/12/2026). Verifica: ⓦ.
 
 ## Gennaio
 
 ### 1 gennaio
 
-- **Ivan Graziani**, morto il 1° gennaio **1997** nella sua casa di Novafeltria, a 51 anni — storie
-  - Stato: proposta (settimana del 28/12/2026, 30 anni nel 2027); da aggiornare se Marco la sceglie.
-  - Curiosità: sepolto con una delle sue chitarre e con il gilet di pelle con gancio per reggere lo strumento, che aveva brevettato; *Pigro* è tra i 100 migliori dischi italiani per Rolling Stone; primo cantautore a salire sul palco del Premio Tenco, nella prima edizione del 1974.
-  - Verifica: ✅ [Sky TG24](https://tg24.sky.it/spettacolo/musica/approfondimenti/ivan-graziani).
+- **Ivan Graziani**, nato il 6 ottobre **1945** a Teramo, morto il 1° gennaio **1997** a Novafeltria, a 51 anni — storie
+  - Stato: **usata**, uscita il 1° gennaio 2027 come `ivan-graziani-30-anni` (settimana del 28/12/2026, 30 anni).
+  - Curiosità: sepolto con una delle sue chitarre e con il gilet di pelle con il gancio per lo strumento (Sky TG24); chitarra in *La batteria, il contrabbasso, eccetera* di Lucio Battisti (1976); «Lugano addio» (1977) lancia l'album *I lupi*; nel 1974 in cartellone alla prima rassegna del Premio Tenco.
+  - Verifica: ✅ [Sky TG24](https://tg24.sky.it/spettacolo/musica/approfondimenti/ivan-graziani), [Biografieonline](https://biografieonline.it/biografia-ivan-graziani). Scheda completa in `redazione/schede/ivan-graziani-30-anni.md`.
+  - Collegamento interno: `rino-gaetano-il-nonsense-che-ha-senso`.
+- **Townes Van Zandt**, morto il 1° gennaio **1997** (30 anni nel 2027); **Country Joe McDonald**, nato il 1° gennaio **1942** (85 anni nel 2027) — segnalate (settimana del 28/12/2026). Verifica: ⓦ.
+
 - **«The Sound of Silence»**, Simon & Garfunkel, al n. 1 della Billboard Hot 100 il 1° gennaio **1966** — segnalata (61 anni nel 2027). Verifica: ☑️ This Day in Music.
 
 ### 2 gennaio
 
-- **Erroll Garner**, morto il 2 gennaio **1977** a 55 anni — storie
-  - Stato: proposta (settimana del 28/12/2026, 50 anni nel 2027); da aggiornare se Marco la sceglie.
-  - Curiosità: autore di «Misty», al centro anche del film *Play Misty for Me* (1971); non imparò mai a leggere la musica e suonava a orecchio; *Concert by the Sea* fu tra i dischi jazz più venduti della Columbia.
-  - Verifica: ☑️ [Encyclopedia.com](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/garner-erroll) (nel testo 2 gennaio, nella scheda 27: riaprire una seconda fonte prima di usarla).
+- **Erroll Garner**, nato il 15 giugno 1921 a Pittsburgh, morto il 2 gennaio **1977** a Los Angeles — storie
+  - Stato: proposta (settimana del 28/12/2026), 50 anni nel 2027, non scelta.
+  - Curiosità: non sapeva leggere né scrivere la musica, ma suonava un brano dopo averlo ascoltato una volta; «Misty», successo del 1959, tornò in auge nel 1971 con il film di Clint Eastwood *Brivido nella notte* (*Play Misty for Me*); l'Università di Pittsburgh conserva il suo archivio (1942-2010), compreso il nastro originale di *Concert by the Sea* (1955); morto per arresto cardiaco, in un quadro di enfisema.
+  - Verifica: ✅ [Mystic Stamp](https://info.mysticstamp.com/death-of-erroll-garner_tdih/), [University of Pittsburgh Library](https://pitt.libguides.com/asc-exhibits/ErrollGarner).
+- **Randy California** (Spirit), morto il 2 gennaio **1997** (30 anni nel 2027) — segnalata (settimana del 28/12/2026). Verifica: ⓦ.
 
 ### 3 gennaio
 
+- **Aretha Franklin**, prima donna nella Rock and Roll Hall of Fame, 3 gennaio **1987** (40 anni nel 2027); **Stephen Stills**, nato il 3 gennaio **1945**; **George Martin**, nato il 3 gennaio **1926** — segnalate (settimana del 28/12/2026). Verifica: ⓦ.
 - **John Paul Jones** (Led Zeppelin), nato il 3 gennaio **1946** a Sidcup — segnalata (81 anni nel 2027; 85 nel 2031). Sul blog: `led-zeppelin-iv-quattro-simboli-e-nessun-nome`. Verifica: ✅ IMDb, musicthisday.com.
 
 ### 4 gennaio
 
 - ***The Doors*, The Doors**, uscito il 4 gennaio **1967** — album
-  - Stato: **in arrivo** (settimana del 21/12/2026, 60 anni nel 2027).
+  - Stato: **in arrivo** (settimane del 21/12 e del 28/12/2026, 60 anni nel 2027).
   - Curiosità: contiene «Light My Fire» e «The End»; i brani furono rodati dal vivo al Whisky a Go Go e al London Fog sul Sunset Strip; circa 20 milioni di copie; nella Grammy Hall of Fame.
   - Verifica: ✅ [The Current](https://www.thecurrent.org/feature/2016/12/28/today-in-music-history-the-doors-release-their-selftitled-debut-album).
   - Sul blog: `il-re-lucertola-e-le-porte-della-percezione`, `the-doors-il-film`, `the-doors-oliver-stone-35-anni`.
 
 ### 8 gennaio
 
-- **David Bowie**, nato l'8 gennaio **1947** a Brixton (Londra), al 40 di Stansfield Road — storie. Stato: **in arrivo** (settimane del 14/12 e del 21/12/2026, 80 anni nel 2027); aggancio con *Hunky Dory*. Curiosità: il padre Haywood Stenton «John» Jones lavorava alla Barnardo's, la madre Peggy Burns faceva la cameriera; nel 1953 la famiglia si trasferì a Bromley. Verifica: ✅ [Bowie Bible](https://bowiebible.com/1947/01/08/david-bowie-born), ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
+- **David Bowie**, nato l'8 gennaio **1947** a Brixton (Londra), al 40 di Stansfield Road — storie. Stato: **in arrivo** (settimane del 14/12, del 21/12 e del 28/12/2026, 80 anni nel 2027); aggancio con *Hunky Dory*. Curiosità: il padre Haywood Stenton «John» Jones lavorava alla Barnardo's, la madre Peggy Burns faceva la cameriera; nel 1953 la famiglia si trasferì a Bromley. Verifica: ✅ [Bowie Bible](https://bowiebible.com/1947/01/08/david-bowie-born), ☑️ [calendario NetBSD](https://mirrors.mit.edu/NetBSD/NetBSD-release-9/src/usr.bin/calendar/calendars/calendar.music).
 - **Jimmy Page** (9 gennaio **1945**), **Rod Stewart** (10 gennaio **1945**), **Jim Croce** (10 gennaio **1943**), **Howlin' Wolf** (morto il 10 gennaio **1976**) — segnalate. Verifica: ☑️ calendario NetBSD.
+
+### 14 gennaio
+
+- ***Low*, David Bowie**, uscito il 14 gennaio **1977** — album. Stato: **in arrivo** (settimana del 28/12/2026), 50 anni nel 2027. Verifica: ✅ [Bowie Bible](https://bowiebible.com/1977/01/14/album-release-low).
+
+### 21 gennaio
+
+- ***Animals*, Pink Floyd**, uscito il 21 gennaio **1977** — album. Stato: **in arrivo** (settimana del 28/12/2026), 50 anni nel 2027. Verifica: ✅ [pinkfloyd.com](https://pinkfloyd.com/history/timeline_1977.php).
 
 ---
 
 ## Senza data: riserve Imperdibili
 
 - **Nick Drake, *Pink Moon*** (uscito il 25 febbraio **1972**)
-  - Stato: riserva (settimane del 30/11, del 7/12, del 14/12 e del 21/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
+  - Stato: riserva (settimane del 30/11, del 7/12, del 14/12, del 21/12 e del 28/12/2026), non usata. Sul blog non c'è nulla su Nick Drake.
   - Curiosità: registrato di notte in due sessioni nell'ottobre 1971 ai Sound Techniques di Chelsea, con John Wood; circa 28 minuti; all'epoca vendette poco, poi disco di platino dopo la morte di Drake (novembre 1974).
   - Verifica: ✅ [uDiscover Music](https://www.udiscovermusic.com/stories/pink-moon-nick-drake). Nota: il 25 febbraio 2027 sono 55 anni (album tondo).
 - **Joni Mitchell, *Blue*** (uscito il 22 giugno **1971**, Reprise, prodotto da lei, registrato agli A&M Studios di Hollywood)
@@ -454,6 +477,7 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
   - Documentario *Cremonini – Amateur Forever*, 8 dicembre 2026 su Sky Documentaries, Sky Uno e NOW. Fonte: Elle Italia.
 - **Settimana del 14/12/2026**: nessuna proposta di attualità valida. Segnalati: Ozzy Osbourne e Black Sabbath, *Back to the Beginning* (11 dicembre 2026); Oklou e Rob, *In Waves* (11/12/2026); Justice, *Grand Theft Auto VI: Original Score* (11/12/2026); Night Skinny, *Silk Road* (11/12/2026); Ariana Grande, *The Eternal Sunshine Tour Live* (12/12/2026); Vybz Kartel, *The Sun*, e Primus, *Claypool Gold Live* (EP), 18/12/2026. Fonte: [Rolling Stone Italia](https://www.rollingstone.it/musica/classifiche-liste-musica/i-dischi-da-ascoltare-a-dicembre-2026/1046562/). Brunori Sas, *Tuttobrunori* (11/12/2026) e documentario *Quasi TuttoBrunori* su Sky e Now il 28/12/2026.
 - **Settimana del 21/12/2026**: Ozzy Osbourne e Black Sabbath, *Back to the Beginning*: colonna sonora e film (Mercury Studios) in 4K, Blu-ray, CD, vinile e digitale dall'11 dicembre 2026, film al cinema dal 28 ottobre 2026; ospiti Jack Black («Mr. Crowley») e Fred Durst («Changes»); cofanetto deluxe da 35 brani ad aprile 2027. Proposta per la terza volta. Fonti: [Blabbermouth](https://blabbermouth.net/news/ozzy-osbourne-and-black-sabbath-back-to-the-beginning-soundtrack-and-film-set-for-release-in-december), Rolling Stone Italia. Nessun'altra uscita di rilievo tra il 19 e il 27 dicembre 2026 per Rolling Stone Italia. *Quasi TuttoBrunori* su Sky il 28/12/2026 non riconfermato.
+- **Settimana del 28/12/2026**: **Frankie Valli** (Four Seasons), morte annunciata domenica 20 dicembre 2026, a 92 anni, nella sua casa, secondo il comunicato della famiglia e della Four Seasons Organization. Proposta, non scelta. Curiosità: all'anagrafe Francesco Stephen Castelluccio, nato a Newark nel 1934, famiglia di origini italiane (paesi d'origine non trovati); a sette anni vide Frank Sinatra in concerto e decise di cantare; sua la canzone del titolo di *Grease* (1978); la storia dei Four Seasons è il musical *Jersey Boys*. Fonti: [ABC News](https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762), [FattiNostri](https://www.fattinostri.it/addio-a-frankie-valli-la-voce-italiana-che-conquisto-lamerica/). Da verificare prima di usarli: morti di Clint Eastwood (22/12), William Sheller e Harvey Goldsmith (17/12), Norbert Putnam (24/12), letti solo nell'elenco Wikipedia delle morti del 2026.
 
 ## Note sulle settimane
 
@@ -463,3 +487,4 @@ Regole d'uso nel §4 di `redazione/WORKFLOW.md`.
 - **Settimana del 7/12/2026**: proposte *Hotel California* (album), Sinéad O'Connor 60 (storie), Ozzy e Black Sabbath (attualità); Marco ha scelto le prime due (Sinéad l'8, Eagles il 10 dicembre). Non lette dallo script le pagine it «Nati» e «Morti» dell'8 e dell'11 e «Eventi»/«Nati» del 9 (coperte dalla pagina en); per «In arrivo» letti solo il 17, 19 e 30 dicembre e il 1° gennaio.
 - **Settimana del 14/12/2026**: proposte Benny Andersson 80 (storie), *Hunky Dory* 55 (album), Maurice White 85 (storie); nessuna attualità valida. Marco ha scelto Benny Andersson (uscita 16 dicembre). Lo script ha letto solo il 14 (nati it, tutto en) e il 15 (eventi e morti it); il resto della settimana è coperto con Songfacts, The Current e il calendario NetBSD, con buchi sui morti del 16, 17 e 19.
 - **Settimana del 21/12/2026**: proposte George Michael 10 anni (storie, già scelto, uscito il 25 dicembre), *Back to the Beginning* di Ozzy e Black Sabbath (attualità), Mike Pinder 85 (storie; preparato e poi saltato da Marco per le feste). Il 22 dicembre è uscito sui social anche il rilancio delle 20 canzoni di Natale. Lo script ha coperto tutti e sette i giorni (it + en), salvo «Morti» it del 22 ed «Eventi» it del 24 (coperti dalla pagina en). Concerti in Italia non verificati (TicketOne non leggibile).
+- **Settimana del 28/12/2026**: proposte Ivan Graziani 30 anni (storie), Frankie Valli (attualità), Erroll Garner 50 anni (storie); Faithfull e Patti Smith (30 dicembre) erano già in lavorazione dalla settimana prima. Marco ha scelto Graziani (uscita 1° gennaio 2027) e ha chiesto che le proposte non usate finiscano nella newsletter del 2 gennaio. Lo script ha coperto tutti i giorni, salvo le pagine italiane del 1° gennaio (titolo con «1º»): «Nati» e «Morti» lette a parte solo per alcuni anni, «Eventi» non coperti.
