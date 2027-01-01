@@ -2,7 +2,7 @@
 title: 'Paul Simon, 85 anni: il ragazzo di Queens che trasformò il silenzio in un numero uno (e Graceland in un caso)'
 seoTitle: 'Paul Simon, 85 anni: dal silenzio al numero uno a Graceland'
 headline: 'Il silenzio fa 85 anni'
-description: 'Il 13 ottobre 1941 nasceva a Newark Paul Simon. Un duo che si chiamava Tom & Jerry, un album da 3.000 copie, un produttore che gli cambiò una canzone senza dirglielo e un disco sudafricano che fece discutere il mondo.'
+description: 'Il 13 ottobre 1941 nasceva a Newark Paul Simon: da un duo chiamato Tom & Jerry a un disco sudafricano che fece discutere il mondo.'
 date: '2026-10-13'
 categories:
 - storie

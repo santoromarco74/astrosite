@@ -2,7 +2,7 @@
 title: '«Songs in the Key of Life» compie 50 anni: il disco per cui Stevie Wonder rinunciò (per un po’) al Ghana'
 seoTitle: 'Songs in the Key of Life, 50 anni: il disco di Stevie Wonder'
 headline: 'Il disco che per poco non è mai esistito'
-description: 'Il 28 settembre 1976 usciva «Songs in the Key of Life» di Stevie Wonder: 21 canzoni, 130 persone al lavoro, magliette con scritto “We’re almost finished” e un debutto al numero 1 che allora non era riuscito quasi a nessuno. La storia del disco che per poco non è mai esistito.'
+description: 'Il 28 settembre 1976 usciva «Songs in the Key of Life» di Stevie Wonder: 21 canzoni, 130 persone al lavoro e un debutto al numero 1.'
 date: '2026-09-28'
 categories:
 - album

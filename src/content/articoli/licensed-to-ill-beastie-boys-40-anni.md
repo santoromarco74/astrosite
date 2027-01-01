@@ -1,7 +1,7 @@
 ---
 title: 'Licensed to Ill, 40 anni: il primo album rap al numero uno'
 headline: 'Il party che era una parodia'
-description: 'Il 15 novembre 1986 usciva «Licensed to Ill»: tre ragazzi di New York, Rick Rubin, un Boeing schiantato in copertina e l’assolo di un chitarrista degli Slayer. Per i 40 anni del primo album rap al numero uno.'
+description: 'Il 15 novembre 1986 usciva «Licensed to Ill» dei Beastie Boys con Rick Rubin: 40 anni del primo album rap arrivato al numero uno.'
 date: '2026-11-15'
 categories:
 - album

@@ -1,6 +1,6 @@
 ---
 title: Rino Gaetano – Il nonsenso che ha senso.
-description: Nasceva 70 anni fa Rino Gaetano, uno dei personaggi più celebrati della musica moderna, sempre presente nella nostra memoria, nonostante la sua prematura scomparsa, a testimoniare…
+description: 'Da Crotone al Folkstudio di Roma fino a Sanremo con «Gianna»: Rino Gaetano e un’ironia nascosta nel nonsense che suona ancora attuale.'
 date: '2021-02-04'
 updated: '2021-03-30'
 categories:

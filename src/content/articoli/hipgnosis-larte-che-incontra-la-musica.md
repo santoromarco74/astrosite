@@ -1,6 +1,6 @@
 ---
 title: Hipgnosis – L’arte che incontra la musica
-description: Nell’angolo dei nostri ricordi musicali hanno sempre avuto un’importanza particolare le copertine degli album dei nostri idoli, sia che ci fossero loro in copertina sia…
+description: 'Aubrey Powell e Storm Thorgerson, lo studio Hipgnosis: circa 480 copertine in 15 anni, tra cui «The Dark Side of the Moon».'
 date: '2021-11-20'
 updated: '2023-05-16'
 categories:

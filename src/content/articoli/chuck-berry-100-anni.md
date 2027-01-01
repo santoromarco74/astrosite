@@ -2,7 +2,7 @@
 title: 'Chuck Berry, cento anni: l’uomo che scrisse le regole del rock’n’roll (e camminava come un’anatra)'
 seoTitle: 'Chuck Berry, 100 anni: le regole del rock’n’roll'
 headline: 'Cento anni di Chuck Berry'
-description: 'Il 18 ottobre 1926 nasceva a St. Louis Charles Edward Anderson Berry. Un parrucchiere diplomato che inventò il linguaggio della chitarra rock, finì nello spazio con «Johnny B. Goode» e insegnò a tutti, dai Beatles agli Stones, come si fa.'
+description: 'Il 18 ottobre 1926 nasceva a St. Louis Chuck Berry: un parrucchiere diplomato che inventò il linguaggio della chitarra rock e lo insegnò a tutti.'
 date: '2026-10-18'
 categories:
 - storie
