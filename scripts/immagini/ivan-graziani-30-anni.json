@@ -1,0 +1,20 @@
+{
+  "slug": "ivan-graziani-30-anni",
+  "immagini": [
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/aielli-scalinata-ivan-graziani.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scalinata_Ivan_Graziani.jpg?width=1600"
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/ivangarage-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b273beed2754d172aa5a042b9d05",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/pigro-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b273fc05eb2b82e38bbdeae967de",
+      "lato_max": 640
+    }
+  ],
+  "grafiche": "scripts/social/dati/ivan-graziani-30-anni.json"
+}
