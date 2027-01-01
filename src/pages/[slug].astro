@@ -41,6 +41,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
 ---
 {kind === 'articolo' && (() => {
   const a = props.entry as Articolo; const d = a.data; const cat = d.categories[0];
+  if (d.title.length > 60 && !d.seoTitle?.trim()) console.warn(`ATTENZIONE: ${a.id} ha un titolo di ${d.title.length} caratteri e manca seoTitle (massimo 60)`);
   const tutti = props.tutti as Articolo[];
   const pagina = new URL(`/${a.id}/`, SITE.url).href;
   const ld = { '@context': 'https://schema.org', '@graph': [
@@ -65,7 +66,7 @@ const catDesc = kind === 'categoria' ? (categorie as any)[props.cat]?.descriptio
   // «Da ascoltare»: uno o più dischi; compare solo se c'è almeno il titolo
   const ascolti = (Array.isArray(d.ascolto) ? d.ascolto : d.ascolto ? [d.ascolto] : []).filter((x) => x?.titolo?.trim());
   return (
-  <Base title={d.title} description={d.description} image={d.cover} type="article" sezione={cat}>
+  <Base title={d.title} seoTitle={d.seoTitle} description={d.description} image={d.cover} type="article" sezione={cat}>
     <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
     <article>
       <header class="articolo-testa">

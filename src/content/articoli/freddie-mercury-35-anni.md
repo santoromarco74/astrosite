@@ -1,5 +1,6 @@
 ---
 title: 'Freddie Mercury, 35 anni dalla morte: tutto al palco, niente ai giornali (nemmeno la fine)'
+seoTitle: 'Freddie Mercury, 35 anni dalla morte: tutto al palco'
 headline: 'Freddie Mercury, tutto al palco'
 description: 'Il 24 novembre 1991 moriva Freddie Mercury, un giorno dopo il comunicato sull’AIDS: l’uomo che dava tutto in scena e quasi niente ai giornali, fino all’ultimo.'
 date: '2026-11-24'

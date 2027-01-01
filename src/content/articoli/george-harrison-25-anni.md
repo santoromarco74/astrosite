@@ -1,5 +1,6 @@
 ---
 title: 'George Harrison, 25 anni dalla morte: l’ultimo anno in fuga (tra Luino, il Ticino e una casa di Los Angeles)'
+seoTitle: 'George Harrison, 25 anni dalla morte: l’ultimo anno in fuga'
 headline: 'George Harrison, l’ultimo anno in fuga'
 description: 'Il 29 novembre 2001 moriva George Harrison: un anno passato a curarsi lontano dai fotografi, da Luino a Bellinzona, fino a una casa di Los Angeles e alle ceneri sparse in segreto.'
 date: '2026-11-29'

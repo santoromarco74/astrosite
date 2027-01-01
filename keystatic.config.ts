@@ -14,7 +14,8 @@ export default config({
       columns: ['title', 'date'],
       schema: {
         title: fields.slug({ name: { label: 'Titolo' }, slug: { label: 'Indirizzo (slug)' } }),
-        headline: fields.text({ label: 'Titolo di prima pagina (corto, facoltativo)', description: 'Usato in homepage, nelle schede e nelle grafiche social. Il titolo lungo resta per Google.' }),
+        headline: fields.text({ label: 'Titolo di prima pagina (corto, facoltativo)', description: 'Usato in homepage, nelle schede e nelle grafiche social. Il titolo completo resta nella pagina.' }),
+        seoTitle: fields.text({ label: 'Titolo per Google (massimo 60 caratteri)', description: 'Serve quando il titolo supera i 60 caratteri: Google lo taglierebbe.', validation: { length: { max: 60 } } }),
         description: fields.text({ label: 'Sommario', multiline: true }),
         date: fields.date({ label: 'Data di pubblicazione', defaultValue: { kind: 'today' } }),
         updated: fields.date({ label: 'Ultimo aggiornamento' }),

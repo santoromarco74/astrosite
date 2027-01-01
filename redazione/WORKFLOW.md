@@ -152,7 +152,7 @@ Parte dopo la scelta di Marco (o mercoledì alle 9). Si lavora nel repository cl
 | 2 | Redattore | `src/content/articoli/<slug>.md` + `testi-social/social-<slug>.md` |
 | 3 | Grafico | Dati e tre grafiche (Instagram, Facebook, storia) |
 | 4 | Revisore | Problemi da correggere, compreso il **controllo anti-copia** con `redazione/strumenti/anticopia.py` sulle fonti principali; se sono molti, secondo passaggio |
-| 5 | Caporedattore | `npm ci && npm run build` senza errori; in `dist/` la pagina ha il blocco `class="galleria"` con il numero giusto di foto; `NODE_PATH=$(npm root -g) node redazione/strumenti/anteprima-home.cjs` e si **guardano** le due immagini: se un volto o il soggetto è tagliato si corregge `coverFuoco` o si aggiunge `coverVerticale` (§7); commit, push, pull request |
+| 5 | Caporedattore | `npm ci && npm run build` senza errori e senza avvisi «manca seoTitle»; in `dist/` la pagina ha il blocco `class="galleria"` con il numero giusto di foto; `NODE_PATH=$(npm root -g) node redazione/strumenti/anteprima-home.cjs` e si **guardano** le due immagini: se un volto o il soggetto è tagliato si corregge `coverFuoco` o si aggiunge `coverVerticale` (§7); commit, push, pull request |
 
 **Fonti**: Wikipedia serve solo per orientarsi. Ogni scheda ha almeno tre fonti indipendenti
 non Wikipedia, di cui una primaria e una italiana; l'elenco di dove cercare è in
@@ -482,3 +482,4 @@ nome (creata il 6/12/2026, prompt corto) è disattivata dal 26/12/2026.
 | 26/12/2026 | Newsletter: nuova sezione «Accadde in settimana» con i temi proposti il lunedì e non pubblicati; si nominano anche gli articoli rilanciati, dopo che erano sfuggite le 20 canzoni di Natale (richieste di Marco) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |
 | 01/01/2027 | Copertina in home: `coverFuoco` sempre, `coverVerticale` per dittici e soggetti ai lati opposti, controllo visivo della home prima della pull request, dopo che il dittico Faithfull-Smith era uscito con i volti tagliati su desktop (§7) |
+| 01/01/2027 | Titolo per Google: `seoTitle` entro 60 caratteri quando `title` è più lungo (regole nella guida di stile, «Titoli»); compilato anche per i 26 articoli già usciti che superavano il limite |

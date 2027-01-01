@@ -1,5 +1,6 @@
 ---
 title: 'Benny Andersson compie 80 anni: l’uomo degli ABBA che la fisarmonica non l’ha mai lasciata (l’ha solo cambiata di palco)'
+seoTitle: 'Benny Andersson, 80 anni: gli ABBA e la fisarmonica'
 headline: 'Benny Andersson e la sua fisarmonica'
 description: 'Il 16 dicembre 2026 Benny Andersson compie 80 anni. Dalle feste di famiglia a Vällingby a Chess, Kristina, la sua orchestra e Piano: il ragazzo della fisarmonica non è mai sceso dal palco.'
 date: '2026-12-16'

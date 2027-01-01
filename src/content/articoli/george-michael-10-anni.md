@@ -1,5 +1,6 @@
 ---
 title: 'George Michael, 10 anni dalla morte: il ragazzo degli Wham!, il solista scomodo e la notte in cui cantò con i Queen'
+seoTitle: 'George Michael, 10 anni dalla morte: dagli Wham! ai Queen'
 headline: 'I due George Michael'
 description: 'Il 25 dicembre 2016 moriva George Michael. C’era quello scanzonato degli Wham! e c’era il solista che provocava: il 20 aprile 1992, a Wembley, si incontrarono.'
 date: '2026-12-25'

@@ -1,5 +1,6 @@
 ---
 title: 'Michael Giles e Andy Taylor: il batterista dei King Crimson e il chitarrista dei Duran Duran, due musicisti che hanno dato carattere al suono delle loro band'
+seoTitle: 'Michael Giles e Andy Taylor: l’addio a due grandi musicisti'
 headline: 'Giles e Taylor, dal prog al synth-pop'
 description: 'Il 23 novembre 2026 se ne vanno Michael Giles (King Crimson, 84 anni) e Andy Taylor (Duran Duran, 65): due mondi lontanissimi, due musicisti che hanno segnato il suono delle loro band anche dopo esserne usciti.'
 date: '2026-11-27'

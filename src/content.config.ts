@@ -8,6 +8,8 @@ const articoli = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articoli' }),
   schema: z.object({
     title: z.string(),
+    // titolo per Google (tag <title>), se `title` supera i 60 caratteri; in pagina resta `title`
+    seoTitle: z.string().max(60, 'seoTitle: al massimo 60 caratteri').optional(),
     headline: z.string().optional(),
     description: z.string().default(''),
     date: z.coerce.date(),

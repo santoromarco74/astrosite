@@ -1,5 +1,6 @@
 ---
 title: '«Hotel California» compie 50 anni: gli Eagles raccontano il sogno americano che si guasta (prenotando la suite migliore)'
+seoTitle: 'Hotel California, 50 anni: gli Eagles e il sogno guasto'
 headline: 'Hotel California, il sogno guasto'
 description: 'L’8 dicembre 1976 usciva «Hotel California» degli Eagles: l’America del bicentenario vista da Los Angeles, raccontata da una band che di quel sogno, e dei suoi eccessi, era il simbolo.'
 date: '2026-12-10'
