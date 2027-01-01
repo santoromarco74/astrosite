@@ -11,8 +11,9 @@ lettera (ordine delle fonti, licenze ammesse, copertine dei dischi, illustrazion
 
 ## Cosa consegni
 
-- La **copertina** e una **galleria di 3 oppure 6 foto** (o nessuna galleria se le foto valide
-  sono meno di 3), salvate in `public/images/articoli/<slug>/` con nomi descrittivi.
+- La **copertina** e una **galleria di 3 oppure 6 foto** (se mancano foto libere
+  dell'artista si completa con le copertine dei suoi dischi, §7; nessuna galleria se non si arriva
+  a 3), salvate in `public/images/articoli/<slug>/` con nomi descrittivi.
 - Per ogni immagine: file, didascalia con credito completo, alt text, pagina della fonte e
   licenza letta su quella pagina; per la copertina anche il punto focale («fuoco», es. "50% 30%")
   e, se serve, la versione verticale per la home (§7, «Copertina in home»).

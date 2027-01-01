@@ -178,7 +178,8 @@ Le regole complete (fonti, licenze, copertine dei dischi, illustrazioni, formati
 - Una foto di copertina + una galleria di **3 o 6** foto (oppure nessuna galleria).
 - Solo licenze CC BY, CC BY-SA, CC0, pubblico dominio (o foto stampa autorizzate, o Depositphotos
   fornite da Marco). **Mai** NC, ND, fotogrammi, foto di agenzia.
-- Copertine dei dischi solo dove il disco è il tema, con la didascalia ©.
+- Copertine dei dischi dove il disco è il tema, oppure in galleria se mancano foto libere
+  dell'artista (§7 del workflow). Sempre con la didascalia ©.
 - Didascalia con credito completo: «Bill Wyman nel 1989. Foto di Gorup de Besanez via
   Wikimedia Commons (CC BY-SA 4.0)».
 

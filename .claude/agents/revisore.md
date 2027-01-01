@@ -22,9 +22,9 @@ Leggi prima `redazione/guida-stile.md` e i §7 e §10 di `redazione/WORKFLOW.md`
    `title` oltre 60 caratteri senza `seoTitle`, o `seoTitle` che non segue la guida («Titoli»): bloccante.
 3. **Immagini**: per OGNI immagine (copertina e galleria) apri la pagina della fonte e conferma
    licenza e credito; per le foto stampa la pagina con l'autorizzazione. Copertine di dischi solo
-   dove il disco è il tema e con la didascalia ©. File sotto i 500 KB e 1600 px. `coverFuoco` presente e, per dittici o
+   dove il disco è il tema, o in galleria se mancano foto libere dell'artista (§7), e con la didascalia ©. File sotto i 500 KB e 1600 px. `coverFuoco` presente e, per dittici o
    soggetti ai lati opposti, `coverVerticale` (§7, «Copertina in home»): se manca è bloccante.
-4. **Galleria**: 3 o 6 foto su righe consecutive.
+4. **Galleria**: 3 o 6 immagini su righe consecutive, senza due vedute dello stesso soggetto.
 5. **Link**: raggiungibili; 3-8 esterni, 2-3 interni esistenti; YouTube solo da canali
    ufficiali; al massimo 1-2 player.
 6. **«Da ascoltare»**: il link porta all'album giusto su Spotify (controlla con l'oembed).
