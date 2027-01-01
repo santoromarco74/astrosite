@@ -1,5 +1,6 @@
 ---
 title: 'Jeff Buckley, 60 anni dalla nascita: un disco solo, due fantasmi e una canzone di un altro'
+seoTitle: 'Jeff Buckley, 60 anni dalla nascita: un disco solo'
 headline: 'Jeff Buckley, 60 anni'
 description: 'Il 17 novembre 1966 nasceva ad Anaheim Jeff Buckley: un padre visto una volta sola, un unico album in vita e una «Hallelujah» che non era sua. La storia.'
 date: '2026-11-17'

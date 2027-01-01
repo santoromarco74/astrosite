@@ -13,11 +13,13 @@ import { SITE, SEZIONI, nomeCategoria, getArticoli } from '../lib/site';
 
 // sezione: la voce di menu da evidenziare anche fuori dalla sua pagina (es. la sezione di un articolo)
 // noindex: pagine da non indicizzare (tag con pochi articoli, ricerca, 404); i link restano seguiti
-interface Props { title?: string; description?: string; image?: string; type?: string; sezione?: string; noindex?: boolean; }
-const { title, description = SITE.tagline, image, type = 'website', sezione, noindex = false } = Astro.props;
+// seoTitle: versione breve del titolo, solo per il tag <title> (Google); le anteprime social usano title
+interface Props { title?: string; seoTitle?: string; description?: string; image?: string; type?: string; sezione?: string; noindex?: boolean; }
+const { title, seoTitle, description = SITE.tagline, image, type = 'website', sezione, noindex = false } = Astro.props;
 // il suffisso col nome del sito si aggiunge solo se il titolo resta entro ~60 caratteri (oltre Google lo taglia)
-const conSuffisso = title ? `${title} | ${SITE.name}` : '';
-const fullTitle = !title ? `${SITE.name} — ${SITE.tagline}` : conSuffisso.length <= 60 ? conSuffisso : title;
+const perGoogle = seoTitle?.trim() || title;
+const conSuffisso = perGoogle ? `${perGoogle} | ${SITE.name}` : '';
+const fullTitle = !title ? `${SITE.name} — ${SITE.tagline}` : conSuffisso.length <= 60 ? conSuffisso : perGoogle;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // senza immagine propria si usa l'icona del sito, così ogni condivisione ha un'anteprima
 const ogImage = new URL(image ?? '/icona-512.png', Astro.site).href;

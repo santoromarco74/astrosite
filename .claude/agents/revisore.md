@@ -18,7 +18,8 @@ Leggi prima `redazione/guida-stile.md` e i §7 e §10 di `redazione/WORKFLOW.md`
    fatti che poggiano solo su Wikipedia e le schede senza almeno tre fonti non Wikipedia (una
    primaria, una italiana). Segnala ciò che non trovi o che la fonte dice diversamente.
 2. **Regole di scrittura**: cerca esplicitamente (`grep -n -i`) le parole vietate sui
-   riferimenti temporali; testi di canzoni; titolo con «Nasce…»; `headline` oltre ~40 caratteri.
+   riferimenti temporali; testi di canzoni; titolo con «Nasce…»; `headline` oltre ~40 caratteri;
+   `title` oltre 60 caratteri senza `seoTitle`, o `seoTitle` che non segue la guida («Titoli»): bloccante.
 3. **Immagini**: per OGNI immagine (copertina e galleria) apri la pagina della fonte e conferma
    licenza e credito; per le foto stampa la pagina con l'autorizzazione. Copertine di dischi solo
    dove il disco è il tema e con la didascalia ©. File sotto i 500 KB e 1600 px. `coverFuoco` presente e, per dittici o

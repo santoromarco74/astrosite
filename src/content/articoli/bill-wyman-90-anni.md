@@ -1,5 +1,6 @@
 ---
 title: 'Bill Wyman, 90 anni: il Rolling Stone silenzioso che si è segnato tutto (sul diario)'
+seoTitle: 'Bill Wyman, 90 anni: il Rolling Stone silenzioso'
 headline: 'Il diario di uno Stone'
 description: 'Il 24 ottobre 1936 nasceva a Lewisham William George Perks. Entrò nei Rolling Stones anche grazie ai suoi amplificatori, si costruì da solo un basso fretless, scrisse «Je suis un rock star» per un altro e lavorò perfino con Dario Argento.'
 date: '2026-10-24'

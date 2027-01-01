@@ -1,5 +1,6 @@
 ---
 title: 'The Doors di Oliver Stone compie 35 anni: il film che riaccese il mito di Jim Morrison (e che i Doors non digerirono mai del tutto)'
+seoTitle: 'The Doors di Oliver Stone, 35 anni: il film su Jim Morrison'
 headline: 'The Doors compie 35 anni'
 description: 'Il 27 settembre 1991 il film di Oliver Stone arrivava nelle sale italiane. Trentacinque anni dopo, tra un restauro in 4K e l’addio a Val Kilmer, torniamo davanti a quelle porte.'
 date: '2026-09-28'

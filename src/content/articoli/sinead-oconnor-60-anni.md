@@ -1,5 +1,6 @@
 ---
 title: 'Sinéad O’Connor, 60 anni dalla nascita: le verità dette troppo presto (e il pubblico che arrivò dopo)'
+seoTitle: 'Sinéad O’Connor, 60 anni dalla nascita: la voce in anticipo'
 headline: 'Sinéad O’Connor, la voce in anticipo'
 description: 'L’8 dicembre 2026 Sinéad O’Connor avrebbe compiuto 60 anni. Dalla foto strappata a SNL nel 1992 al ritorno a Torino nel 2020: una donna che diceva le cose prima che qualcuno fosse pronto a sentirle.'
 date: '2026-12-08'

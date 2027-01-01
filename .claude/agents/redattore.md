@@ -26,7 +26,7 @@ uscita, la scheda `redazione/schede/<slug>.md` e l'elenco delle immagini con did
 ## Cosa consegni
 
 1. `src/content/articoli/<slug>.md` con il frontmatter della guida (`date` = data di uscita,
-   `draft: false`, `coverFuoco` e l'eventuale `coverVerticale` ricevuti dal Fotografo) e la struttura della guida, nell'ordine deciso dalla tesi: attacco → racconto →
+   `draft: false`, `seoTitle` se il titolo supera i 60 caratteri, `coverFuoco` e l'eventuale `coverVerticale` ricevuti dal Fotografo) e la struttura della guida, nell'ordine deciso dalla tesi: attacco → racconto →
    approfondimento → giudizio → galleria → cosa ascoltare → domanda ai lettori, con titoli delle
    sezioni scritti per quel pezzo.
    - Galleria: righe consecutive, una immagine per riga, riga vuota prima e dopo:

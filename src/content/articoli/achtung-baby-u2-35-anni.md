@@ -1,5 +1,6 @@
 ---
 title: 'Achtung Baby, 35 anni: gli U2 cambiano pelle ma non anima (e Bono si mette gli occhialoni)'
+seoTitle: 'Achtung Baby, 35 anni: gli U2 cambiano pelle a Berlino'
 headline: 'Achtung Baby: gli U2 cambiano pelle'
 description: 'Il 18 e 19 novembre 1991 usciva «Achtung Baby»: gli U2 smontano il loro suono a Berlino, lo rimontano a Dublino e travestono da festa quello che Bono chiamò il loro disco più pesante.'
 date: '2026-11-19'

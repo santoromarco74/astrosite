@@ -61,7 +61,12 @@ rappresenta…», «Se volete approfondire») non si usano più come titoli: al 
 
 ## Titoli
 
-- `title` (pagina e Google): completo e descrittivo, anche lungo.
+- `title` (pagina, archivio e anteprime social): completo e descrittivo, anche lungo.
+- `seoTitle` (solo Google): **obbligatorio se `title` supera i 60 caratteri**. Al massimo 60 caratteri,
+  spazi compresi (oltre, il sito non si costruisce). Prima il nome che la gente cerca (artista, disco,
+  film), poi l'anniversario o il fatto, poi il gancio se ci sta; niente parentesi. Deve dire la stessa
+  cosa del titolo, senza fatti nuovi, ed essere diverso da quello degli altri articoli sullo stesso
+  tema. Es.: «Sting, 75 anni: il maestro elementare vestito da vespa».
 - `headline` (prima pagina, schede, grafiche): corto, da strillone, massimo ~40 caratteri.
 - Titoli originali: **mai** la formula «Nasce …» o «X anni fa nasceva …».
 
@@ -143,6 +148,7 @@ sceglie, da dove si parte, che cosa se ne pensa.
 
 ```yaml
 title: 'Titolo lungo con due punti: il gancio (e una parentesi ironica)'
+seoTitle: 'Artista o disco, anniversario: gancio'   # massimo 60 caratteri, se title è più lungo
 headline: 'Titolo breve da biglietto, 3-6 parole'
 description: 'Una o due frasi: la data, il fatto, la curiosità. Max ~200 caratteri.'
 date: 'AAAA-MM-GG'          # il giorno di uscita (di norma quello dell'anniversario)
@@ -202,6 +208,7 @@ La pubblicazione è descritta nel §6 del workflow; la storia Instagram la caric
 - [ ] Cercata la chicca italiana?
 - [ ] Nessuna parola della lista ❌ sui riferimenti temporali? Nessun testo di canzone?
 - [ ] `headline` entro ~40 caratteri, titolo senza «Nasce…»?
+- [ ] `title` oltre i 60 caratteri? Allora c'è `seoTitle`, entro 60?
 - [ ] Link: 3-8 esterni alla prima citazione, 2-3 interni, YouTube solo ufficiali, 1-2 player?
 - [ ] Ogni immagine ha licenza verificata e credito completo? Galleria da 3 o 6?
 - [ ] «Da ascoltare» porta all'album giusto su Spotify?

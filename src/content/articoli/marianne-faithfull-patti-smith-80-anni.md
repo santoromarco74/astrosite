@@ -1,5 +1,6 @@
 ---
 title: 'Marianne Faithfull e Patti Smith, 80 anni a un giorno di distanza: due muse e la questione della firma'
+seoTitle: 'Marianne Faithfull e Patti Smith, 80 anni: muse con la firma'
 headline: 'Marianne e Patti, muse con la firma'
 description: 'Una è nata il 29 dicembre 1946, l’altra il 30. Tutte e due sono state chiamate muse: la differenza l’ha fatta chi aveva in mano la penna.'
 date: '2026-12-30'

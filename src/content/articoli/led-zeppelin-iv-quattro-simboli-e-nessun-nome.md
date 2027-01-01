@@ -1,5 +1,6 @@
 ---
 title: 'Led Zeppelin IV, 55 anni: il disco senza titolo e senza nome in copertina'
+seoTitle: 'Led Zeppelin IV, 55 anni: il disco senza titolo'
 headline: 'Quattro simboli, nessun nome'
 description: 'L’8 novembre 1971 usciva il quarto album dei Led Zeppelin: niente titolo né nome in copertina, una casa gelida, una batteria sulle scale e «Stairway to Heaven». Per i 55 anni.'
 date: '2026-11-03'
