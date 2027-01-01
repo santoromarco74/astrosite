@@ -6,10 +6,6 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scalinata_Ivan_Graziani.jpg?width=1600"
     },
     {
-      "file": "public/images/articoli/ivan-graziani-30-anni/aielli-scalinata-veduta.jpg",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scalinata_Aielli.jpg?width=1600"
-    },
-    {
       "file": "public/images/articoli/ivan-graziani-30-anni/teramo-parco-ivan-graziani-neve-2007.jpg",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parco_Ivan_Graziani_-_Teramo.jpg?width=1600"
     },
@@ -21,6 +17,26 @@
     {
       "file": "public/images/articoli/ivan-graziani-30-anni/pigro-copertina-album.jpg",
       "url": "https://i.scdn.co/image/ab67616d0000b273fc05eb2b82e38bbdeae967de",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/ballata-per-4-stagioni-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b2730b5e4ace0c4fa38c9a7e6351",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/i-lupi-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b27379a33936fe7c892ce1a87cf0",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/agnese-dolce-agnese-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b2735defb169ec957f252e4336ad",
+      "lato_max": 640
+    },
+    {
+      "file": "public/images/articoli/ivan-graziani-30-anni/viaggi-e-intemperie-copertina-album.jpg",
+      "url": "https://i.scdn.co/image/ab67616d0000b2738cbf51af235d08de2005e375",
       "lato_max": 640
     }
   ],

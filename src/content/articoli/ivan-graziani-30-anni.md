@@ -47,7 +47,7 @@ Disse di no anche ai colleghi. La **Premiata Forneria Marconi** lo voleva nel gr
 
 La chitarra, prima che per sé, l’aveva suonata per gli altri. Alla **Numero Uno**, l’etichetta di Mogol e Battisti, era entrato per rispondere al telefono. Lo racconta la [biografia sul sito ufficiale](https://ivangraziani.it/biografia/): prima centralinista, poi turnista in studio, finché **Lucio Battisti** non si accorge di lui per caso. Nel **1976** la sua chitarra è in *La batteria, il contrabbasso, eccetera*, anche in «Ancora tu». Insomma, è probabile che Graziani lo abbiate ascoltato parecchie volte senza saperlo.
 
-Da Battisti si porta via la squadra: **Hugh Bullen**, **Walter Calloni**, **Claudio Maioli** e **Claudio Pascoli** suonano anche nei dischi suoi. Il primo, *Ballata per quattro stagioni* (**1976**), lo notano in pochi. Il secondo è *I lupi* (**1977**), con **Antonello Venditti** che dà una mano agli arrangiamenti, e dentro c’è «Lugano addio». Da lì in poi lo conoscono tutti.
+Da Battisti si porta via la squadra: **Hugh Bullen**, **Walter Calloni**, **Claudio Maioli** e **Claudio Pascoli** suonano anche nei dischi suoi. Il primo, *Ballata per 4 stagioni* (**1976**), lo notano in pochi. Il secondo è *I lupi* (**1977**), con **Antonello Venditti** che dà una mano agli arrangiamenti, e dentro c’è «Lugano addio». Da lì in poi lo conoscono tutti.
 
 https://www.youtube.com/watch?v=FWArlw7IJds
 
@@ -79,8 +79,11 @@ Malato di tumore, volle suonare finché ne ebbe la forza. Nel cimitero di Novafe
 
 Le canzoni, intanto, sono rimaste in famiglia. Il figlio **Filippo** le ha riportate a Teramo in un live con vari ospiti, tra cui Lucio Corsi ed Eugenio Finardi: *80 Buon compleanno Ivan*, uscito il **12 dicembre 2025**, ha vinto la **Targa Tenco 2026** come miglior album a progetto. Nell’ottobre **2026** Filippo ha poi presentato il suo *Verso casa*, dove c’è [«Le tre chiavi»](https://www.ilfoglio.it/musica/2026/10/23/news/filippo-graziani-fiero-di-essere-figlio-di-ivan-sul-nepotismo-ci-rido-su--411439), un inedito del padre ritrovato su una cassetta di provini.
 
+![La copertina di Ballata per 4 stagioni: figure a tinte vivaci su fondo nero](/images/articoli/ivan-graziani-30-anni/ballata-per-4-stagioni-copertina-album.jpg "La copertina di «Ballata per 4 stagioni» di Ivan Graziani (1976). © dei titolari dei diritti, riprodotta per critica e discussione")
+![La copertina di I lupi: un volto di pietra disegnato, con rami al posto dei capelli, una moto, una donna di spalle e quattro lupi](/images/articoli/ivan-graziani-30-anni/i-lupi-copertina-album.jpg "La copertina di «I lupi» di Ivan Graziani (1977). © dei titolari dei diritti, riprodotta per critica e discussione")
+![La copertina di Agnese dolce Agnese: disegno di una ragazza bionda in abito fucsia che si volta di scatto](/images/articoli/ivan-graziani-30-anni/agnese-dolce-agnese-copertina-album.jpg "La copertina di «Agnese dolce Agnese» di Ivan Graziani (1979). © dei titolari dei diritti, riprodotta per critica e discussione")
+![La copertina di Viaggi e intemperie: Graziani vestito da aviatore accanto a un piccolo aereo a elica](/images/articoli/ivan-graziani-30-anni/viaggi-e-intemperie-copertina-album.jpg "La copertina di «Viaggi e intemperie» di Ivan Graziani (1980). © dei titolari dei diritti, riprodotta per critica e discussione")
 ![Scalinata all’aperto dipinta con fasce colorate e, al centro, un motivo a tasti bianchi e neri.](/images/articoli/ivan-graziani-30-anni/aielli-scalinata-ivan-graziani.jpg "La scalinata dedicata a Ivan Graziani ad Aielli. Foto di Marica Massaro via Wikimedia Commons (CC BY-SA 4.0)")
-![La stessa scalinata dipinta fotografata da più lontano, tra il prato e gli alberi.](/images/articoli/ivan-graziani-30-anni/aielli-scalinata-veduta.jpg "La scalinata di Aielli vista da un’altra angolazione. Foto di Marica Massaro via Wikimedia Commons (CC BY-SA 4.0)")
 ![Un parco cittadino innevato, con palme, pini, panchine e un cane sul prato.](/images/articoli/ivan-graziani-30-anni/teramo-parco-ivan-graziani-neve-2007.jpg "Il Parco Ivan Graziani a Teramo sotto la neve, il 15 dicembre 2007. Foto di Franco aq via Wikimedia Commons (CC BY-SA 3.0)")
 
 ## Tre dischi per cominciare
