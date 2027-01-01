@@ -250,7 +250,10 @@ Infine, con `send_later`, promemoria nella stessa sessione per il giorno di usci
 
 Ogni articolo ha una **copertina** (usata anche nelle grafiche) e, se possibile, una
 **galleria di 3 oppure 6 foto** (la griglia è a 3 colonne): diverse dalla copertina e tra loro.
-Con 3, 4 o 5 foto valide se ne usano 3; con 6 o più le 6 migliori; con meno di 3 niente galleria.
+Con 3, 4 o 5 foto valide se ne usano 3; con 6 o più le 6 migliori. Due vedute dello stesso soggetto
+(la stessa statua, la stessa scalinata) contano come una. Se mancano foto libere dell'artista si
+completa con le copertine dei suoi dischi (vedi «Copertine dei dischi»); se non si arriva comunque
+a 3, niente galleria.
 
 **Licenze ammesse**: CC BY, CC BY-SA, CC0, pubblico dominio. Mai NC o ND, mai fotogrammi,
 foto di agenzia (Getty, AP, Reuters…) o immagini senza licenza chiara. La licenza si legge
@@ -286,7 +289,10 @@ sulla pagina del file, non si deduce.
 **Copertine dei dischi** (decisione di Marco, 05/11/2026): solo quando quel disco è il tema
 dell'articolo o del passaggio (articolo su un album, Imperdibili, storia di una copertina).
 Se l'articolo è sull'album, la copertina del disco è la copertina dell'articolo; altrimenti va
-nel testo accanto al passaggio. Mai per decorare, mai mescolate alla galleria di foto.
+nel testo accanto al passaggio. Mai per decorare.
+**In galleria** (decisione di Marco, 01/01/2027) entrano solo quando mancano foto a licenza libera
+dell'artista, per arrivare a 3 o 6 immagini: dischi **suoi**, citati nell'articolo o legati alle canzoni
+di cui si parla, in ordine di uscita e prima delle foto; mai una copertina già usata nel testo.
 Fonte: Spotify a 640 px — dall'oembed dell'album
 (`https://open.spotify.com/oembed?url=https://open.spotify.com/album/<id>`) si prende il codice
 finale di `thumbnail_url` e si scarica `https://i.scdn.co/image/ab67616d0000b273<codice>`;
@@ -482,4 +488,5 @@ nome (creata il 6/12/2026, prompt corto) è disattivata dal 26/12/2026.
 | 26/12/2026 | Newsletter: nuova sezione «Accadde in settimana» con i temi proposti il lunedì e non pubblicati; si nominano anche gli articoli rilanciati, dopo che erano sfuggite le 20 canzoni di Natale (richieste di Marco) |
 | 16/11/2026 | Workflow in un unico punto (questo file). Una sola attività del lunedì (proposte della settimana + riserva + «in arrivo»). Dopo la scelta: scheda di ricerca e poi pacchetto completo, salvo «scrivo io». Un solo tipo di ramo: `claude/<slug>`. Testi social in `testi-social/` |
 | 01/01/2027 | Copertina in home: `coverFuoco` sempre, `coverVerticale` per dittici e soggetti ai lati opposti, controllo visivo della home prima della pull request, dopo che il dittico Faithfull-Smith era uscito con i volti tagliati su desktop (§7) |
+| 01/01/2027 | Copertine dei dischi anche in galleria, ma solo quando mancano foto libere dell'artista; due vedute dello stesso soggetto contano come una. Dopo il pezzo su Ivan Graziani, per cui non c'erano ritratti utilizzabili (§7) |
 | 01/01/2027 | Titolo per Google: `seoTitle` entro 60 caratteri quando `title` è più lungo (regole nella guida di stile, «Titoli»); compilato anche per i 26 articoli già usciti che superavano il limite |
